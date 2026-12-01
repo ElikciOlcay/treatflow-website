@@ -144,6 +144,12 @@ export default function BlogPost() {
 
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <LeadMagnetEmbed
+                    href="/no-show-rechner-kosmetikstudio"
+                    title="No-Show-Rechner für dein Studio"
+                    description="Rechne aus, wie viel Umsatz dir nicht erschienene Termine pro Jahr kosten."
+                    cta="Verlust berechnen"
+                />
+                <LeadMagnetEmbed
                     href="/no-show-playbook-kosmetikstudio-pdf"
                     title="No-Show-Playbook mit fertigen Texten"
                     description="Bestätigung, Erinnerung und Absageregel zum Kopieren – als PDF für dein Team."

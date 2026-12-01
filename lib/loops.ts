@@ -11,6 +11,7 @@ export const LEAD_MAGNET_MAILING_LISTS: Record<string, string> = {
     'No-Show-Playbook Kosmetikstudio PDF': LEAD_MAGNET_MAILING_LIST_ID,
     'Preisliste Vorlage Kosmetikstudio PDF': LEAD_MAGNET_MAILING_LIST_ID,
     'Preisrechner Kosmetikstudio': LEAD_MAGNET_MAILING_LIST_ID,
+    'No-Show-Rechner Kosmetikstudio': LEAD_MAGNET_MAILING_LIST_ID,
 };
 
 export const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;

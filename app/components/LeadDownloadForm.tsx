@@ -13,6 +13,8 @@ interface LeadDownloadFormProps {
     successDescription?: string;
     disclaimerText?: string;
     compact?: boolean;
+    /** Telefonnummer freiwillig (Rechner). Die Quelle muss dafür in /api/lead-magnet freigegeben sein. */
+    phoneOptional?: boolean;
 }
 
 export default function LeadDownloadForm({
@@ -23,6 +25,7 @@ export default function LeadDownloadForm({
     successDescription = 'Dein Download startet automatisch.',
     disclaimerText,
     compact = false,
+    phoneOptional = false,
 }: LeadDownloadFormProps) {
     const [email, setEmail] = useState('');
     const [studioName, setStudioName] = useState('');
@@ -35,8 +38,12 @@ export default function LeadDownloadForm({
     const handleSubmit = async (e: FormEvent) => {
         e.preventDefault();
 
-        if (!normalizePhone(phone, phoneCountry)) {
-            setErrorMsg('Bitte gib eine gültige Telefonnummer ein.');
+        if ((!phoneOptional || phone.trim()) && !normalizePhone(phone, phoneCountry)) {
+            setErrorMsg(
+                phoneOptional
+                    ? 'Bitte gib eine gültige Telefonnummer ein oder lass das Feld leer.'
+                    : 'Bitte gib eine gültige Telefonnummer ein.'
+            );
             setStatus('error');
             return;
         }
@@ -140,7 +147,7 @@ export default function LeadDownloadForm({
                 </div>
                 <div>
                     <label htmlFor="lead-phone" className="block text-sm font-medium text-gray-700 mb-1">
-                        Telefonnummer *
+                        Telefonnummer {phoneOptional ? <span className="text-gray-400">(optional)</span> : '*'}
                     </label>
                     <div className="flex gap-2">
                         <select
@@ -160,7 +167,7 @@ export default function LeadDownloadForm({
                             type="tel"
                             inputMode="tel"
                             autoComplete="tel"
-                            required
+                            required={!phoneOptional}
                             value={phone}
                             onChange={(e) => setPhone(e.target.value)}
                             placeholder="660 1234567"
@@ -197,7 +204,8 @@ export default function LeadDownloadForm({
                     />
                     <span className="text-sm text-gray-600 leading-relaxed">
                         Ich bin damit einverstanden, dass Treatflow mich bzw. mein Studio per E-Mail
-                        und telefonisch (auch über einen KI-Telefonassistenten) kontaktieren darf
+                        und{phoneOptional ? ', falls ich eine Nummer angebe,' : ''} telefonisch (auch über einen
+                        KI-Telefonassistenten) kontaktieren darf
                         (z. B. zu Treatflow und relevanten Studio-Themen). Die Einwilligung kann
                         jederzeit widerrufen werden.{' '}
                         <Link href="/datenschutz" className="text-indigo-600 hover:text-indigo-700 underline underline-offset-2">

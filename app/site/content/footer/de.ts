@@ -80,6 +80,7 @@ export const footerDe: FooterContent = {
             { href: "/nisv-checkliste-kosmetikstudio-pdf", label: "NiSV-Checkliste PDF" },
             { href: "/kundenkartei-vorlage-kosmetikstudio-pdf", label: "Kundenkartei-Vorlage" },
             { href: "/no-show-playbook-kosmetikstudio-pdf", label: "No-Show-Playbook" },
+            { href: "/no-show-rechner-kosmetikstudio", label: "No-Show-Rechner" },
             { href: "/preisliste-vorlage-kosmetikstudio-pdf", label: "Preislisten-Vorlage" },
             { href: "/preisrechner-kosmetikstudio", label: "Preisrechner" },
             { href: { page: "try-forms" }, label: "Formulare live testen" },

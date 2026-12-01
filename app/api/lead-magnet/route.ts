@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { identifyLead, localeFromReferer } from '@/lib/lead-revisit/identify';
+import { NO_SHOW_RECHNER_LEAD_SOURCE } from '@/lib/noShowRechner';
 import { PREISRECHNER_LEAD_SOURCE } from '@/lib/preisrechner';
 import {
     ensureLoopsContactProperties,
@@ -15,7 +16,7 @@ const NOTIFY_TRANSACTIONAL_ID = 'cmpwetiyf21im0jybyi331fig';
 const NOTIFY_EMAIL = 'olcay.elikci@treatflow.io';
 
 /** Lead-Quellen, bei denen die Telefonnummer freiwillig ist (Rechner statt PDF-Vorlage). */
-const PHONE_OPTIONAL_SOURCES = new Set<string>([PREISRECHNER_LEAD_SOURCE]);
+const PHONE_OPTIONAL_SOURCES = new Set<string>([PREISRECHNER_LEAD_SOURCE, NO_SHOW_RECHNER_LEAD_SOURCE]);
 
 export async function POST(request: NextRequest) {
     try {
