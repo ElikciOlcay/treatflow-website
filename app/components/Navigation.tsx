@@ -1,6 +1,7 @@
 import { ChevronDown } from "lucide-react";
 import Link from 'next/link';
 import MobileMenu from "./MobileMenu";
+import ChristmasHat from "./ChristmasHat";
 import LanguageSwitcher from "./LanguageSwitcher";
 import { APP_LOGIN_BY_MARKET, APP_REGISTER_BY_MARKET } from "../i18n/market-access";
 import { marketHomePath } from "../i18n/config";
@@ -48,11 +49,14 @@ export default function Navigation({
                 <div className="flex justify-between items-center h-16">
                     <div className="flex items-center">
                         <Link href={marketHomePath(market)} className="flex items-center">
-                            <img
-                                src="/images/logos/treatflow-logo.svg"
-                                alt="Treatflow Logo"
-                                className="h-8 w-auto"
-                            />
+                            <span className="relative inline-block">
+                                <img
+                                    src="/images/logos/treatflow-logo.svg"
+                                    alt="Treatflow Logo"
+                                    className="block h-8 w-auto"
+                                />
+                                <ChristmasHat />
+                            </span>
                         </Link>
                     </div>
                     <div className="hidden lg:flex items-center space-x-6">
