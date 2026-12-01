@@ -2043,4 +2043,200 @@ export const posts: BlogArticle[] = [
       { pageKey: "forms", label: "Questionnaires et consentements numériques" },
     ],
   },
+  {
+    topic: "treatment-documentation-guide",
+    lang: "fr",
+    slug: "tracabilite-soins-institut-de-beaute",
+    title: "Traçabilité des soins esthétiques : organiser le suivi des soins en institut de beauté",
+    metaTitle: "Traçabilité des soins esthétiques en institut",
+    description:
+      "Traçabilité des soins esthétiques : protocoles d'équipe, lots et réglages, cures en plusieurs séances, photos avant/après, réclamation et RGPD en institut.",
+    excerpt:
+      "Protocoles communs, produits et numéros de lot, réglages d'appareil, cures en plusieurs séances, photos avant/après et gestion d'une réclamation : comment mettre en place une vraie traçabilité des soins dans votre institut.",
+    category: "Documentation & formulaires",
+    keywords: [
+      "traçabilité des soins esthétiques",
+      "suivi des soins institut de beauté",
+      "protocole de soin esthétique",
+      "logiciel institut de beauté",
+      "photos avant après consentement",
+      "dossier cliente esthétique",
+      "réclamation cliente institut de beauté",
+    ],
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readMinutes: 8,
+    answer:
+      "La traçabilité des soins esthétiques consiste à pouvoir retrouver, pour chaque cliente et chaque séance, qui a réalisé le soin, selon quel protocole, avec quels produits (et numéros de lot), quels réglages d'appareil et quel résultat. Elle repose sur des protocoles communs à toute l'équipe, une routine avant/pendant/après le soin, des photos prises selon une méthode fixe avec le consentement de la cliente, et des règles claires d'accès et de conservation conformes au RGPD.",
+    takeaways: [
+      "La traçabilité ne se résume pas à une fiche : c'est un système d'équipe (protocoles, routine, contrôles).",
+      "Notez les numéros de lot des produits sensibles et les réglages exacts des appareils, pas seulement leur nom.",
+      "Une cure en plusieurs séances se suit séance par séance, avec un point de départ et des photos comparables.",
+      "En cas de réclamation, un dossier daté et factuel vaut mieux que tous les souvenirs.",
+      "Les données de santé de vos clientes sont des données sensibles : accès limité, durée de conservation écrite, pas de photos sur un téléphone personnel.",
+    ],
+    intro: [
+      "Un mardi matin, une cliente appelle : depuis son peeling de vendredi, sa peau est rouge et tiraille. Elle veut savoir quel produit a été utilisé, combien de temps il a été posé, et si c'est la même chose que la dernière fois. L'esthéticienne qui l'a reçue est en congé. Que trouvez-vous dans son dossier ? Si la réponse est « une ligne au crayon, peeling, RAS », vous voyez tout de suite le problème.",
+      "Nous avons déjà publié un guide sur la fiche cliente et la fiche technique esthétique, avec les rubriques à remplir pour chaque famille de soins. Cet article va plus loin : il traite du **suivi des soins** comme d'une organisation d'institut. Comment harmoniser les pratiques de l'équipe, tracer les produits et les réglages, suivre une cure, prendre des photos exploitables, répondre à une réclamation et conserver tout cela dans le respect du RGPD.",
+    ],
+    sections: [
+      {
+        heading: "Pourquoi la traçabilité des soins esthétiques est-elle indispensable ?",
+        paragraphs: [
+          "La fiche technique répond à la question « qu'a-t-on fait à cette cliente ? ». La traçabilité va un cran plus loin : elle permet de reconstituer une séance plusieurs mois après, même si la personne qui l'a réalisée n'est plus là, et de relier un incident à un produit, un réglage ou une étape du protocole.",
+          "Dans un institut où plusieurs personnes se partagent les clientes, elle remplit quatre fonctions très concrètes.",
+        ],
+        bullets: [
+          "**Protection** : en cas de réaction ou de contestation, vous montrez ce qui a été fait, quand et par qui, au lieu de vous fier à la mémoire.",
+          "**Qualité constante** : un résultat obtenu une fois peut être reproduit, parce que le protocole et les réglages sont connus.",
+          "**Continuité** : une collègue reprend la cure d'une cliente sans repartir de zéro ni lui reposer toutes les questions.",
+          "**Réactivité produit** : si un fournisseur rappelle un lot, vous savez quelles clientes ont reçu ce lot et quand.",
+        ],
+      },
+      {
+        heading: "Comment définir un protocole de soin esthétique commun à toute l'équipe ?",
+        paragraphs: [
+          "Sans protocole écrit, chaque esthéticienne réalise « son » soin visage. Les résultats varient, et la documentation aussi : l'une note tout, l'autre rien. Un **protocole de soin esthétique** décrit, pour chaque prestation de votre carte, les étapes, les produits, les temps de pose, les contre-indications à vérifier et ce qui doit être documenté à la fin.",
+          "Le protocole n'a pas besoin d'être long. Une page par soin suffit, à condition qu'elle soit la même pour tout le monde et qu'elle soit mise à jour quand vous changez de marque ou d'appareil. Indiquez une date de version : vous saurez ainsi quel protocole s'appliquait au moment d'une séance donnée.",
+        ],
+        steps: [
+          "Listez les soins de votre carte et regroupez-les par famille (visage, épilation, laser et lumière pulsée, cils et sourcils, ongles, maquillage permanent).",
+          "Pour chaque soin, écrivez les étapes dans l'ordre, avec produits, temps de pose et réglages de référence.",
+          "Ajoutez les contre-indications à vérifier avant de commencer, en lien avec votre questionnaire de santé.",
+          "Définissez les informations obligatoires à documenter à la fin du soin, et celles qui sont facultatives.",
+          "Faites valider le protocole par l'équipe lors d'une courte réunion, puis datez-le.",
+          "Relisez les protocoles au moins une fois par an, ou à chaque changement de produit ou d'appareil.",
+        ],
+        callout:
+          "Conseil pratique : transformez la partie « à documenter » de chaque protocole en modèle de formulaire. L'équipe n'a plus à se demander quoi noter, le modèle le lui rappelle.",
+      },
+      {
+        heading: "Produits, numéros de lot et réglages : que faut-il tracer selon le soin ?",
+        paragraphs: [
+          "Le détail des rubriques par soin figure dans notre guide sur la fiche technique. Pour la traçabilité, l'essentiel est d'identifier ce qui pourrait expliquer une réaction ou un résultat inattendu, et de le noter de façon assez précise pour être retrouvé : la référence exacte plutôt que « crème hydratante », la valeur du réglage plutôt que « réglage habituel ».",
+          "Le tableau ci-dessous indique, pour les principales familles de soins, les éléments qui méritent une traçabilité renforcée.",
+        ],
+        table: {
+          headers: ["Soin", "Produits et lots", "Réglages et paramètres", "Suivi à prévoir"],
+          rows: [
+            ["Soin visage, peeling", "Référence de l'actif ou du peeling, concentration, numéro de lot", "Temps de pose, nombre de couches, neutralisation", "Réaction à 24-48 h, consignes de soleil"],
+            ["Épilation laser / lumière pulsée", "Gel de contact si besoin", "Appareil, pièce à main, fluence ou niveau, durée d'impulsion, phototype noté", "Réaction, intervalle avant la séance suivante"],
+            ["Cils et sourcils", "Colle, produit de rehaussement ou teinture, numéro de lot", "Temps de pose de chaque étape, courbure, épaisseur", "Tenue, éventuelle irritation"],
+            ["Ongles", "Base, gel ou vernis semi-permanent, références", "Temps de catalyse, lampe utilisée", "Décollement, sensibilité"],
+            ["Épilation à la cire", "Type de cire, numéro de lot si changement de fournisseur", "Température de la cire, zones", "Rougeurs, poils incarnés"],
+            ["Maquillage permanent", "Pigments, numéros de lot, aiguilles", "Zone, technique, profondeur indiquée par le protocole", "Cicatrisation, date de retouche"],
+          ],
+        },
+        callout:
+          "Pour les produits sensibles (peelings, colles, pigments), conservez aussi dans l'institut la fiche du fournisseur et la date d'ouverture du flacon : relier un lot à une date et à une cliente devient alors immédiat.",
+      },
+      {
+        heading: "Comment assurer le suivi des soins sur une série de séances ?",
+        paragraphs: [
+          "Les cures (épilation laser, peelings successifs, soins anti-taches, programmes minceur) sont les prestations où la traçabilité compte le plus. La cliente paie souvent pour un résultat sur plusieurs mois, et le résultat dépend de la régularité des séances et de l'évolution des réglages.",
+          "Considérez chaque cure comme un petit dossier dans le dossier cliente esthétique : un point de départ documenté, puis une séance après l'autre, avec ce qui a changé. Lorsque plusieurs collègues interviennent, chacune doit pouvoir lire en trente secondes où en est la cliente.",
+        ],
+        bullets: [
+          "**Séance zéro** : diagnostic de départ, objectif convenu avec la cliente, photos de référence et consentement signé.",
+          "**Numérotation** : indiquez « séance 3 sur 6 » plutôt qu'une simple date, pour éviter les confusions.",
+          "**Évolution des réglages** : notez pourquoi un paramètre a été augmenté ou diminué, pas seulement la nouvelle valeur.",
+          "**Intervalles** : notez la date conseillée pour la séance suivante et vérifiez qu'elle a été respectée.",
+          "**Bilan intermédiaire** : à mi-parcours, comparez les photos avec la cliente et ajustez l'objectif si besoin.",
+          "**Clôture** : photos finales, résultat obtenu et conseils d'entretien.",
+        ],
+      },
+      {
+        heading: "Photos avant/après : quel consentement et quel protocole photo ?",
+        paragraphs: [
+          "Une photo avant/après n'a de valeur que si elle est comparable et si elle a été prise avec l'accord de la cliente. Sur un visage, une photo fait partie des données personnelles, et lorsqu'elle montre une affection de la peau elle peut révéler une information de santé. Demandez donc un **consentement** clair, distinct pour deux usages : la photo dans le dossier, à des fins de suivi, et une éventuelle publication (site, réseaux sociaux), qui demande une autorisation séparée que la cliente peut refuser sans conséquence sur son soin.",
+          "Pour que les photos soient comparables d'une séance à l'autre, fixez un protocole photo identique pour toute l'équipe.",
+        ],
+        bullets: [
+          "Même endroit de la cabine, même fond neutre, même éclairage (évitez la lumière du jour qui change).",
+          "Mêmes angles à chaque fois : face, profil gauche, profil droit, ou zone traitée cadrée de la même façon.",
+          "Peau démaquillée et propre, cheveux attachés, sans filtre ni retouche.",
+          "Même distance et, si possible, même appareil.",
+          "Photo prise avant le soin, puis à la fin de la séance ou à la séance suivante selon le protocole.",
+          "Enregistrement directement dans le dossier de la cliente, jamais dans la galerie d'un téléphone personnel.",
+        ],
+        callout:
+          "Les photos stockées sur le smartphone d'une collaboratrice échappent à votre contrôle : synchronisation automatique dans un cloud personnel, départ de la personne, perte du téléphone. C'est l'une des fuites de données les plus fréquentes en institut.",
+      },
+      {
+        heading: "Réclamation cliente : comment le dossier vous aide-t-il ?",
+        paragraphs: [
+          "Une réclamation commence souvent par un message ou un appel chargé d'émotion. Le dossier vous permet de répondre avec des faits plutôt qu'avec des impressions, et de montrer à la cliente que vous prenez la situation au sérieux. Il ne remplace pas un avis juridique ou celui de votre assurance responsabilité civile professionnelle, mais c'est la première pièce qu'on vous demandera.",
+          "Gardez une règle d'or : on ne modifie jamais après coup une note de soin. Si une précision est nécessaire, on ajoute une note complémentaire datée, signée par la personne qui l'écrit.",
+        ],
+        steps: [
+          "Écoutez la cliente, notez sa demande et la date de son appel dans son dossier, sans discuter les responsabilités à chaud.",
+          "Ouvrez la fiche de la séance concernée : protocole, produits et lots, réglages, réaction notée, consignes remises.",
+          "Vérifiez le questionnaire de santé et le consentement signés avant le soin, et s'ils étaient à jour.",
+          "Proposez de voir la cliente rapidement et prenez des photos selon votre protocole habituel.",
+          "Documentez l'échange, ce qui a été proposé et la suite prévue, dans une note complémentaire datée.",
+          "Si un produit est en cause, prévenez le fournisseur avec la référence et le numéro de lot, et contactez votre assureur en cas de dommage.",
+        ],
+      },
+      {
+        heading: "Combien de temps conserver le dossier cliente esthétique et que dit le RGPD ?",
+        paragraphs: [
+          "Un dossier de suivi des soins contient presque toujours des données de santé : allergies, traitements en cours, grossesse, réactions de la peau. Le RGPD les classe parmi les **catégories particulières de données**, dont le traitement est en principe interdit sauf exception, par exemple le consentement explicite de la personne. Concrètement : ne collectez que ce qui sert au soin, informez la cliente, limitez l'accès aux personnes qui en ont besoin et sécurisez le stockage.",
+          "Il n'existe pas une durée de conservation unique valable pour tous les instituts. Le principe est de garder les données aussi longtemps que nécessaire pour le suivi des soins et pour faire face à une éventuelle réclamation ou action en justice dans les délais de prescription, puis de les supprimer ou de les anonymiser. Écrivez votre règle de conservation (par exemple : suppression après une période d'inactivité définie), appliquez-la réellement et, pour un cas particulier, demandez conseil à un professionnel du droit ou consultez les ressources de la CNIL. Ces éléments sont une information générale, pas un conseil juridique.",
+        ],
+        bullets: [
+          "Accès par identifiant personnel, avec des rôles adaptés : toutes les collaboratrices n'ont pas besoin de tout voir.",
+          "Pas de dossiers papier ouverts à l'accueil ni de classeurs non fermés à clé.",
+          "Notes factuelles et respectueuses : la cliente peut demander à consulter ce qui est écrit sur elle.",
+          "Une règle de conservation écrite et une date de revue dans l'année.",
+          "Un registre des traitements à jour, qui mentionne le suivi des soins.",
+        ],
+      },
+      {
+        heading: "Papier ou logiciel institut de beauté : quelle solution pour la traçabilité ?",
+        paragraphs: [
+          "Le papier peut fonctionner dans un très petit institut, mais il atteint vite ses limites dès que l'on veut retrouver toutes les clientes d'un lot, comparer des photos sur six séances ou permettre à une collègue de consulter un dossier depuis une autre cabine. Il est aussi plus difficile à protéger : une fiche oubliée sur un comptoir est une fuite de données.",
+          "Un **logiciel institut de beauté** apporte surtout de la régularité : des modèles identiques pour toute l'équipe, des entrées datées et rattachées à leur auteur, et des photos rangées au bon endroit. Dans Treatflow, chaque soin se documente avec notes, paramètres, produits et photos avant/après, y compris par dictée vocale ; le questionnaire et le consentement se signent en ligne via un lien envoyé avant le rendez-vous, et l'éditeur de formulaires par glisser-déposer permet de transformer vos protocoles en modèles. Les données sont chiffrées et hébergées sur des serveurs européens à Francfort, avec sauvegardes quotidiennes et export complet à tout moment. Vous pouvez le tester 14 jours gratuitement, sans carte bancaire.",
+        ],
+        bullets: [
+          "Les protocoles sont-ils écrits, datés et connus de toute l'équipe ?",
+          "Chaque séance indique-t-elle l'auteur, les produits, les lots sensibles et les réglages ?",
+          "Les cures sont-elles numérotées, avec photos de départ et intervalles suivis ?",
+          "Les photos suivent-elles un protocole fixe et sont-elles stockées hors des téléphones personnels ?",
+          "Les consentements (soin, photos, publication) sont-ils signés et rangés dans le dossier ?",
+          "Une règle de conservation écrite existe-t-elle et est-elle appliquée ?",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Quelle différence entre fiche technique et traçabilité des soins ?",
+        a: "La fiche technique décrit une séance. La traçabilité est l'organisation qui permet de relier toutes les séances, les produits, les lots, les réglages et les personnes, pour pouvoir reconstituer ce qui s'est passé et réagir en cas de problème.",
+      },
+      {
+        q: "Faut-il vraiment noter les numéros de lot ?",
+        a: "Pour les produits sensibles comme les peelings, les colles à cils ou les pigments de maquillage permanent, c'est fortement recommandé. En cas de réaction ou de rappel par le fournisseur, vous retrouvez immédiatement les clientes concernées.",
+      },
+      {
+        q: "Une cliente peut-elle refuser les photos avant/après ?",
+        a: "Oui. Le soin peut être réalisé sans photo ; notez simplement le refus dans le dossier. L'accord pour la photo de suivi et l'accord pour une publication sont deux consentements distincts, et la cliente peut retirer son accord à tout moment.",
+      },
+      {
+        q: "Peut-on corriger une note de soin après coup ?",
+        a: "Évitez de modifier une note existante. Ajoutez plutôt une note complémentaire datée qui précise ou corrige l'information : l'historique reste lisible et crédible en cas de réclamation.",
+      },
+      {
+        q: "Combien de temps garder les photos et les dossiers des clientes ?",
+        a: "Aucune durée unique ne s'applique à tous les instituts. Conservez les données tant qu'elles sont utiles au suivi et à une éventuelle réclamation, fixez une règle écrite et appliquez-la. Pour un cas précis, consultez la CNIL ou un conseil juridique.",
+      },
+    ],
+    related: [
+      { pageKey: "treatment-documentation", label: "Suivi et documentation des soins" },
+      { pageKey: "client-records", label: "Dossiers clientes numériques" },
+      { pageKey: "forms", label: "Questionnaires et consentements numériques" },
+    ],
+    sources: [
+      { label: "CNIL – Commission nationale de l'informatique et des libertés", url: "https://www.cnil.fr" },
+      { label: "Règlement (UE) 2016/679 (RGPD) sur EUR-Lex", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" },
+    ],
+  },
 ];

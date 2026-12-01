@@ -2191,4 +2191,190 @@ export const posts: BlogArticle[] = [
       },
     ],
   },
+  // ---------------------------------------------------------------------------
+  {
+    topic: "treatment-documentation-guide",
+    lang: "it",
+    slug: "scheda-trattamento-centro-estetico",
+    title: "Scheda trattamento nel centro estetico: cosa annotare a ogni seduta (con tabella e checklist)",
+    metaTitle: "Scheda trattamento centro estetico: guida pratica",
+    description:
+      "Scheda trattamento e scheda tecnica estetica: cosa annotare a ogni seduta, foto prima e dopo con consenso, privacy, conservazione e una routine da 3 minuti.",
+    excerpt:
+      "La scheda trattamento è il diario di ogni seduta: parametri, prodotti, reazioni e foto. Ecco cosa annotare per viso, laser, ciglia, unghie, ceretta e trucco permanente, e come farlo in pochi minuti.",
+    category: "Documentazione",
+    keywords: [
+      "scheda trattamento centro estetico",
+      "scheda tecnica estetica",
+      "documentazione trattamenti estetici",
+      "scheda cliente estetista",
+      "foto prima e dopo consenso",
+      "gestionale centro estetico",
+      "scheda trattamento laser",
+    ],
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readMinutes: 8,
+    answer:
+      "La scheda trattamento (o scheda tecnica) registra cosa è successo in ogni singola seduta: data, operatrice, zona trattata, prodotti, parametri, reazioni della pelle, consigli dati e foto prima e dopo. Compilarla subito dopo il trattamento, con campi standard uguali per tutto il team, ti protegge in caso di contestazioni, rende i risultati ripetibili e permette a una collega di continuare il percorso senza ricominciare da zero.",
+    takeaways: [
+      "La scheda cliente descrive la persona; la scheda trattamento descrive la seduta. Ti servono entrambe.",
+      "Annota sempre gli stessi elementi minimi: data, operatrice, zona, prodotti con lotto se rilevante, parametri, reazioni e consigli post-trattamento.",
+      "Le foto prima e dopo richiedono un consenso specifico, luce e inquadrature costanti e un archivio sicuro, mai il telefono personale.",
+      "Le informazioni sulla salute sono categorie particolari di dati secondo il GDPR: accesso limitato, regola di conservazione scritta e cancellazione quando non servono più.",
+      "Un modello comune per il team vale più di note lunghe: poche voci obbligatorie, compilate subito, sempre nello stesso posto.",
+    ],
+    intro: [
+      "Una cliente torna dopo tre settimane per la seconda seduta di peeling e ti chiede: “L'altra volta quanto l'avevi lasciato in posa?”. La collega che l'aveva trattata è in ferie, sul foglio c'è scritto solo “peeling, ok”. Da lì inizi a indovinare, e indovinare non è il modo migliore di lavorare sulla pelle di qualcuno.",
+      "Se hai già sistemato scheda cliente e anamnesi, il passo successivo è la **scheda trattamento**: la documentazione dei trattamenti estetici seduta per seduta. In questa guida trovi perché conviene, cosa annotare per ogni tipo di trattamento, una routine veloce prima, durante e dopo la seduta, le regole per le foto prima e dopo con consenso, le indicazioni di privacy e gli errori più comuni. Sono indicazioni pratiche e generali, non consulenza legale.",
+    ],
+    sections: [
+      {
+        heading: "Perché la scheda trattamento è così importante nel centro estetico?",
+        paragraphs: [
+          "La scheda cliente estetista ti dice chi è la persona: contatti, fototipo, allergie, farmaci, consensi. La scheda trattamento ti dice **cosa hai fatto, come e con quale risultato** in ogni singola seduta. Sono due documenti diversi e complementari: il primo si aggiorna di tanto in tanto, il secondo cresce a ogni appuntamento.",
+          "I motivi per tenerla con cura sono concreti:",
+        ],
+        bullets: [
+          "**Tutela in caso di contestazioni**: se una cliente segnala un arrossamento prolungato o un risultato che non la soddisfa, una nota scritta al momento, con parametri, prodotti, reazioni e consigli dati, vale molto più di un ricordo.",
+          "**Risultati ripetibili**: sai quale concentrazione, quale tempo di posa o quale curvatura ha funzionato e puoi ripartire da lì, invece di ricominciare ogni volta.",
+          "**Continuità nel team**: quando una collega prende in carico la cliente, trova lo storico completo e non deve farle rispondere di nuovo alle stesse domande.",
+          "**Percorsi pianificabili**: nei cicli di laser, peeling o trattamenti viso vedi a colpo d'occhio a che punto sei e quando conviene fissare la prossima seduta.",
+          "**Fiducia della cliente**: chi vede che annoti tutto con precisione percepisce professionalità e si affida più volentieri.",
+        ],
+      },
+      {
+        heading: "Cosa annotare nella scheda tecnica estetica per ogni trattamento?",
+        paragraphs: [
+          "Alcune voci valgono per qualsiasi seduta: **data e ora, operatrice, trattamento eseguito, zona trattata, prodotti usati, reazioni osservate, consigli post-trattamento e prossimo passo**. Se dopo l'ultima visita è cambiato qualcosa nella salute della cliente (un nuovo farmaco, una gravidanza, un'esposizione al sole), annotalo e aggiorna l'anamnesi prima di procedere.",
+          "Poi ogni trattamento ha i suoi dettagli. Questa tabella è un punto di partenza da adattare alle tue tecniche e ai tuoi prodotti:",
+        ],
+        table: {
+          headers: ["Trattamento", "Cosa annotare in più", "Perché serve"],
+          rows: [
+            ["Trattamento viso e peeling", "Stato della pelle, prodotto e concentrazione, tempo di posa, numero di passate, reazioni (arrossamento, bruciore)", "Dosare la seduta successiva e dimostrare cosa hai fatto"],
+            ["Epilazione laser e IPL", "Fototipo, zona, apparecchio e manipolo, parametri (energia, durata dell'impulso, spot), test spot, raffreddamento, esposizione recente al sole", "Aumentare i parametri in modo graduale e sicuro, seduta dopo seduta"],
+            ["Extension ciglia e laminazione", "Curvatura, spessore e lunghezze, mappa delle ciglia, colla usata, tempi di posa della laminazione, sensibilità agli occhi", "Rifare lo stesso effetto al refill senza tentativi"],
+            ["Sopracciglia e tinture", "Forma e misure, colore e miscela, tempo di posa, eventuale patch test", "Ottenere sempre la stessa tonalità"],
+            ["Onicotecnica", "Sistema (gel, semipermanente, acrilico), forma e lunghezza, colori con codice, condizioni dell'unghia naturale", "Ripetere il lavoro e notare per tempo unghie fragili o problemi"],
+            ["Ceretta ed epilazione", "Tipo di cera e temperatura, zone, reazioni, peli incarniti, prodotti post-epilazione consigliati", "Evitare irritazioni e adattare la tecnica"],
+            ["Trucco permanente e microblading", "Pigmenti e lotti, ago o configurazione, profondità e tecnica, forma approvata (con foto), anestetico topico se previsto, data del ritocco", "Ritocchi coerenti e tracciabilità dei materiali"],
+          ],
+        },
+      },
+      {
+        heading: "Come compilare la scheda trattamento in pochi minuti? La routine prima, durante e dopo",
+        paragraphs: [
+          "La documentazione funziona solo se diventa un'abitudine veloce. Il segreto è dividerla in tre momenti brevi, invece di rimandarla a fine giornata quando i dettagli sono già sfumati.",
+        ],
+        steps: [
+          "**Prima della seduta**: apri la scheda della cliente, leggi le note dell'ultima volta e controlla che anamnesi e consenso informato siano aggiornati e firmati.",
+          "**Inizio seduta**: chiedi se è cambiato qualcosa (farmaci, sole, gravidanza, reazioni dopo l'ultimo trattamento) e annotalo. Se servono, scatta le foto “prima”.",
+          "**Durante**: segna subito i parametri e i prodotti che cambiano rispetto alla volta precedente, non a memoria dopo.",
+          "**Fine seduta**: annota le reazioni osservate, scatta le foto “dopo” e scrivi i consigli che hai dato a voce (crema solare, niente sauna, cosa fare se compare un arrossamento).",
+          "**Entro pochi minuti**: completa la nota, indica il prossimo passo consigliato (es. seduta tra 4-6 settimane) e firma o salva con il tuo nome. Tutto questo richiede di solito 2-3 minuti, se il modello è pronto.",
+        ],
+        callout:
+          "Trucco utile: scrivi i consigli post-trattamento come li hai detti alla cliente. Se in seguito sorge un dubbio, sai esattamente cosa le era stato raccomandato.",
+      },
+      {
+        heading: "Foto prima e dopo: come gestire consenso, luce e archivio?",
+        paragraphs: [
+          "Le foto sono la parte più preziosa della documentazione dei trattamenti estetici, perché mostrano l'evoluzione meglio di qualsiasi descrizione. Sono però anche dati personali, e se ritraggono il viso o mostrano condizioni della pelle vanno trattate con particolare attenzione.",
+          "Per le foto prima e dopo il **consenso** deve essere specifico e separato: un conto è usarle nella scheda per documentare il trattamento, un altro è pubblicarle su Instagram o sul sito. Chiedi i due permessi distintamente, spiega a cosa servono e ricorda alla cliente che può ritirare il consenso alla pubblicazione in qualsiasi momento.",
+        ],
+        bullets: [
+          "Stessa luce ogni volta: possibilmente luce naturale diffusa o una lampada fissa, senza flash diretto.",
+          "Stesso sfondo neutro e stessa distanza; per il viso, inquadrature fisse (frontale, profilo destro e sinistro).",
+          "Pelle pulita, senza trucco, nella stessa posizione e con la stessa espressione.",
+          "Foto “prima” all'inizio della seduta e “dopo” a fine seduta o al controllo successivo, sempre con la data.",
+          "Archiviale nella scheda della cliente su un sistema protetto da password, **non nella galleria del telefono personale**, dove si sincronizzano con cloud privati e si mescolano alle foto di famiglia.",
+          "Se usi un tablet o un telefono del centro, attiva il blocco schermo e cancella le foto dal dispositivo dopo averle salvate nella scheda.",
+        ],
+      },
+      {
+        heading: "Privacy e GDPR: per quanto tempo conservare la documentazione dei trattamenti?",
+        paragraphs: [
+          "Nella scheda trattamento finiscono spesso informazioni sulla salute: reazioni cutanee, allergie, farmaci, condizioni della pelle. Per il GDPR sono **categorie particolari di dati** e richiedono più tutele. In Italia l'autorità di controllo è il **Garante per la protezione dei dati personali** (Garante Privacy). Le regole di base sono poche ma vanno rispettate davvero:",
+        ],
+        bullets: [
+          "Informa la cliente con un'informativa chiara su quali dati raccogli, perché e per quanto tempo.",
+          "Raccogli solo ciò che serve per eseguire il trattamento in sicurezza (principio di minimizzazione).",
+          "Limita l'accesso: ogni collaboratrice vede ciò che le serve per lavorare, con credenziali personali.",
+          "Proteggi i dati: armadio chiuso a chiave per la carta, crittografia e backup per il digitale.",
+          "Rispondi alle richieste della cliente di accesso, copia o cancellazione dei suoi dati.",
+        ],
+        callout:
+          "Sulla conservazione non esiste un'unica durata valida per tutti. Il principio del GDPR è conservare i dati solo per il tempo necessario allo scopo e, in più, per il periodo in cui potrebbero servirti per difenderti da eventuali reclami, tenendo conto dei termini di prescrizione. Stabilisci una regola di conservazione scritta (quanto tieni le schede dopo l'ultima visita, quando cancelli o anonimizzi) e falla verificare da un consulente privacy o da un avvocato. Questa è un'informazione generale, non una consulenza legale.",
+      },
+      {
+        heading: "Scheda trattamento cartacea o digitale: cosa conviene?",
+        paragraphs: [
+          "La carta sembra semplice, ma con il tempo mostra i suoi limiti: grafie illeggibili, fogli persi, foto che restano nei telefoni, raccoglitori da proteggere e nessun modo rapido per cercare “tutte le sedute laser con energia aumentata”. Quando lavorate in più persone, il foglio è sempre nel posto sbagliato.",
+          "Una scheda digitale in un gestionale per centro estetico mette insieme note, parametri, prodotti e foto nella stessa scheda della cliente, accessibile da computer, tablet o smartphone e protetta da accessi personali. Con **Treatflow**, ad esempio, documenti ogni trattamento con note, parametri, prodotti e foto prima e dopo, anche dettando a voce invece di digitare con i guanti. Lo storico compare nella scheda cliente insieme ad anamnesi e consenso informato con firma digitale, che la cliente può compilare tramite link prima dell'appuntamento. I dati sono crittografati su server UE a Francoforte, con backup giornalieri, ed esportabili in qualsiasi momento; le clienti esistenti si importano da un file CSV.",
+          "La documentazione dei trattamenti è già inclusa nel piano Basic a 39 € al mese, che comprende gestione clienti, moduli e documentazione ma non l'agenda; con Booking a 59 € al mese aggiungi agenda, prenotazioni online e promemoria via email (prezzi IVA esclusa). Puoi provarlo gratis per 14 giorni, senza carta di credito.",
+        ],
+      },
+      {
+        heading: "Come creare uno standard comune per tutto il team?",
+        paragraphs: [
+          "Se ogni operatrice documenta a modo suo, la scheda smette di essere utile proprio quando serve: nel passaggio da una collega all'altra. Serve uno standard semplice, scritto e condiviso.",
+          "Prepara un **modello per ogni categoria di trattamento** con le voci della tabella qui sopra, distinguendo i campi obbligatori da quelli facoltativi. Usate le stesse unità di misura e gli stessi nomi dei prodotti, concordate abbreviazioni chiare (o evitatele) e decidete chi controlla, ad esempio una volta al mese, alcune schede a campione. Le note interne del team, come “preferisce non parlare durante il trattamento”, vanno separate dalle osservazioni tecniche e devono restare rispettose: la cliente può chiedere di vedere i suoi dati.",
+          "Quando entra una nuova collaboratrice, mostra due o tre schede compilate bene come esempio. Impara più da un buon esempio che da una lunga spiegazione.",
+        ],
+      },
+      {
+        heading: "Quali errori evitare nella documentazione dei trattamenti estetici?",
+        paragraphs: [
+          "Gli errori più frequenti non dipendono dalla mancanza di tempo, ma dalla mancanza di un metodo. Ecco i più comuni:",
+        ],
+        bullets: [
+          "Note generiche come “tutto ok” o “solito trattamento”, che non dicono nulla a chi legge dopo.",
+          "Compilare la scheda a fine giornata, a memoria, quando i parametri si confondono tra una cliente e l'altra.",
+          "Non annotare i consigli post-trattamento dati a voce.",
+          "Foto senza consenso, con luce diversa ogni volta o salvate nel telefono personale.",
+          "Anamnesi non aggiornata prima di un trattamento nuovo o dopo un cambio di farmaci.",
+          "Commenti personali o giudizi sulla cliente scritti nella scheda.",
+          "Nessuna regola su quanto conservare e quando cancellare i dati.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Che differenza c'è tra scheda cliente e scheda trattamento?",
+        a: "La scheda cliente raccoglie i dati della persona: contatti, anamnesi, consensi e preferenze. La scheda trattamento documenta ogni singola seduta con data, operatrice, prodotti, parametri, reazioni, consigli e foto. Nella pratica la scheda trattamento è lo storico che si aggiunge, seduta dopo seduta, alla scheda cliente.",
+      },
+      {
+        q: "La scheda trattamento è obbligatoria per l'estetista?",
+        a: "Le regole possono variare in base al trattamento e alla Regione, quindi verifica con la tua associazione di categoria o con un consulente. In ogni caso documentare le sedute è una buona pratica professionale: ti tutela in caso di contestazioni e rende il lavoro più sicuro e ripetibile, soprattutto per laser, peeling e trucco permanente.",
+      },
+      {
+        q: "Posso pubblicare le foto prima e dopo sui social?",
+        a: "Solo con un consenso specifico della cliente per la pubblicazione, distinto da quello per la documentazione interna. Spiega dove verranno pubblicate e ricorda che può ritirare il consenso in qualsiasi momento; in quel caso rimuovi le foto dai tuoi canali.",
+      },
+      {
+        q: "Per quanto tempo devo conservare le schede trattamento?",
+        a: "Per il tempo necessario allo scopo e al periodo in cui potrebbero servirti in caso di reclami o contestazioni, tenendo conto dei termini di prescrizione. Fissa una regola scritta e falla verificare da un consulente privacy o da un avvocato: è un'indicazione generale, non una consulenza legale.",
+      },
+      {
+        q: "Come faccio a documentare se ho i guanti e poco tempo?",
+        a: "Prepara modelli con campi già pronti per ogni trattamento, così annoti solo ciò che cambia. In alternativa usa la dettatura vocale: in Treatflow puoi dettare la nota del trattamento invece di scriverla, e la salvi direttamente nella scheda della cliente.",
+      },
+    ],
+    related: [
+      { pageKey: "treatment-documentation", label: "Documentazione dei trattamenti con note vocali" },
+      { pageKey: "client-records", label: "Schede clienti con storico e foto" },
+      { pageKey: "forms", label: "Anamnesi e consenso informato digitali" },
+    ],
+    sources: [
+      {
+        label: "EUR-Lex: Regolamento (UE) 2016/679 (GDPR)",
+        url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      },
+      {
+        label: "Garante per la protezione dei dati personali",
+        url: "https://www.garanteprivacy.it/",
+      },
+    ],
+  },
 ];

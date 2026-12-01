@@ -21,7 +21,8 @@ export type BlogTopicId =
   | "win-back-clients"
   | "es-online-agenda-beauty-centre"
   | "open-beauty-salon"
-  | "fr-client-record-beauty-institute";
+  | "fr-client-record-beauty-institute"
+  | "treatment-documentation-guide";
 
 export type BlogSection = {
   /** H2 des Abschnitts. Gern als Frage formuliert (wird von KI-Tools gern zitiert). */

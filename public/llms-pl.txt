@@ -107,6 +107,7 @@ Tak. Przy płatności miesięcznej możesz zrezygnować w każdej chwili ze skut
   - [Opinie Google dla salonu kosmetycznego](https://www.treatflow.io/pl/blog/opinie-google-salon-kosmetyczny): kiedy i jak prosić o opinię, co jest zakazane, szablony i odpowiedzi na negatywne opinie
   - [Jak odzyskać klientki w salonie kosmetycznym](https://www.treatflow.io/pl/blog/jak-odzyskac-klientki-salon-kosmetyczny): segmenty, terminy, gotowe wiadomości, oferty bez rabatów i RODO
   - [Jak otworzyć salon kosmetyczny](https://www.treatflow.io/pl/blog/jak-otworzyc-salon-kosmetyczny): koncepcja, koszty, CEIDG, ZUS i sanepid, lokal, cennik, RODO i plan otwarcia
+  - [Karta zabiegowa](https://www.treatflow.io/pl/blog/karta-zabiegowa-dokumentacja-zabiegow): co zapisywać po każdym zabiegu, zdjęcia przed i po za zgodą, RODO i przechowywanie dokumentacji
 - [Regulamin](https://www.treatflow.io/pl/regulamin): warunki korzystania z usługi
 - [Instagram](https://www.instagram.com/treatflow.io/): @treatflow.io
 

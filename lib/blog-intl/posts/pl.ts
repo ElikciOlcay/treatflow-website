@@ -2110,4 +2110,195 @@ export const posts: BlogArticle[] = [
       },
     ],
   },
+  {
+    topic: "treatment-documentation-guide",
+    lang: "pl",
+    slug: "karta-zabiegowa-dokumentacja-zabiegow",
+    title: "Karta zabiegowa: jak prowadzić dokumentację zabiegów kosmetycznych w salonie",
+    metaTitle: "Karta zabiegowa: dokumentacja zabiegów w salonie",
+    description:
+      "Karta zabiegowa krok po kroku: co zapisywać po każdym zabiegu, jak robić zdjęcia przed i po za zgodą klientki, jak długo przechowywać dokumentację i RODO.",
+    excerpt:
+      "Dobrze prowadzona karta zabiegowa chroni Cię w sporze, pozwala powtórzyć udany efekt i ułatwia pracę zespołu. Zobacz, co zapisywać po każdym zabiegu i jak robić to szybko.",
+    category: "Dokumentacja i formularze",
+    keywords: [
+      "karta zabiegowa",
+      "karta zabiegowa wzór",
+      "dokumentacja zabiegów kosmetycznych",
+      "karta klienta salon kosmetyczny",
+      "zdjęcia przed i po zgoda",
+      "program do salonu kosmetycznego",
+      "dokumentacja zabiegowa RODO",
+    ],
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readMinutes: 8,
+    answer:
+      "Karta zabiegowa to zapis każdego wykonanego zabiegu: data, osoba wykonująca, obszar, użyte produkty i parametry, reakcja skóry, zalecenia pozabiegowe oraz, za zgodą klientki, zdjęcia przed i po. Uzupełniaj ją od razu po zabiegu według jednego wzoru dla całego zespołu, a przechowuj w zabezpieczonym miejscu, bo zawiera dane o zdrowiu chronione przez RODO.",
+    takeaways: [
+      "Wywiad kosmetyczny opisuje klientkę przed zabiegiem, a karta zabiegowa opisuje, co dokładnie zrobiłaś podczas każdej wizyty. Potrzebujesz obu.",
+      "Zapisuj fakty, nie oceny: produkty, numery partii, parametry urządzenia, czas działania i reakcję skóry.",
+      "Zdjęcia przed i po rób tylko za osobną zgodą, w powtarzalnym świetle i kadrze, i nie trzymaj ich na prywatnym telefonie.",
+      "Dokumentację przechowuj tak długo, jak jest potrzebna do celu i ewentualnych roszczeń, i zapisz tę zasadę w polityce przechowywania danych.",
+      "Wspólny wzór karty zabiegowej dla całego zespołu sprawia, że każda osoba może bezpiecznie kontynuować serię zabiegów.",
+    ],
+    intro: [
+      "Klientka wraca po trzech miesiącach i prosi: „Zróbmy ten sam peeling co ostatnio, efekt był świetny”. Jeśli w karcie klienta masz tylko dopisek „peeling, OK”, zaczynasz zgadywać: jakie stężenie, ile minut, czy skóra była zaczerwieniona? A jeśli klientka twierdzi, że po zabiegu pojawiło się przebarwienie, nie masz czym udowodnić, co dokładnie zostało zrobione i jakie zalecenia przekazałaś.",
+      "Dlatego w dobrze prowadzonym salonie obok wywiadu kosmetycznego i zgody na zabieg istnieje **karta zabiegowa**, czyli dokumentacja każdego pojedynczego zabiegu. W tym poradniku dowiesz się, po co ją prowadzić, co dokładnie zapisywać przy różnych zabiegach, jak robić zdjęcia przed i po zgodnie z RODO, jak długo przechowywać dokumentację zabiegów kosmetycznych i jak wprowadzić jeden standard w zespole. Wywiadowi kosmetycznemu online poświęciliśmy osobny artykuł, tutaj skupiamy się na tym, co dzieje się w trakcie i po zabiegu.",
+    ],
+    sections: [
+      {
+        heading: "Czym jest karta zabiegowa i po co ją prowadzić?",
+        paragraphs: [
+          "Karta zabiegowa to część karty klienta, w której po każdej wizycie zapisujesz przebieg zabiegu. Wywiad kosmetyczny wypełniasz raz i aktualizujesz od czasu do czasu, a kartę zabiegową uzupełniasz **przy każdym zabiegu**. Razem tworzą historię klientki, z której widać, co działało, a co nie.",
+          "Rzetelna dokumentacja zabiegów kosmetycznych daje Ci trzy konkretne korzyści:",
+        ],
+        bullets: [
+          "**Ochrona w sporze lub reklamacji**: możesz pokazać, jakie produkty i parametry zastosowałaś, jak zareagowała skóra i jakie zalecenia przekazałaś klientce.",
+          "**Powtarzalne efekty i lepsza jakość**: przy serii zabiegów widzisz, jak skóra reaguje z wizyty na wizytę, i możesz świadomie zwiększać lub zmniejszać intensywność.",
+          "**Ciągłość pracy w zespole**: gdy klientka trafi do innej osoby, bo Ty jesteś na urlopie, koleżanka nie zaczyna od zera, tylko kontynuuje od miejsca, w którym skończyłaś.",
+        ],
+        callout:
+          "Dokumentacja działa tylko wtedy, gdy jest prowadzona regularnie. Karta uzupełniana „kiedy jest czas” ma luki dokładnie tam, gdzie najbardziej by się przydała.",
+      },
+      {
+        heading: "Co zapisywać w karcie zabiegowej po każdym zabiegu?",
+        paragraphs: [
+          "Niezależnie od rodzaju zabiegu każda karta zabiegowa powinna zawierać ten sam zestaw podstawowych informacji. Dzięki temu wpisy są porównywalne, a w razie pytań szybko znajdziesz to, czego szukasz. Dobry wzór karty zabiegowej obejmuje:",
+        ],
+        bullets: [
+          "Datę, godzinę i imię osoby, która wykonała zabieg.",
+          "Nazwę zabiegu i obszar ciała lub twarzy.",
+          "Krótką aktualizację wywiadu: czy coś się zmieniło od ostatniej wizyty (nowe leki, ciąża, opalanie, choroba skóry)?",
+          "Stan skóry przed zabiegiem, opisany konkretnie, np. „lekkie zaczerwienienie na policzkach, brak zmian zapalnych”.",
+          "Użyte produkty z nazwą, stężeniem i w miarę możliwości numerem partii.",
+          "Parametry i czas: ustawienia urządzenia, liczba przejść, czas działania preparatu.",
+          "Reakcję skóry w trakcie i bezpośrednio po zabiegu oraz ewentualne odstępstwa od planu.",
+          "Zalecenia pozabiegowe, które przekazałaś klientce, i proponowany termin kolejnej wizyty.",
+          "Informację, czy zrobiono zdjęcia przed i po, oraz odnośnik do podpisanej zgody.",
+        ],
+      },
+      {
+        heading: "Jak wygląda karta zabiegowa dla różnych zabiegów?",
+        paragraphs: [
+          "Podstawa jest wspólna, ale każdy rodzaj zabiegu ma swoje szczegóły, bez których wpis jest niepełny. Poniższa tabela pokazuje, co warto dodać do karty zabiegowej w zależności od usługi. Potraktuj ją jako punkt wyjścia do własnego wzoru, a nie zamkniętą listę.",
+        ],
+        table: {
+          headers: ["Zabieg", "Co dodatkowo zapisać", "Na co zwrócić uwagę"],
+          rows: [
+            ["Zabiegi na twarz i peelingi chemiczne", "Preparat, stężenie, pH, liczba warstw, czas działania, sposób neutralizacji", "Rumień, pieczenie, złuszczanie; ekspozycja na słońce przed zabiegiem"],
+            ["Depilacja laserowa i IPL", "Urządzenie, głowica, fluencja, czas impulsu, spot, fototyp, liczba przejść, numer zabiegu w serii", "Opalenizna, leki światłouczulające, reakcja po ostatnim zabiegu"],
+            ["Rzęsy i brwi", "Rodzaj i producent kleju, grubość, skręt i długość rzęs, henna lub farba, czas działania, odcień", "Podrażnienie oczu, reakcja na klej, wynik testu uczuleniowego"],
+            ["Stylizacja paznokci", "System (żel, hybryda, akryl), baza i top, kolor, kształt i długość, stan płytki", "Onycholiza, podrażnienia skórek, objawy nadwrażliwości"],
+            ["Depilacja woskiem", "Rodzaj wosku, temperatura, obszar, sposób pielęgnacji po zabiegu", "Leki i preparaty ścieniające skórę, np. retinoidy, otarcia, wrastające włoski"],
+            ["Makijaż permanentny", "Pigment z numerem partii, igła lub moduł, technika, znieczulenie miejscowe, kształt zaakceptowany przez klientkę", "Gojenie, zmiana koloru, termin dopigmentowania"],
+          ],
+        },
+      },
+      {
+        heading: "Jak dokumentować zabiegi szybko? Rutyna przed, w trakcie i po",
+        paragraphs: [
+          "Najczęstszy powód słabej dokumentacji to brak czasu między klientkami. Rozwiązaniem nie jest pisanie dłuższych notatek, tylko **stała rutyna**, w której każdy wpis zajmuje kilka minut. Sprawdza się taki schemat:",
+        ],
+        steps: [
+          "Przed zabiegiem otwórz kartę klienta, przeczytaj ostatni wpis i zapytaj o zmiany od poprzedniej wizyty.",
+          "Sprawdź, czy klientka ma aktualny wywiad i podpisaną zgodę na zabieg, a przy zdjęciach także zgodę na zdjęcia.",
+          "Zrób zdjęcie „przed” w ustalonym świetle i kadrze, zanim nałożysz jakikolwiek produkt.",
+          "W trakcie zabiegu notuj tylko kluczowe liczby: parametry, czas działania, odstępstwa od planu.",
+          "Po zabiegu zrób zdjęcie „po”, opisz reakcję skóry i zapisz przekazane zalecenia.",
+          "Uzupełnij kartę zabiegową, zanim przyjdzie następna klientka, a nie wieczorem z pamięci.",
+        ],
+        callout:
+          "Wpis zrobiony od razu po zabiegu jest znacznie bardziej wiarygodny niż notatka dopisana kilka dni później. W razie sporu liczy się to, co zostało zapisane na bieżąco.",
+      },
+      {
+        heading: "Zdjęcia przed i po: jaka zgoda i jak je robić?",
+        paragraphs: [
+          "Zdjęcia przed i po są najlepszym dowodem efektu i przebiegu gojenia, ale to także dane osobowe, a często również dane o zdrowiu. Potrzebujesz więc **wyraźnej zgody klientki**, najlepiej osobnej od zgody na zabieg. Rozdziel w niej dwa cele: zdjęcia do dokumentacji w karcie klienta oraz publikację w mediach społecznościowych lub na stronie salonu. Klientka może zgodzić się na pierwsze i odmówić drugiego, a każdą zgodę może w dowolnym momencie wycofać.",
+          "Żeby zdjęcia były porównywalne, ustal w salonie stałe zasady: to samo miejsce i tło, to samo oświetlenie, ta sama odległość i te same ujęcia (np. przód, profil lewy i prawy), bez filtrów i retuszu. Zdjęcie robione za każdym razem w innym świetle nie pokaże prawdziwej zmiany.",
+          "Najważniejsza zasada: **zdjęcia klientek nie powinny lądować na prywatnym telefonie** ani w prywatnej chmurze czy na komunikatorze. Rób je urządzeniem salonu lub bezpośrednio w programie do dokumentacji, tak aby od razu trafiały do karty klienta i nie zostawały w galerii telefonu.",
+          "Przy każdym zdjęciu zapisz datę i numer zabiegu w serii, a w karcie zabiegowej zaznacz, które ujęcia wykonano. Dzięki temu po kilku miesiącach możesz pokazać klientce jej postęp obok siebie, co często motywuje do dokończenia serii i dbania o skórę w domu. Jeśli klientka nie zgodziła się na zdjęcia, opisz stan skóry słowami tym dokładniej, np. wielkość i lokalizację przebarwień czy liczbę zmian zapalnych. Pamiętaj też, że zdjęcia do publikacji wybierasz wyłącznie spośród tych, na które klientka wyraziła osobną zgodę, a w razie wątpliwości pytasz ją jeszcze raz przed wrzuceniem posta.",
+        ],
+      },
+      {
+        heading: "RODO i karta zabiegowa: jak długo przechowywać dokumentację?",
+        paragraphs: [
+          "Karta zabiegowa zawiera informacje o stanie skóry, alergiach czy przyjmowanych lekach, czyli dane dotyczące zdrowia. W RODO to **szczególne kategorie danych**, które wymagają mocniejszej ochrony. Nadzór nad przestrzeganiem przepisów sprawuje Prezes Urzędu Ochrony Danych Osobowych (UODO). W praktyce oznacza to, że dostęp do dokumentacji mają tylko osoby, które jej potrzebują, papierowe karty leżą w zamykanej szafie, a cyfrowe w systemie z hasłami i szyfrowaniem.",
+          "Jak długo przechowywać dokumentację zabiegów kosmetycznych? Dla salonów kosmetycznych nie ma jednego, uniwersalnego terminu. Obowiązuje zasada RODO: dane przechowujesz tak długo, jak są potrzebne do celu, w którym je zebrano, oraz do ewentualnego dochodzenia roszczeń lub obrony przed nimi, z uwzględnieniem okresów przedawnienia. Ustal konkretny okres dla swojego salonu, zapisz go w **pisemnej polityce przechowywania danych** i poinformuj o nim klientki w klauzuli informacyjnej. Po upływie tego okresu dane usuń lub zanonimizuj.",
+        ],
+        bullets: [
+          "Określ, kto w zespole ma dostęp do kart zabiegowych i zdjęć.",
+          "Zapisz okres przechowywania i sposób usuwania danych.",
+          "Prowadź osobną ewidencję zgód na zdjęcia i reaguj na ich wycofanie.",
+          "Regularnie sprawdzaj, czy nie trzymasz danych dłużej, niż zakłada Twoja polityka.",
+        ],
+        callout:
+          "To ogólne informacje, a nie porada prawna. Okres przechowywania i treść dokumentów dla swojego salonu najlepiej ustal z prawnikiem lub specjalistą od ochrony danych.",
+      },
+      {
+        heading: "Papierowa czy elektroniczna karta zabiegowa?",
+        paragraphs: [
+          "Papierowa karta zabiegowa jest tania i prosta na start, ale ma wyraźne słabości: odręczne notatki bywają nieczytelne, karty giną lub są w szafie, gdy pracujesz w innym gabinecie, zdjęć nie da się do nich dołączyć, a usunięcie danych po okresie przechowywania wymaga ręcznego przeglądania segregatorów. Elektroniczna dokumentacja rozwiązuje większość tych problemów, o ile program do salonu kosmetycznego przechowuje dane bezpiecznie.",
+          "W Treatflow dokumentujesz każdy zabieg w karcie klienta: notatki, parametry, użyte produkty oraz zdjęcia przed i po, a notatkę możesz też podyktować głosowo zaraz po zabiegu. Wywiad i zgody z podpisem elektronicznym klientka wypełnia online przez link przed wizytą, a własne wzory przygotujesz w edytorze „przeciągnij i upuść” lub wybierzesz z biblioteki gotowych formularzy. Dane są szyfrowane i przechowywane na serwerach w UE we Frankfurcie, z codzienną kopią zapasową i możliwością pełnego eksportu w każdej chwili. Dotychczasową listę klientów zaimportujesz z pliku CSV. Dokumentacja zabiegów jest dostępna już w planie Basic za 39 € miesięcznie, a plan Booking za 59 € miesięcznie dodaje kalendarz, rezerwacje online i przypomnienia e-mail (ceny netto, bez VAT). Możesz przetestować wszystko 14 dni za darmo, bez podawania karty.",
+        ],
+      },
+      {
+        heading: "Jak wprowadzić jeden standard w zespole i jakich błędów unikać?",
+        paragraphs: [
+          "Gdy w salonie pracuje kilka osób, każda ma naturalnie własny styl notowania. Jedna pisze elaboraty, druga dwa słowa. Ustalcie więc wspólny **wzór karty zabiegowej** dla każdego rodzaju zabiegu, z polami obowiązkowymi, i krótko przeszkolcie z niego nowe osoby. Raz w miesiącu przejrzyjcie kilka losowych wpisów i sprawdźcie, czy koleżanka mogłaby na ich podstawie bezpiecznie kontynuować serię. Ważne informacje o klientce, np. „unikać produktów z kwasem salicylowym”, zapisujcie w widocznym miejscu karty klienta, a nie tylko w pojedynczym wpisie.",
+          "Najczęstsze błędy w dokumentacji zabiegów kosmetycznych to:",
+        ],
+        bullets: [
+          "Ogólniki zamiast faktów, np. „zabieg OK” zamiast parametrów i reakcji skóry.",
+          "Uzupełnianie karty z pamięci na koniec dnia lub tygodnia.",
+          "Brak aktualizacji wywiadu przed kolejnym zabiegiem z serii.",
+          "Zdjęcia bez zgody albo zgoda obejmująca dokumentację, ale nie publikację.",
+          "Zdjęcia klientek w prywatnej galerii telefonu lub na komunikatorze.",
+          "Brak zapisanych zaleceń pozabiegowych, co utrudnia wyjaśnienie powikłań.",
+          "Brak polityki przechowywania i usuwania danych.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Czym różni się karta zabiegowa od karty klienta?",
+        a: "Karta klienta to cały profil klientki: dane kontaktowe, wywiad kosmetyczny, zgody i historia wizyt. Karta zabiegowa to jej część opisująca przebieg konkretnego zabiegu: produkty, parametry, reakcję skóry, zalecenia i zdjęcia.",
+      },
+      {
+        q: "Czy prowadzenie karty zabiegowej jest obowiązkowe?",
+        a: "Dla salonów kosmetycznych nie ma jednego ogólnego wzoru narzuconego przepisami, ale rzetelna dokumentacja zabiegów jest praktycznym standardem i najlepszym zabezpieczeniem w razie reklamacji. Wymagania dla konkretnych zabiegów, zwłaszcza z pogranicza medycyny estetycznej, sprawdź z prawnikiem.",
+      },
+      {
+        q: "Gdzie znajdę wzór karty zabiegowej?",
+        a: "Najlepiej przygotuj własny wzór na podstawie listy pól z tego artykułu i dopasuj go do swoich zabiegów. W programie do salonu kosmetycznego możesz zapisać go jako szablon, z którego korzysta cały zespół.",
+      },
+      {
+        q: "Czy na zdjęcia przed i po potrzebna jest zgoda klientki?",
+        a: "Tak. Zdjęcia to dane osobowe, a często też dane o zdrowiu, dlatego potrzebujesz wyraźnej zgody. Rozdziel zgodę na zdjęcia do dokumentacji i zgodę na publikację, a wycofanie zgody zawsze uszanuj.",
+      },
+      {
+        q: "Jak długo przechowywać karty zabiegowe?",
+        a: "Tak długo, jak są potrzebne do celu i ewentualnych roszczeń, z uwzględnieniem okresów przedawnienia. Ustal konkretny okres w pisemnej polityce przechowywania danych, najlepiej z prawnikiem, a potem dane usuń lub zanonimizuj.",
+      },
+      {
+        q: "Czy mogę dyktować notatki z zabiegu zamiast je pisać?",
+        a: "Tak, w Treatflow możesz podyktować notatkę głosowo zaraz po zabiegu, a trafi ona do dokumentacji w karcie klienta. To dobry sposób, by uzupełniać kartę od razu, nawet przy napiętym grafiku.",
+      },
+    ],
+    related: [
+      { pageKey: "treatment-documentation", label: "Dokumentacja zabiegów ze zdjęciami" },
+      { pageKey: "client-records", label: "Kartoteka klientów" },
+      { pageKey: "forms", label: "Formularze i zgody online" },
+    ],
+    sources: [
+      {
+        label: "EUR-Lex: Rozporządzenie (UE) 2016/679 (RODO)",
+        url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      },
+      {
+        label: "Urząd Ochrony Danych Osobowych (UODO)",
+        url: "https://uodo.gov.pl",
+      },
+    ],
+  },
 ];

@@ -1943,4 +1943,175 @@ export const posts: BlogArticle[] = [
       },
     ],
   },
+  {
+    topic: "treatment-documentation-guide",
+    lang: "nl",
+    slug: "behandelverslag-schoonheidssalon",
+    title: "Behandelverslag in je schoonheidssalon: zo leg je elke behandeling goed vast",
+    metaTitle: "Behandelverslag schoonheidssalon: wat leg je vast?",
+    description:
+      "Een goed behandelverslag in je schoonheidssalon: wat je per behandeling vastlegt, foto's met toestemming, de AVG, bewaartermijnen en een handige routine.",
+    excerpt:
+      "Een intakeformulier vertelt je wie de klant is, het behandelverslag vertelt wat je hebt gedaan. In deze gids lees je wat je per behandeling noteert, hoe je foto's goed vastlegt en hoe je het in je team volhoudt.",
+    category: "Formulieren & documentatie",
+    keywords: [
+      "behandelverslag schoonheidssalon",
+      "klantenkaart schoonheidsspecialiste",
+      "cliëntendossier salon",
+      "behandelkaart",
+      "klantendossier software",
+      "hoe lang klantgegevens bewaren salon",
+      "behandeling documenteren salon",
+    ],
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readMinutes: 8,
+    answer:
+      "Een behandelverslag is de korte notitie die je na elke behandeling in het klantendossier zet: wat je hebt gedaan, met welke producten en instellingen, hoe de huid reageerde en welk nazorgadvies je gaf. Zo kun je een goed resultaat herhalen, kan een collega de klant zonder giswerk overnemen en sta je sterker als er later een klacht komt. Houd het kort en vast van opbouw, maak het direct na de behandeling en bewaar het beveiligd volgens de AVG.",
+    takeaways: [
+      "Het intakeformulier legt de uitgangssituatie vast; het behandelverslag beschrijft per afspraak wat je deed en hoe de klant reageerde.",
+      "Noteer altijd datum, behandelaar, behandeling, producten of instellingen, huidreactie en nazorgadvies; per behandeltype komen daar specifieke punten bij.",
+      "Maak voor- en nafoto's alleen met toestemming, altijd met hetzelfde licht en dezelfde hoek, en nooit op je privételefoon.",
+      "Gezondheidsgegevens zijn bijzondere persoonsgegevens onder de AVG: bewaar ze beveiligd en niet langer dan nodig, volgens een vaste bewaarregel.",
+      "Een vast sjabloon voor het hele team werkt beter dan vrije notities: iedereen schrijft hetzelfde op, op dezelfde plek.",
+    ],
+    intro: [
+      "Op de klantenkaart van veel schoonheidsspecialistes staat na een jaar weinig meer dan „gezichtsbehandeling, ging goed”. Dat voelt op het moment zelf genoeg. Maar zodra een klant na drie maanden terugkomt en vraagt „wat had je de vorige keer ook alweer gebruikt?”, of zodra een collega haar overneemt, merk je hoeveel informatie er ontbreekt.",
+      "Over het intakeformulier, het formulier dat de klant vóór de eerste behandeling invult, schreven we al een aparte gids. Dit artikel gaat over de stap daarna: het **behandelverslag** dat je bij elke afspraak maakt. Je leest wat erin hoort, per type behandeling, hoe je het in een paar minuten vastlegt, hoe je met foto's en de AVG omgaat en welke fouten je beter kunt vermijden. Het is praktische uitleg, geen juridisch advies.",
+    ],
+    sections: [
+      {
+        heading: "Waarom is een behandelverslag in je schoonheidssalon zo belangrijk?",
+        paragraphs: [
+          "Een behandelverslag is geen administratie om de administratie. Het levert je in de praktijk drie dingen op:",
+          "**Bescherming bij een klacht.** Krijgt een klant na een peeling roodheid, een allergische reactie na het verven van wenkbrauwen of pigmentverschuiving na een laserbehandeling, dan wil je kunnen laten zien wat je precies hebt gedaan, welk advies je gaf en dat de klant akkoord was. Een verslag dat je direct na de behandeling hebt gemaakt, is dan veel sterker dan wat je je achteraf herinnert. Ook je verzekeraar zal bij een schadeclaim naar je documentatie vragen.",
+          "**Kwaliteit en herhaalbare resultaten.** Was de klant blij met haar wimpers of met de kleur van haar wenkbrauwen, dan wil je dat precies zo kunnen herhalen. Ging het minder goed, dan wil je weten wat je moet aanpassen. Bij behandelreeksen, zoals laser of peelings, zie je pas aan de hand van het verslag of de huid vooruitgaat en of je de intensiteit kunt opbouwen.",
+          "**Continuïteit in je team.** Wordt je klant een keer door een collega behandeld, omdat jij ziek bent of op vakantie, dan kan die collega zonder giswerk verder. Dat voelt voor de klant professioneel en voorkomt dat ze opnieuw haar hele verhaal moet vertellen.",
+        ],
+      },
+      {
+        heading: "Wat noteer je in een behandelverslag?",
+        paragraphs: [
+          "Elk verslag heeft dezelfde basis, ongeacht de behandeling. Die vaste opbouw maakt het snel om te schrijven en snel om terug te lezen. Dit hoort er in ieder geval in:",
+          "Daarbovenop komen punten die per behandeltype verschillen. Gebruik de tabel als startpunt voor je eigen behandelkaart:",
+        ],
+        bullets: [
+          "**Datum en behandelaar:** wie heeft de klant wanneer behandeld?",
+          "**Behandeling en doel:** wat heb je gedaan en wat wilde de klant bereiken?",
+          "**Uitgangssituatie vandaag:** huidbeeld, eventuele veranderingen sinds de intake (nieuwe medicijnen, zwangerschap, zonnebrand, recente behandelingen elders).",
+          "**Producten, materialen en instellingen:** merk, product, concentratie, kleur of mengverhouding, apparaatinstellingen.",
+          "**Reactie tijdens en na de behandeling:** roodheid, zwelling, pijnbeleving, bijzonderheden.",
+          "**Nazorgadvies:** wat heb je de klant mondeling of op papier meegegeven?",
+          "**Afspraken en vervolg:** wanneer de volgende behandeling is gepland en wat je dan wilt aanpassen.",
+        ],
+        table: {
+          headers: ["Behandeltype", "Wat je extra vastlegt"],
+          rows: [
+            ["Gezichtsbehandeling en peeling", "Huidtype en huidconditie, gebruikte producten, zuursoort en concentratie, inwerktijd, aantal lagen, neutralisatie, reactie van de huid"],
+            ["Laser en IPL", "Huidtype (bijvoorbeeld Fitzpatrick), haarkleur, behandelgebied, apparaat, instellingen zoals energie en pulsduur, proefplek, reactie, nummer in de behandelreeks"],
+            ["Wimpers en wenkbrauwen", "Krultype, dikte en lengte, lijm, mapping, verfkleur en mengverhouding, inwerktijd, resultaat van een eventuele allergietest"],
+            ["Nagels", "Techniek (gel, acryl, biab), kleur en productlijn, conditie van de natuurlijke nagel, bijzonderheden aan nagelriemen of nagelbed"],
+            ["Harsen", "Soort hars, behandelgebied, huidreactie, gebruik van huidverdunnende middelen of retinoïden, ingegroeide haren"],
+            ["Permanente make-up", "Pigment en kleurcode, naald of module, techniek, voorgetekende vorm (met foto), toestemming voor de vorm, gepland moment voor de nabehandeling"],
+          ],
+        },
+      },
+      {
+        heading: "Hoe leg je een behandeling vast in een paar minuten?",
+        paragraphs: [
+          "De grootste valkuil is dat het behandelverslag „straks even” gebeurt, en dat straks het einde van een drukke dag wordt. Dan vergeet je details of schrijf je alleen nog „alles goed”. Maak het daarom onderdeel van de behandeling zelf, met een vaste routine voor, tijdens en na:",
+        ],
+        steps: [
+          "**Voor de behandeling:** lees het vorige behandelverslag en de intake terug, vraag naar veranderingen in gezondheid of medicijngebruik en noteer die meteen.",
+          "**Bij de start:** maak, als dat bij de behandeling past en de klant toestemming heeft gegeven, een voorfoto met vaste belichting en hoek.",
+          "**Tijdens de behandeling:** leg producten, kleur, concentratie of apparaatinstellingen vast op het moment dat je ze kiest, niet uit je hoofd achteraf.",
+          "**Direct na de behandeling:** noteer de reactie van de huid en maak eventueel een nafoto.",
+          "**Bij het afscheid:** geef het nazorgadvies, zet in het verslag wat je hebt meegegeven en plan de vervolgafspraak.",
+          "**Voordat de volgende klant komt:** lees het verslag nog één keer kort na en sluit het af.",
+        ],
+        callout:
+          "Een verslag van vijf zinnen dat je direct maakt, is meer waard dan een uitgebreid verslag dat je 's avonds uit je geheugen reconstrueert.",
+      },
+      {
+        heading: "Hoe maak je goede voor- en nafoto's (en wat mag wel en niet)?",
+        paragraphs: [
+          "Foto's zeggen vaak meer dan een beschrijving, zeker bij pigmentvlekken, acne, ontharing of permanente make-up. Maar een foto van iemands gezicht is een persoonsgegeven, en een foto van een huidaandoening kan iets zeggen over iemands gezondheid. Daarom gelden er een paar vaste spelregels.",
+          "**Toestemming eerst.** Leg vast dat de klant akkoord is met foto's voor haar dossier. Wil je een foto ook gebruiken voor Instagram, je website of een portfolio, dan vraag je daar **apart en uitdrukkelijk** toestemming voor. Die toestemming mag de klant altijd weer intrekken.",
+          "**Altijd dezelfde omstandigheden.** Gebruik steeds dezelfde plek, hetzelfde licht (bij voorkeur geen daglicht dat per uur verandert), dezelfde afstand en dezelfde hoeken, bijvoorbeeld frontaal, links en rechts. Laat make-up en sieraden weg. Alleen dan kun je foto's van verschillende behandelingen echt vergelijken.",
+          "**Niet op je privételefoon.** Foto's in je eigen fotogalerij, je cloudback-up of je chat-app zijn lastig te beveiligen en lastig te verwijderen. Gebruik een apparaat van de salon en sla de foto's direct op in het beveiligde klantendossier, niet ergens los.",
+        ],
+      },
+      {
+        heading: "Wat zegt de AVG en hoe lang moet je klantgegevens bewaren in je salon?",
+        paragraphs: [
+          "In een behandelverslag staan vaak **gezondheidsgegevens**: allergieën, medicijngebruik, huidaandoeningen of een zwangerschap. Onder de AVG zijn dat bijzondere persoonsgegevens, waarvoor strengere regels gelden. In de praktijk betekent dat: je verwerkt ze alleen met uitdrukkelijke **toestemming** van de klant, je legt alleen vast wat je echt nodig hebt voor een veilige behandeling, je beveiligt ze goed en je geeft alleen bevoegde medewerkers toegang. Toezichthouder in Nederland is de Autoriteit Persoonsgegevens; in België is dat de Gegevensbeschermingsautoriteit.",
+          "Dan de vraag die veel salons stellen: **hoe lang bewaar je klantgegevens?** Voor schoonheidssalons bestaat er geen aparte, vaste bewaartermijn voor behandelverslagen. Het uitgangspunt van de AVG is dat je gegevens niet langer bewaart dan nodig is voor het doel. Dat doel is meestal de behandeling zelf en het vervolg ervan, plus de periode waarin een klant mogelijk nog een klacht of claim kan indienen. Voor facturen gelden aparte fiscale bewaarplichten, maar die gaan over je administratie, niet over het hele behandelverslag.",
+          "Leg daarom een **schriftelijke bewaarregel** vast in je privacybeleid: bijvoorbeeld dat je een dossier een bepaalde periode na de laatste behandeling verwijdert of anonimiseert, en wie dat controleert. Vraag je verzekeraar, brancheorganisatie of een jurist welke periode voor jouw behandelingen redelijk is. Dit is algemene informatie, geen juridisch advies.",
+        ],
+      },
+      {
+        heading: "Papieren behandelkaart of digitaal klantendossier: wat werkt beter?",
+        paragraphs: [
+          "Een papieren behandelkaart in een bakje aan de balie is snel en vertrouwd, maar heeft duidelijke nadelen: handschrift is niet altijd leesbaar, foto's zitten ergens anders, kaarten raken kwijt en een open kaartenbak is lastig te beveiligen. Ook verwijderen volgens je bewaarregel kost bij papier veel handwerk.",
+          "Een digitaal klantendossier zet intake, toestemming, behandelverslagen en foto's bij elkaar, is met een wachtwoord beveiligd en is voor een collega meteen terug te vinden. Let bij het kiezen van klantendossier software vooral op: waar de gegevens worden opgeslagen, of ze versleuteld zijn, of er back-ups worden gemaakt, of je per medewerker rechten kunt instellen en of je alles kunt exporteren als je ooit overstapt.",
+          "In **Treatflow** maak je per behandeling een behandelverslag met notities, instellingen, gebruikte producten en voor- en nafoto's, en je kunt je notities ook inspreken in plaats van typen. Alle verslagen komen in het klantdossier met de behandelhistorie terecht, naast de digitale intake- en toestemmingsformulieren die de klant vooraf via een link invult en digitaal ondertekent. De gegevens staan versleuteld op EU-servers in Frankfurt, met dagelijkse back-ups, en je kunt alles altijd exporteren. Heb je nu een klantenlijst in Excel, dan importeer je die als CSV. Het Basic-pakket (€39 per maand, excl. btw) is bedoeld voor klantenbeheer, formulieren en behandelverslagen zonder agenda; wil je ook een online agenda, online boeken en herinneringen per e-mail, dan is er Booking voor €59 per maand, excl. btw. Je kunt 14 dagen gratis proberen, zonder creditcard.",
+        ],
+      },
+      {
+        heading: "Hoe zorg je dat je hele team hetzelfde documenteert?",
+        paragraphs: [
+          "Zodra er meer mensen in je salon werken, wordt een vaste standaard belangrijker dan de perfecte tekst. Iedereen schrijft anders, maar met een sjabloon staan de belangrijke punten altijd op dezelfde plek. Gebruik deze checklist om de afspraken in je team vast te leggen:",
+        ],
+        bullets: [
+          "Er is per behandeltype een vast sjabloon met verplichte velden (zie de tabel hierboven).",
+          "Iedereen gebruikt dezelfde schaal voor reacties, bijvoorbeeld roodheid licht, matig of sterk.",
+          "Afkortingen zijn afgesproken en staan op één lijst, zodat een collega ze ook begrijpt.",
+          "Het verslag wordt afgerond voordat de volgende klant binnenkomt.",
+          "Foto's worden alleen met salonapparatuur gemaakt en direct in het dossier opgeslagen.",
+          "Elke medewerker heeft een eigen login, zodat zichtbaar is wie wat heeft genoteerd.",
+          "Bijzonderheden voor de volgende behandelaar (bijvoorbeeld een gevoelige plek of een allergie) staan als duidelijke notitie bovenaan het dossier.",
+          "Een keer per kwartaal kijk je samen een paar verslagen na: is alles compleet en leesbaar?",
+        ],
+      },
+      {
+        heading: "Welke fouten zie je vaak bij behandelverslagen?",
+        paragraphs: [
+          "De meeste problemen ontstaan niet doordat salons niet willen documenteren, maar doordat het er in de drukte bij inschiet. Herken je één of meer van deze punten, dan weet je waar je kunt beginnen:",
+          "**Te vaag:** „behandeling ging goed” zegt niets over producten, instellingen of reactie. **Te laat:** verslagen die aan het einde van de dag of week worden bijgewerkt, missen precies de details die er later toe doen. **Versnipperd:** de intake op papier, foto's op een telefoon, notities in een schrift en afspraken in een chat-app, zodat niemand het hele beeld heeft. **Te veel:** gegevens noteren die je niet nodig hebt, wat onder de AVG juist een risico is. **Geen bewaarregel:** dossiers blijven jaren staan, ook van klanten die al lang niet meer komen. **Toestemming niet vastgelegd:** wel foto's gemaakt of een behandeling aangepast, maar nergens terug te vinden dat de klant daarmee akkoord was.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "Wat is het verschil tussen een intakeformulier en een behandelverslag?",
+        a: "Het intakeformulier vult de klant in vóór de eerste behandeling: gezondheid, allergieën, wensen en toestemming. Het behandelverslag maak jij als behandelaar bij elke afspraak: wat je hebt gedaan, met welke producten en instellingen, hoe de huid reageerde en welk advies je gaf.",
+      },
+      {
+        q: "Is een behandelverslag verplicht voor een schoonheidssalon?",
+        a: "Er is geen algemene wettelijke plicht die precies voorschrijft hoe een salon behandelingen moet vastleggen. In de praktijk is een goed verslag wel onmisbaar: om veilig te werken, om resultaten te herhalen en om bij een klacht of schadeclaim te kunnen laten zien wat je hebt gedaan. Verzekeraars en brancheorganisaties verwachten het ook.",
+      },
+      {
+        q: "Hoe lang moet ik klantgegevens bewaren in mijn salon?",
+        a: "Voor behandelverslagen in een schoonheidssalon geldt geen vaste wettelijke termijn. Onder de AVG bewaar je ze niet langer dan nodig voor de behandeling en voor mogelijke klachten of claims. Leg een vaste bewaarregel vast en vraag je verzekeraar of een jurist welke termijn redelijk is. Dit is geen juridisch advies.",
+      },
+      {
+        q: "Mag ik voor- en nafoto's van klanten op Instagram zetten?",
+        a: "Alleen als de klant daar apart en uitdrukkelijk toestemming voor heeft gegeven. Toestemming voor foto's in het dossier geldt niet automatisch voor social media, en de klant kan haar toestemming altijd intrekken.",
+      },
+      {
+        q: "Kan ik mijn behandelverslagen inspreken in plaats van typen?",
+        a: "Ja, in Treatflow kun je notities bij een behandelverslag inspreken. Dat scheelt tijd direct na de behandeling, als je handen nog vol zijn of de volgende klant al wacht. Lees het verslag daarna wel even na.",
+      },
+    ],
+    related: [
+      { pageKey: "treatment-documentation", label: "Behandelverslagen in Treatflow" },
+      { pageKey: "client-records", label: "Digitale klantdossiers" },
+      { pageKey: "forms", label: "Digitale intake- en toestemmingsformulieren" },
+    ],
+    sources: [
+      { label: "Autoriteit Persoonsgegevens", url: "https://autoriteitpersoonsgegevens.nl" },
+      { label: "Gegevensbeschermingsautoriteit (België)", url: "https://www.gegevensbeschermingsautoriteit.be" },
+      { label: "EUR-Lex: Verordening (EU) 2016/679 (AVG)", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" },
+    ],
+  },
 ];

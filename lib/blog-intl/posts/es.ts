@@ -2115,4 +2115,186 @@ export const posts: BlogArticle[] = [
       { label: "Agencia Española de Protección de Datos (AEPD)", url: "https://www.aepd.es" },
     ],
   },
+  // ─────────────────────────────────────────────────────────────
+  // Registro de tratamientos
+  // ─────────────────────────────────────────────────────────────
+  {
+    topic: "treatment-documentation-guide",
+    lang: "es",
+    slug: "registro-tratamientos-centro-de-estetica",
+    title: "Registro de tratamientos en tu centro de estética: qué anotar en cada sesión, fotos y RGPD",
+    metaTitle: "Registro de tratamientos en estética: guía práctica",
+    description:
+      "Cómo llevar el historial de tratamientos de tu centro de estética: qué anotar en cada sesión, fotos de antes y después con consentimiento, RGPD y plantillas.",
+    excerpt:
+      "Cada sesión que no queda anotada es una sesión que no puedes repetir, explicar ni defender. Te enseñamos qué apuntar en la ficha de tratamiento según el servicio, cómo hacer buenas fotos y cómo guardar todo conforme al RGPD.",
+    category: "Fichas y documentación",
+    keywords: [
+      "registro de tratamientos estéticos",
+      "historial de tratamientos centro de estética",
+      "ficha técnica estética",
+      "ficha de tratamiento",
+      "fotos antes y después consentimiento",
+      "programa para centro de estética",
+      "documentación de tratamientos estética",
+    ],
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readMinutes: 8,
+    answer:
+      "Un buen registro de tratamientos anota en cada sesión qué se hizo, con qué producto o parámetros, en qué zona, cómo reaccionó la piel y qué se recomendó después, firmado por la profesional que lo hizo. Así puedes repetir los buenos resultados, cualquier compañera puede continuar el tratamiento y, si hay una reclamación, tienes pruebas de lo que pasó. Como incluye datos de salud y fotos, debe guardarse con acceso restringido y conforme al RGPD y la LOPDGDD.",
+    takeaways: [
+      "La ficha de anamnesis se rellena antes; el registro de tratamiento se escribe en cada sesión. Necesitas los dos.",
+      "Anota siempre lo mismo: fecha, profesional, zona, producto o parámetros, reacción, cuidados recomendados y próxima cita.",
+      "Las fotos de antes y después solo sirven si se hacen siempre con la misma luz, el mismo ángulo y con consentimiento.",
+      "Los datos de salud son categoría especial: nada de fotos en el móvil personal ni carpetas sin llave.",
+      "Una plantilla común por tipo de tratamiento hace que todo el equipo documente igual y en menos tiempo.",
+    ],
+    intro: [
+      "Una clienta vuelve tres meses después y te pide «el mismo peeling de la otra vez, que me fue genial». Si en su ficha solo pone «peeling, bien», no sabes qué ácido usaste, a qué concentración ni cuánto tiempo lo dejaste actuar. Tienes que empezar de cero y el resultado ya no está garantizado. Y si la sesión hubiera acabado en una irritación, tampoco podrías demostrar qué hiciste.",
+      "En esta guía hablamos del **registro de tratamientos**, también llamado ficha técnica o ficha de tratamiento: lo que anotas en cada sesión. No es lo mismo que la ficha de anamnesis y el consentimiento informado, que la clienta rellena antes de empezar; de eso tienes una guía aparte en nuestro blog. Aquí verás por qué merece la pena, qué apuntar según el servicio, una rutina rápida para el día a día, cómo hacer y guardar las fotos, qué dice el RGPD y los errores más comunes.",
+    ],
+    sections: [
+      {
+        heading: "¿Por qué llevar un historial de tratamientos en tu centro de estética?",
+        paragraphs: [
+          "El historial de tratamientos es la memoria de tu centro. Lo que no está escrito depende de que tú o tu compañera lo recordéis, y con decenas de clientas a la semana eso no funciona. Un registro ordenado te aporta cuatro cosas muy concretas:",
+        ],
+        bullets: [
+          "**Resultados repetibles:** sabes exactamente qué funcionó con cada clienta y puedes repetirlo o ajustarlo con criterio, sesión a sesión.",
+          "**Continuidad en el equipo:** si la clienta cambia de profesional, por vacaciones o una baja, la compañera ve en un minuto qué se hizo y cómo reaccionó la piel.",
+          "**Protección ante reclamaciones:** si una clienta dice que sufrió una quemadura o una alergia, el registro muestra qué se hizo, con qué parámetros, qué se le explicó y qué cuidados se le recomendaron.",
+          "**Mejor asesoramiento y más confianza:** enseñar a la clienta su evolución con datos y fotos explica el valor de un bono de sesiones mucho mejor que cualquier discurso.",
+        ],
+      },
+      {
+        heading: "¿Qué hay que anotar en cada ficha de tratamiento?",
+        paragraphs: [
+          "La ficha técnica de cada sesión no tiene que ser larga, pero sí completa. Estos son los datos básicos que deberían aparecer siempre, sea cual sea el servicio:",
+        ],
+        bullets: [
+          "Fecha, hora y nombre de la profesional que hizo el tratamiento.",
+          "Tratamiento realizado y zona tratada.",
+          "Estado de la piel o de la zona antes de empezar y cualquier cambio desde la última visita (medicación, embarazo, sol, nuevas alergias).",
+          "Productos utilizados, con marca y, si aplica, lote; o parámetros del aparato.",
+          "Reacción durante y justo después: enrojecimiento, molestias, sensibilidad, incidencias.",
+          "Cuidados explicados a la clienta y producto recomendado para casa.",
+          "Próximo paso: intervalo hasta la siguiente sesión o cambios previstos.",
+          "Referencia a la anamnesis y al consentimiento firmados que se aplican a ese tratamiento.",
+        ],
+        callout:
+          "Escribe hechos, no valoraciones. «Eritema leve en mejillas, desaparece en 15 minutos» sirve; «todo bien» no sirve para nada.",
+      },
+      {
+        heading: "¿Qué datos registrar según el tipo de tratamiento?",
+        paragraphs: [
+          "Además de lo básico, cada servicio tiene sus propios datos clave. Esta tabla te sirve como punto de partida para crear tus plantillas de registro de tratamientos estéticos:",
+        ],
+        table: {
+          headers: ["Tratamiento", "Qué anotar además", "Por qué importa"],
+          rows: [
+            ["Higiene facial y peeling", "Producto y concentración, tiempo de exposición, número de capas, neutralización, reacción de la piel", "Ajustar la intensidad sesión a sesión y evitar irritaciones"],
+            ["Depilación láser e IPL", "Equipo, fototipo, zona, fluencia, duración de pulso, tamaño de spot, refrigeración, prueba de parche, exposición solar reciente", "Repetir parámetros seguros y justificar cada ajuste"],
+            ["Pestañas y cejas", "Tipo de fibra, curvatura, grosor y largo, adhesivo y lote, mapa de diseño, tinte y tiempo", "Reproducir el diseño y localizar el origen de una reacción"],
+            ["Uñas", "Sistema (gel, acrílico, semipermanente), marca y color, forma y largo, estado de la uña natural", "Repetir el servicio y detectar problemas de la uña natural"],
+            ["Depilación con cera", "Tipo de cera, temperatura, zonas, reacciones previas, uso de retinoides o exfoliantes", "Evitar arrancamientos de piel y quemaduras"],
+            ["Micropigmentación", "Pigmento y lote, aguja, técnica, zonas, dibujo previo aprobado, fotos, fecha del retoque", "Planificar el retoque y responder a dudas sobre el color"],
+          ],
+        },
+      },
+      {
+        heading: "¿Cómo documentar rápido: antes, durante y después de la sesión?",
+        paragraphs: [
+          "El motivo más habitual para no documentar es la falta de tiempo. La solución no es escribir menos, sino escribir siempre en el mismo orden y en el momento adecuado. Esta rutina cabe en dos o tres minutos por clienta:",
+        ],
+        steps: [
+          "**Antes:** abre la ficha de la clienta, revisa la última sesión y comprueba que la anamnesis y el consentimiento estén firmados y al día. Pregunta por cambios de salud o medicación y anótalos.",
+          "**Foto de antes:** si el tratamiento lo requiere y la clienta ha dado su consentimiento, haz la foto con tu configuración estándar.",
+          "**Durante:** apunta en el momento los datos que se olvidan fácilmente: parámetros, concentración, tiempos, lote del producto.",
+          "**Justo después:** anota la reacción de la piel, haz la foto de después y registra los cuidados que has explicado.",
+          "**Antes de que llegue la siguiente clienta:** cierra la ficha con la recomendación y la próxima cita. Nunca lo dejes para el final del día: a las ocho de la tarde ya no recuerdas los detalles de las diez de la mañana.",
+        ],
+      },
+      {
+        heading: "¿Cómo hacer fotos de antes y después con consentimiento?",
+        paragraphs: [
+          "Las fotos son la parte más valiosa del historial, porque muestran la evolución mejor que cualquier texto. Pero solo sirven si son comparables, y como permiten identificar a la persona y a menudo muestran el estado de su piel, son datos personales que hay que tratar con cuidado.",
+          "Separa dos consentimientos distintos. Uno, para hacer fotos con fines de documentación del tratamiento. Otro, aparte, expreso y que se pueda retirar, para usarlas en redes sociales, tu web o publicidad. Que una clienta acepte lo primero no significa que acepte lo segundo, y nunca debería ser condición para recibir el tratamiento.",
+        ],
+        bullets: [
+          "Misma luz siempre: luz natural indirecta o una lámpara fija, sin flash directo.",
+          "Mismo fondo neutro y misma distancia; marca en el suelo dónde se coloca la clienta.",
+          "Mismos ángulos: frente, perfil izquierdo, perfil derecho y, si hace falta, detalle de la zona.",
+          "Sin maquillaje ni producto en la foto de antes.",
+          "Guarda las fotos en la ficha de la clienta, nunca en el carrete del móvil personal ni en un chat.",
+        ],
+      },
+      {
+        heading: "¿Qué dice el RGPD y cuánto tiempo guardar el registro de tratamientos?",
+        paragraphs: [
+          "Muchos datos del historial, como alergias, medicación, enfermedades de la piel o reacciones, son **datos de salud** y, por tanto, una categoría especial de datos según el RGPD. Para tratarlos necesitas una base legal adecuada, en un centro de estética normalmente el consentimiento explícito de la clienta, e informarle de forma clara de quién trata sus datos, para qué y cuánto tiempo. La LOPDGDD completa el RGPD en España y la Agencia Española de Protección de Datos (AEPD) es la autoridad de control.",
+          "En la práctica: acceso solo para quien trata a la clienta, contraseñas personales y no compartidas, nada de fichas a la vista en recepción ni fotos en dispositivos privados, y un contrato de encargado del tratamiento con tu proveedor de software. Si una clienta te pide acceso a su historial, tienes que poder dárselo.",
+          "Sobre el plazo de conservación, el principio es guardar los datos solo mientras los necesites para la finalidad y para defenderte de posibles reclamaciones durante los plazos de prescripción que se apliquen. Si tu centro es un centro sanitario autorizado, puede haber normas específicas sobre documentación clínica. Fija una política de conservación por escrito, aplícala a todas las clientas y borra o anonimiza lo que ya no necesites. Confirma los plazos concretos con tu asesor.",
+        ],
+        callout:
+          "Esto es información general, no asesoramiento legal. Ante dudas concretas, consulta la web de la AEPD o a un especialista en protección de datos.",
+      },
+      {
+        heading: "¿Ficha en papel o programa para centro de estética?",
+        paragraphs: [
+          "Las fichas en papel funcionan mientras el centro es pequeño, pero tienen límites claros: la letra no siempre se entiende, las fotos no se pueden adjuntar, solo una persona puede consultarlas a la vez, se pierden o se mojan, y protegerlas exige un armario con llave. Las fotos acaban en el móvil de la profesional, que es justo lo que no debería pasar.",
+          "Un programa para centro de estética reúne todo en la ficha de la clienta. En Treatflow, por ejemplo, documentas cada tratamiento con notas, parámetros, productos y fotos de antes y después, y puedes dictar las notas por voz mientras recoges la cabina. El historial de tratamientos, las notas y las fotos quedan en la ficha de cada clienta, junto a la anamnesis y los consentimientos digitales con firma digital, que la clienta rellena desde un enlace antes de la cita. Con empleados y roles decides quién ve qué, y las notas y tareas del equipo ayudan a pasar información entre compañeras. Los datos se cifran y se alojan en servidores de la UE en Fráncfort, con copias de seguridad diarias, y puedes exportarlos completos cuando quieras. Si tienes una lista de clientas, la importas como archivo CSV.",
+          "El plan Basic, con fichas de cliente, formularios y documentación de tratamientos, cuesta 39 € al mes; el plan Booking añade agenda, reservas online y recordatorios por email por 59 € al mes, ambos IVA no incluido. Puedes probarlo 14 días gratis, sin tarjeta de crédito.",
+        ],
+      },
+      {
+        heading: "¿Qué errores son los más comunes al documentar tratamientos?",
+        paragraphs: [
+          "La mayoría de los problemas no vienen de no documentar, sino de documentar de forma desigual. Revisa si alguno de estos te suena y acuerda con tu equipo un estándar común: una plantilla por tipo de tratamiento, abreviaturas permitidas y quién revisa las fichas una vez al mes.",
+        ],
+        bullets: [
+          "Notas genéricas como «bien» o «igual que siempre», sin parámetros ni productos.",
+          "Documentar al final del día, de memoria.",
+          "No anotar los cambios de salud o medicación que la clienta menciona de pasada.",
+          "Fotos con luz y ángulos distintos en cada sesión, imposibles de comparar.",
+          "Fotos guardadas en el móvil personal o enviadas por chat.",
+          "Cada profesional con su propio sistema, de modo que nadie entiende las notas de las demás.",
+          "Consentimientos que no corresponden al tratamiento realizado o que están caducados.",
+          "Guardar fichas indefinidamente sin una política de conservación.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "¿Qué diferencia hay entre la ficha de anamnesis y el registro de tratamientos?",
+        a: "La ficha de anamnesis recoge antes del tratamiento la salud y las contraindicaciones de la clienta. El registro de tratamientos documenta cada sesión: qué se hizo, con qué productos o parámetros, cómo reaccionó la piel y qué se recomendó. Se complementan.",
+      },
+      {
+        q: "¿Es obligatorio documentar los tratamientos en un centro de estética?",
+        a: "En un centro no sanitario no siempre hay una obligación expresa para cada tratamiento, pero documentar es la mejor forma de trabajar con seguridad y de demostrar qué hiciste si surge una reclamación. En láser, peelings o micropigmentación es especialmente recomendable.",
+      },
+      {
+        q: "¿Puedo publicar en Instagram las fotos de antes y después?",
+        a: "Solo con un consentimiento expreso y separado para ese uso, que la clienta puede retirar cuando quiera. El consentimiento para hacer fotos de documentación no basta para publicarlas.",
+      },
+      {
+        q: "¿Cuánto tiempo debo guardar el historial de tratamientos?",
+        a: "Solo el tiempo necesario para la finalidad y para defenderte de posibles reclamaciones. Fija una política de conservación por escrito y confirma los plazos concretos con tu asesor, sobre todo si tu centro es sanitario.",
+      },
+      {
+        q: "¿Puede otra compañera ver el historial de mis clientas?",
+        a: "Sí, si lo necesita para tratar a esa clienta. Limita el acceso a quien lo necesita y usa usuarios personales, para saber quién ha hecho cada anotación.",
+      },
+    ],
+    related: [
+      { pageKey: "treatment-documentation", label: "Documentación de tratamientos con fotos y notas de voz" },
+      { pageKey: "client-records", label: "Fichas de cliente con historial de tratamientos" },
+      { pageKey: "forms", label: "Consentimientos digitales con firma" },
+    ],
+    sources: [
+      { label: "Reglamento (UE) 2016/679 (RGPD), EUR-Lex", url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj" },
+      { label: "Ley Orgánica 3/2018 de Protección de Datos (LOPDGDD), BOE", url: "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673" },
+      { label: "Agencia Española de Protección de Datos (AEPD)", url: "https://www.aepd.es" },
+    ],
+  },
 ];

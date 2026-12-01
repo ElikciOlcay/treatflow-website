@@ -1892,4 +1892,189 @@ export const posts: BlogArticle[] = [
       },
     ],
   },
+  {
+    topic: "treatment-documentation-guide",
+    lang: "en",
+    slug: "treatment-records-beauty-salon",
+    title: "Treatment Records for Beauty Salons: What to Record After Every Treatment",
+    metaTitle: "Treatment Records for Beauty Salons: A Practical Guide",
+    description:
+      "How to keep treatment records in your beauty salon: what to note per treatment, a quick routine, photos, GDPR, how long to keep client records and templates.",
+    excerpt:
+      "Good treatment records protect your salon, help you repeat great results and let any team member pick up where a colleague left off. Here is what to record and how.",
+    category: "Organisation",
+    keywords: [
+      "treatment records beauty salon",
+      "salon client record card",
+      "beauty treatment record form",
+      "client treatment notes",
+      "aesthetics treatment records",
+      "how long to keep client records salon",
+      "salon record keeping",
+    ],
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readMinutes: 8,
+    answer:
+      "A treatment record is a short note written after every appointment: what was done, with which products and settings, how the skin or nails reacted, what aftercare advice was given and who carried out the treatment. Kept consistently, these notes protect your salon if a client complains, let you repeat results that worked and allow any colleague to continue a course of treatment safely. Because they often contain health information, they must be stored securely and kept only as long as you genuinely need them.",
+    takeaways: [
+      "The consultation form captures the client's history once; the treatment record captures what happened at each visit. You need both.",
+      "Record the same core fields every time: date, practitioner, treatment area, products or device settings, patch test, skin reaction, aftercare and next steps.",
+      "Write the record straight after the treatment, not at the end of the day, and keep notes factual and specific.",
+      "Before-and-after photos need consent, consistent lighting and angles, and secure storage that is never a personal phone.",
+      "Under UK GDPR and the GDPR, treatment notes containing health information are special category data: set a written retention rule and review it.",
+    ],
+    intro: [
+      "Most salons are good at the paperwork that happens before a treatment. The client fills in a consultation form, signs a consent form and you check for contraindications. What often gets forgotten is the record of the treatment itself. A few weeks later, nobody remembers which peel strength was used, how many pulses the laser fired or why the lash stylist switched to a lighter curl.",
+      "That gap matters. Good **treatment records** are your best evidence if a client reports a reaction, the reason your results are repeatable, and what lets a colleague take over a course of treatments without starting from scratch. This guide focuses on the record you complete at every visit, not the intake form (for that, see our guide to digital consultation forms). It is written for salons and aesthetics clinics in the UK, Ireland and other English-speaking markets. It is general information, not legal advice.",
+    ],
+    sections: [
+      {
+        heading: "Why do treatment records matter in a beauty salon?",
+        paragraphs: [
+          "**Protection in disputes.** If a client claims a burn, an allergic reaction or a result that was not what was promised, your memory is not evidence. A dated record showing the patch test, the settings used, the skin's reaction and the aftercare advice you gave is. Insurers often ask for exactly this information when a claim is made, so records are also part of keeping your cover meaningful.",
+          "**Better, repeatable results.** Skin, hair and nails respond differently from client to client. When you can see that the last peel at a certain strength caused redness for three days, or that a particular lash mapping suited a client's eye shape, you can adjust deliberately instead of guessing. Over a course of laser or skin treatments, the records show progress and help you explain it to the client.",
+          "**Continuity in the team.** Clients do not always see the same therapist. When a colleague is ill or a client books at short notice, clear **client treatment notes** mean the next person knows what was done, what to avoid and what was agreed. That is safer for the client and makes your salon look professional.",
+        ],
+      },
+      {
+        heading: "What should a treatment record include?",
+        paragraphs: [
+          "Whether you use a **salon client record card**, a printed **beauty treatment record form** or software, the same core fields belong in every record. Keep them consistent so that anyone in the team can read a record quickly.",
+        ],
+        bullets: [
+          "**Date, time and practitioner:** who carried out the treatment, especially in a team.",
+          "**Treatment and area:** for example glycolic peel, full face; laser hair removal, lower legs.",
+          "**Pre-treatment check:** any changes since the last visit (new medication, sunburn, pregnancy, recent treatments elsewhere) and whether the consultation form is up to date.",
+          "**Patch test:** date, product or settings tested, and the result.",
+          "**Products, batch numbers and settings:** product names, concentrations, exposure times, device parameters, pigment or adhesive used.",
+          "**Skin or nail reaction:** what you observed during and immediately after the treatment.",
+          "**Aftercare advice given:** verbal and written, and any product recommended.",
+          "**Next steps:** recommended interval, changes for next time, follow-up call or check.",
+          "**Photos and consent:** whether photos were taken and what the client agreed to.",
+        ],
+      },
+      {
+        heading: "What should you record for each type of treatment?",
+        paragraphs: [
+          "The core fields stay the same, but each treatment group has details that make the difference between a useful record and a vague one. Use this table as a starting point for your own templates.",
+        ],
+        table: {
+          headers: ["Treatment", "Key details to record", "Why it matters"],
+          rows: [
+            ["Facials and chemical peels", "Skin type and condition, product and concentration, layers, exposure time, neutraliser, erythema or frosting observed", "Lets you adjust strength safely and shows what was done if irritation occurs"],
+            ["Laser and IPL", "Skin type, hair colour, device, wavelength or filter, fluence, pulse duration, spot size, number of passes, cooling, test patch result, session number", "Essential for safe progression across a course and for any burn or pigmentation complaint"],
+            ["Lashes and brows", "Lash type, curl, thickness, lengths or map, adhesive, tint or lamination product and processing time, patch test", "Reproduces a look the client loved and identifies the product if a reaction appears"],
+            ["Nails", "System used (gel, acrylic, builder), products and colours, nail condition, any lifting or damage, removal method", "Explains recurring lifting or allergies and speeds up repeat appointments"],
+            ["Waxing", "Wax type, areas, skin reaction, any lifting or bruising, recent retinoid or exfoliant use", "Documents that contraindications were checked and supports you if skin is lifted"],
+            ["Permanent makeup", "Pigment brand and colour, batch number, needle configuration, technique, area, outline approved by the client, healing notes", "Needed for touch-ups, colour correction and any question about pigments used"],
+          ],
+        },
+      },
+      {
+        heading: "How do you document a treatment quickly: before, during and after?",
+        paragraphs: [
+          "The best record is the one that actually gets written. Build a short routine into every appointment so documentation takes two or three minutes, not twenty at the end of the day.",
+        ],
+        steps: [
+          "**Before:** open the client's record, read the last treatment notes and check the consultation form is current. Ask about changes since the last visit and note them.",
+          "**Before:** confirm and record the patch test result where relevant, and take before photos if the client has agreed.",
+          "**During:** note products, settings and any changes you make as you go, especially if you adjust strength or parameters mid-treatment.",
+          "**After:** record the skin or nail reaction, take after photos, and note the aftercare advice you gave and any written aftercare sheet.",
+          "**After:** add the next steps (interval, plan for next session) before the client leaves, so the rebooking conversation is based on the record.",
+        ],
+        callout:
+          "Write factually: \"Mild erythema on cheeks, settled within 15 minutes\" is useful. \"Fine\" or \"all OK\" tells nobody anything, including you in six months.",
+      },
+      {
+        heading: "How should you handle before-and-after photos?",
+        paragraphs: [
+          "Photos are one of the most valuable parts of **aesthetics treatment records**, because they show what words cannot. They are also personal data, and in many cases they reveal health information about the skin. Ask for consent to take photos for the client record, and ask **separately** if you want to use any image on social media or your website. A client can agree to one without the other, and can withdraw consent later.",
+          "To make photos comparable, standardise them: same room, same light (ideally a fixed lamp rather than daylight), same distance and angles, plain background, no make-up where possible, and no filters. Take the same set of views every time, for example front, left and right profile.",
+          "Never keep client photos on a personal phone or in a messenger chat. Phones get lost, sync to private cloud accounts and leave the salon with the employee. Use a salon device and store images directly in the client's record with access limited to the team members who need them.",
+        ],
+      },
+      {
+        heading: "How long should you keep client records, and what does GDPR require?",
+        paragraphs: [
+          "Treatment records usually contain information about health, such as allergies, skin conditions, medication or reactions. Under the **GDPR**, and in the UK the **UK GDPR** and Data Protection Act 2018, this is **special category data**, which needs a lawful basis plus an additional condition, extra security and a clear purpose. The ICO publishes practical guidance for small businesses on this.",
+          "There is no single answer to **how long to keep client records** in a salon. The principle is to keep records only as long as you need them for the purpose: providing safe treatment while someone is a client, and being able to respond to a possible complaint or legal claim. Limitation periods for claims can run for several years, and can be longer where the client was a minor. Many salons therefore set a fixed period after the last visit, agreed with their insurer or a legal adviser.",
+        ],
+        bullets: [
+          "Write down your retention rule (for example, \"X years after the last treatment\") and the reason for it.",
+          "Mention it in your privacy notice so clients know how long you keep their data.",
+          "Review records regularly and delete or anonymise those that have passed the period.",
+          "Limit access: not everyone in the team needs to see every health note.",
+          "Lock paper records away, and use strong passwords and two-step login for digital systems.",
+          "Make sure you can give a client a copy of their record if they ask for it.",
+        ],
+        callout:
+          "This is general information, not legal advice. Check your retention period with your insurer, professional body or a legal adviser, especially for laser, injectables and other higher-risk treatments.",
+      },
+      {
+        heading: "Paper record cards or digital treatment records?",
+        paragraphs: [
+          "Paper record cards are cheap and familiar, but they have real weaknesses for **salon record keeping**: handwriting can be hard to read, cards get misfiled, photos live elsewhere, and a locked cabinet is the only protection. Searching for every client who had a particular product batch is practically impossible.",
+          "Digital records solve most of this, provided the system is secure. In Treatflow, each treatment gets its own record with notes, parameters, products and before-and-after photos, and you can dictate notes by voice instead of typing with gloves on. Records sit in the client's profile alongside their treatment history and the digital consultation and consent forms they signed via a link before the appointment. Data is encrypted on EU servers in Frankfurt with daily backups, and you can export everything at any time. Existing client lists can be imported from a CSV file. Treatment records are included from the Basic plan at €39 per month (excl. VAT), and you can try it free for 14 days without a credit card.",
+        ],
+      },
+      {
+        heading: "How do you set a team standard and avoid common mistakes?",
+        paragraphs: [
+          "Records only help when everyone in the team writes them the same way. Create a template for each treatment group, agree on the abbreviations you use, and make documentation part of training for new staff. A short monthly spot check of a few records is often enough to keep standards up. Shared team notes and tasks help when something needs following up, for example a call to a client after a strong reaction.",
+          "These are the mistakes that most often undermine treatment records:",
+        ],
+        bullets: [
+          "Writing notes at the end of the day from memory instead of straight after the treatment.",
+          "Vague entries such as \"as usual\" or \"no problems\" without products or settings.",
+          "Not recording the patch test, or recording it without the date and result.",
+          "Forgetting to note changes in health or medication since the consultation form was completed.",
+          "Keeping photos on staff phones or using them on social media without separate consent.",
+          "Changing or adding to an old record without marking it as a later addition with a date.",
+          "Keeping records forever because nobody has set a retention rule.",
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: "What is the difference between a consultation form and a treatment record?",
+        a: "The consultation form records the client's medical history, contraindications and consent, usually before the first treatment and when something changes. The treatment record documents what happened at each individual appointment: products, settings, reactions and aftercare.",
+      },
+      {
+        q: "What should be on a salon client record card?",
+        a: "Client details, relevant health information from the consultation, and for every visit: date, practitioner, treatment and area, patch test, products or device settings, reaction, aftercare advice and next steps. Photos, if taken, should be linked to the visit.",
+      },
+      {
+        q: "How long should a salon keep client records?",
+        a: "Only as long as needed for treating the client and for handling possible complaints or claims, which can arise years later. Set a written retention period after the last visit, ideally agreed with your insurer or a legal adviser, and delete records once it has passed.",
+      },
+      {
+        q: "Are treatment notes covered by GDPR?",
+        a: "Yes. Treatment notes are personal data, and when they include allergies, skin conditions or medication they are special category data under the GDPR and UK GDPR. They need secure storage, restricted access and a clear retention rule.",
+      },
+      {
+        q: "Can I take before-and-after photos on my phone?",
+        a: "It is best not to use a personal phone. Use a salon device, store photos directly in the client record and delete them from the device. Ask for consent to take photos and ask separately before using any image for marketing.",
+      },
+      {
+        q: "Do I need to record batch numbers?",
+        a: "For pigments, peels and other products where a reaction could be traced back to a specific batch, recording the batch number is good practice. It lets you identify affected clients quickly if a supplier issues a recall.",
+      },
+    ],
+    related: [
+      { pageKey: "treatment-documentation", label: "Treatment records in Treatflow" },
+      { pageKey: "client-records", label: "Client records" },
+      { pageKey: "forms", label: "Digital consultation and consent forms" },
+    ],
+    sources: [
+      {
+        label: "EUR-Lex: Regulation (EU) 2016/679 (GDPR)",
+        url: "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      },
+      {
+        label: "Information Commissioner's Office (ICO)",
+        url: "https://ico.org.uk/",
+      },
+    ],
+  },
 ];
