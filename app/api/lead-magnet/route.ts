@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from 'next/server';
+import { identifyLead, localeFromReferer } from '@/lib/lead-revisit/identify';
 import {
     ensureLoopsContactProperties,
     formatViennaTimestamp,
@@ -82,7 +83,17 @@ export async function POST(request: NextRequest) {
             }),
         ]);
 
-        return NextResponse.json({ success: true });
+        const response = NextResponse.json({ success: true });
+        // Wiedererkennung auf der Website (nur mit Marketing-Einwilligung im Cookie-Banner)
+        await identifyLead(request, response, {
+            source: 'download',
+            email,
+            studioName: studio,
+            phone: normalizedPhone,
+            detail: source,
+            locale: localeFromReferer(request),
+        });
+        return response;
     } catch {
         return NextResponse.json(
             { error: 'Ein Fehler ist aufgetreten. Bitte versuche es erneut.' },

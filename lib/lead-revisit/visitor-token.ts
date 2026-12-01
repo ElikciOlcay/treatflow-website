@@ -31,6 +31,40 @@ export function verifyVisitorToken(
   return studioId.toLowerCase();
 }
 
+/** Interessent ohne Konto (Stufe 2): `l-<lead_id>.<HMAC-SHA256>`. */
+const LEAD_PREFIX = "l-";
+
+export function signLeadToken(leadId: string, secret: string): string {
+  return `${LEAD_PREFIX}${leadId}.${hmac(secret, `${TOKEN_CONTEXT}lead:${leadId}`).toString("base64url")}`;
+}
+
+export type VisitorIdentity = { kind: "studio" | "lead"; id: string };
+
+/** Erkennt Studio- und Interessenten-Cookies; null bei fehlender oder falscher Signatur. */
+export function parseVisitorToken(
+  token: string | null | undefined,
+  secret: string | null | undefined
+): VisitorIdentity | null {
+  if (!token || !secret) return null;
+  if (!token.startsWith(LEAD_PREFIX)) {
+    const studioId = verifyVisitorToken(token, secret);
+    return studioId ? { kind: "studio", id: studioId } : null;
+  }
+  const rest = token.slice(LEAD_PREFIX.length);
+  const dot = rest.indexOf(".");
+  if (dot <= 0) return null;
+  const leadId = rest.slice(0, dot);
+  if (!UUID.test(leadId)) return null;
+  const given = Buffer.from(rest.slice(dot + 1), "base64url");
+  const expected = hmac(secret, `${TOKEN_CONTEXT}lead:${leadId}`);
+  if (given.length !== expected.length || !timingSafeEqual(given, expected)) return null;
+  return { kind: "lead", id: leadId.toLowerCase() };
+}
+
+export function isUuid(value: unknown): value is string {
+  return typeof value === "string" && UUID.test(value);
+}
+
 /** Signatur für die Weiterleitung an die App (Server zu Server). */
 export function signForwardedVisit(timestamp: number, body: string, secret: string): string {
   return hmac(secret, `${FORWARD_CONTEXT}${timestamp}.${body}`).toString("hex");

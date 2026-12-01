@@ -4,16 +4,16 @@ import { resolveVisitPage } from "@/lib/lead-revisit/pages";
 import {
   VISITOR_COOKIE_NAME,
   hasMarketingConsentCookie,
+  parseVisitorToken,
   signForwardedVisit,
-  verifyVisitorToken,
 } from "@/lib/lead-revisit/visitor-token";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
 /**
- * Lead-Revisit-Tracking: erkennt registrierte Studios am Cookie `tf_visitor`
- * (gesetzt von der App) und meldet den Besuch an die App, die ihn speichert.
+ * Lead-Revisit-Tracking: erkennt registrierte Studios und Interessenten am Cookie
+ * `tf_visitor` und meldet den Besuch an die App, die ihn speichert.
  * Fehlende oder ungültige Cookies und fehlende Einwilligung werden still
  * ignoriert; die Antwort ist immer leer.
  */
@@ -25,7 +25,7 @@ export async function POST(request: NextRequest) {
   if (!hasMarketingConsentCookie(request.cookies.get("CookieConsent")?.value)) return empty;
 
   const token = request.cookies.get(VISITOR_COOKIE_NAME)?.value;
-  if (!verifyVisitorToken(token, secret)) return empty;
+  if (!parseVisitorToken(token, secret)) return empty;
 
   let path: unknown;
   try {
