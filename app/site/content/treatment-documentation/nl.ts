@@ -88,7 +88,6 @@ export const treatmentDocumentationNl: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Instellingen & producten", text: "Apparaatwaarden, producten en instellingen netjes vastleggen.", points: ["Laser/IPL", "Producten", "Nazorg"] },
       { icon: "pen-tool", title: "Digitale handtekening", text: "Toestemming of akkoord digitaal op de tablet laten tekenen.", points: ["Op de tablet", "In het klantdossier", "Altijd na te gaan"] },
       { icon: "shield", title: "Veilig bewaard", text: "Alle verslagen worden op EU-servers bewaard en zijn altijd terug te vinden.", points: ["EU-servers", "Versleuteld", "Altijd beschikbaar"] },
-      { icon: "clipboard-check", title: "Behandelsjablonen", text: "Leg één keer vast welke gegevens een behandeling nodig heeft – daarna leg je snel en uniform vast.", points: ["Keuze-, tekst- en getalvelden", "Zonepakketten, bijv. voor laser", "Standaardprijs en -duur"] },
     ],
   },
   faq: {
@@ -133,6 +132,11 @@ export const treatmentDocumentationNl: TreatmentDocumentationContent = {
         question: "Kan ik behandelzones op foto's of schetsen aangeven?",
         answer:
           "Voor- en nafoto's sla je direct bij de behandeling op en zones markeer je op de foto's; in formulieren zijn er tekenvelden met een gezichts- of lichaamssjabloon. Een aparte bodychart-module is er niet.",
+      },
+      {
+        question: "Kan ik sjablonen maken voor behandelingen die ik vaak doe?",
+        answer:
+          "Ja. In een behandelsjabloon leg je vast welke gegevens een behandeling nodig heeft: keuze-, tekst- en getalvelden, plus een standaardprijs en -duur. Zonepakketten bundelen de gegevens per behandelzone, bijvoorbeeld voor laserontharing.",
       },
     ],
   },

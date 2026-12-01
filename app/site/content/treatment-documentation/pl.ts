@@ -90,7 +90,6 @@ export const treatmentDocumentationPl: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parametry i produkty", text: "Zapisuj ustawienia urządzeń, użyte produkty i parametry zabiegu.", points: ["Laser/IPL", "Produkty", "Pielęgnacja pozabiegowa"] },
       { icon: "pen-tool", title: "Podpis elektroniczny", text: "Zbieraj zgodę lub potwierdzenie elektronicznie, na tablecie.", points: ["Na tablecie", "W karcie klienta", "Przejrzyście"] },
       { icon: "shield", title: "Bezpieczne archiwum", text: "Cała dokumentacja jest przechowywana na serwerach w UE i zawsze dostępna.", points: ["Serwery w UE", "Szyfrowanie", "Zawsze dostępna"] },
-      { icon: "clipboard-check", title: "Szablony zabiegów", text: "Ustal raz, jakie dane są potrzebne przy zabiegu – potem dokumentujesz szybko i jednolicie.", points: ["Pola wyboru, tekstowe i liczbowe", "Pakiety stref, np. do lasera", "Domyślna cena i czas"] },
     ],
   },
   faq: {
@@ -135,6 +134,11 @@ export const treatmentDocumentationPl: TreatmentDocumentationContent = {
         question: "Czy mogę zaznaczać obszary zabiegowe na zdjęciach lub szkicach?",
         answer:
           "Zdjęcia przed i po zapisujesz bezpośrednio przy zabiegu, a obszary zaznaczasz na zdjęciach; w formularzach dostępne są pola szkicu z szablonem twarzy lub ciała. Nie ma osobnego modułu mapy ciała.",
+      },
+      {
+        question: "Czy mogę tworzyć szablony dla powtarzających się zabiegów?",
+        answer:
+          "Tak. W szablonie zabiegu ustalasz, jakie dane są potrzebne: pola wyboru, tekstowe i liczbowe oraz domyślną cenę i czas. Pakiety stref łączą dane dotyczące obszarów zabiegu, na przykład przy depilacji laserowej.",
       },
     ],
   },

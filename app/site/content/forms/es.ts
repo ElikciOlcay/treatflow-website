@@ -89,7 +89,6 @@ export const formsEs: FormsContent = {
       { icon: "send", title: "Por enlace, antes de la cita", text: "El formulario llega por email antes de la cita. Ahorras 10-15 minutos en recepción.", points: ["Por email", "En su propio dispositivo", "Directo a la ficha"] },
       { icon: "pen-tool", title: "Firma digital", text: "El consentimiento se firma en la tablet, con fecha y hora, y se archiva en la UE.", points: ["En la tablet o el móvil", "Con fecha y hora", "Trazable"] },
       { icon: "shield", title: "Archivo seguro", text: "Cada formulario rellenado se guarda con firma, fecha y hora en servidores de la UE y queda en la ficha de cliente.", points: ["Servidores en la UE", "Cifrado", "Conforme al RGPD"] },
-      { icon: "shield-check", title: "Entrega la tablet con seguridad", text: "Al abrir un formulario para un cliente, la pantalla se bloquea. El resto de Treatflow queda protegido.", points: ["Bloqueo al entregar el formulario", "PIN propio por empleado", "Bloqueo automático por inactividad"] },
     ],
   },
   faq: {
@@ -114,6 +113,11 @@ export const formsEs: FormsContent = {
         question: "¿Tienen validez legal los consentimientos firmados en digital?",
         answer:
           "En la mayoría de los países, los consentimientos firmados electrónicamente están reconocidos legalmente. Treatflow guarda cada formulario con su firma, fecha y hora en la UE, conforme al RGPD.",
+      },
+      {
+        question: "¿Puedo dejarle la tablet al cliente para que rellene un formulario?",
+        answer:
+          "Sí. Al abrir un formulario para un cliente, la pantalla se bloquea y el resto de Treatflow queda protegido. Además, cada empleado tiene su propio PIN y hay bloqueo automático por inactividad.",
       },
     ],
   },

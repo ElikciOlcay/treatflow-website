@@ -111,7 +111,6 @@ export const treatmentDocumentationDe: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parameter & Produkte", text: "Gerätewerte, Produkte und Einstellungen sauber festhalten.", points: ["Laser/IPL", "Produkte", "Nachsorge"] },
       { icon: "pen-tool", title: "Digitale Unterschrift", text: "Einwilligung oder Bestätigung digital am Tablet erfassen.", points: ["Am Gerät", "Im Profil", "Nachvollziehbar"] },
       { icon: "shield", title: "NiSV-tauglich", text: "Für apparative Behandlungen die Pflichtfelder abdecken und archivieren.", points: ["Beratung", "Einwilligung", "Archiv"], feature: "nisv" },
-      { icon: "clipboard-check", title: "Behandlungsvorlagen", text: "Lege einmal fest, welche Angaben eine Behandlung braucht – dann dokumentierst du einheitlich und schnell.", points: ["Auswahl-, Text- und Zahlenfelder", "Zonenpakete, z. B. für Laser", "Standardpreis und -dauer"] },
     ],
   },
   faq: {
@@ -158,6 +157,11 @@ export const treatmentDocumentationDe: TreatmentDocumentationContent = {
         question: "Kann ich Behandlungszonen auf Fotos oder Skizzen markieren?",
         answer:
           "Vorher-Nachher-Fotos speicherst du direkt zur Behandlung. Zonen markierst du auf den Fotos; in Formularen gibt es Skizzenfelder mit Gesicht- oder Körpervorlage. Es gibt kein separates Bodychart-Modul.",
+      },
+      {
+        question: "Kann ich Vorlagen für wiederkehrende Behandlungen anlegen?",
+        answer:
+          "Ja. In einer Behandlungsvorlage legst du fest, welche Angaben eine Behandlung braucht: Auswahl-, Text- und Zahlenfelder, dazu Standardpreis und Standarddauer. Zonenpakete fassen Angaben zu Behandlungszonen zusammen, zum Beispiel für die Laser-Haarentfernung.",
       },
     ],
   },

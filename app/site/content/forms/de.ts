@@ -109,7 +109,6 @@ export const formsDe: FormsContent = {
       { icon: "send", title: "Vorab per Link", text: "Formular vor dem Termin per WhatsApp oder E-Mail. Spart 10–15 Minuten am Empfang.", points: [{ text: "WhatsApp & E-Mail", feature: "whatsapp" }, "Eigenes Gerät", "Im Kundenprofil"] },
       { icon: "pen-tool", title: "Digitale Unterschrift", text: "Einwilligung am Tablet unterschreiben. Zeitstempel und Archiv in der EU.", points: ["Am Gerät", "Zeitstempel", "Nachvollziehbar"] },
       { icon: "shield", title: "NiSV-tauglich", text: "Beratung, Risikoaufklärung und Einwilligung für Laser, IPL und weitere apparative Leistungen.", points: ["Beratungsprotokoll", "Einwilligung", "DSGVO-Archiv"], feature: "nisv" },
-      { icon: "shield-check", title: "Tablet sicher übergeben", text: "Öffnest du ein Formular für Kunden, sperrt sich der Bildschirm. Der Rest von Treatflow bleibt geschützt.", points: ["Sperre bei Formularübergabe", "Eigene PIN je Mitarbeiter", "Automatische Sperre bei Inaktivität"] },
     ],
   },
   faq: {
@@ -140,6 +139,11 @@ export const formsDe: FormsContent = {
         answer:
           "Für NiSV-pflichtige Behandlungen (Laser, IPL, Ultraschall, Radiofrequenz) sind Beratungsprotokoll, Einwilligungserklärung mit Risikoaufklärung und die Behandlungsdokumentation mit Parametern gesetzlich vorgeschrieben.",
         feature: "nisv",
+      },
+      {
+        question: "Kann ich das Tablet zum Ausfüllen aus der Hand geben?",
+        answer:
+          "Ja. Öffnest du ein Formular für Kunden, sperrt sich der Bildschirm und der Rest von Treatflow bleibt geschützt. Dazu gibt es eine eigene PIN je Mitarbeiter und eine automatische Sperre bei Inaktivität.",
       },
     ],
   },

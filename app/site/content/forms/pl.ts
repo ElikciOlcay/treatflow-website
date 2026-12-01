@@ -91,7 +91,6 @@ export const formsPl: FormsContent = {
       { icon: "send", title: "Link przed wizytą", text: "Klient dostaje formularz e-mailem jeszcze przed wizytą. To 10–15 minut mniej w recepcji.", points: ["E-mailem", "Na własnym telefonie", "W karcie klienta"] },
       { icon: "pen-tool", title: "Podpis elektroniczny", text: "Zgodę na zabieg klient podpisuje na tablecie. Znacznik czasu i archiwum w UE.", points: ["Na urządzeniu", "Znacznik czasu", "Pełna przejrzystość"] },
       { icon: "shield", title: "Bezpieczne archiwum", text: "Każdy wypełniony formularz jest przechowywany z podpisem i znacznikiem czasu na serwerach w UE i pozostaje w kartotece klienta.", points: ["Serwery w UE", "Szyfrowanie", "Zgodność z RODO"] },
-      { icon: "shield-check", title: "Bezpieczne przekazanie tabletu", text: "Gdy otwierasz formularz dla klienta, ekran się blokuje. Reszta Treatflow pozostaje chroniona.", points: ["Blokada przy przekazaniu formularza", "Osobny PIN dla pracownika", "Automatyczna blokada przy bezczynności"] },
     ],
   },
   faq: {
@@ -116,6 +115,11 @@ export const formsPl: FormsContent = {
         question: "Czy zgoda na zabieg podpisana online jest ważna?",
         answer:
           "W większości krajów formularze zgody podpisane elektronicznie są uznawane prawnie. Treatflow przechowuje każdy formularz ze znacznikiem czasu i podpisem, zgodnie z RODO, w UE.",
+      },
+      {
+        question: "Czy mogę dać klientowi tablet do wypełnienia formularza?",
+        answer:
+          "Tak. Gdy otwierasz formularz dla klienta, ekran się blokuje, a reszta Treatflow pozostaje chroniona. Do tego każdy pracownik ma własny PIN, a przy bezczynności włącza się automatyczna blokada.",
       },
     ],
   },

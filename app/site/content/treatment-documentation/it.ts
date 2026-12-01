@@ -89,7 +89,6 @@ export const treatmentDocumentationIt: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parametri e prodotti", text: "Registra con ordine valori delle apparecchiature, prodotti e impostazioni.", points: ["Laser/IPL", "Prodotti", "Cura post-trattamento"] },
       { icon: "pen-tool", title: "Firma digitale", text: "Raccogli consenso o conferma del cliente in digitale, sul tablet.", points: ["Sul tablet", "Nella scheda cliente", "Tracciabile"] },
       { icon: "shield", title: "Archivio sicuro", text: "Tutta la documentazione è conservata su server nell'UE ed è sempre consultabile.", points: ["Server UE", "Crittografata", "Sempre disponibile"] },
-      { icon: "clipboard-check", title: "Modelli di trattamento", text: "Definisci una volta quali dati servono per un trattamento, poi documenti in modo rapido e uniforme.", points: ["Campi a scelta, testo e numeri", "Pacchetti di zone, ad es. per il laser", "Prezzo e durata predefiniti"] },
     ],
   },
   faq: {
@@ -134,6 +133,11 @@ export const treatmentDocumentationIt: TreatmentDocumentationContent = {
         question: "Posso segnare le zone trattate su foto o schizzi?",
         answer:
           "Salvi le foto prima e dopo direttamente con il trattamento e segni le zone sulle foto; nei moduli trovi campi schizzo con la sagoma del viso o del corpo. Non esiste un modulo separato per la mappa corporea.",
+      },
+      {
+        question: "Posso creare modelli per i trattamenti ricorrenti?",
+        answer:
+          "Sì. In un modello di trattamento definisci quali dati servono: campi a scelta, di testo e numerici, oltre a prezzo e durata predefiniti. I pacchetti di zone raggruppano i dati delle aree trattate, per esempio per l’epilazione laser.",
       },
     ],
   },

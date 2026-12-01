@@ -88,7 +88,6 @@ export const treatmentDocumentationEn: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parameters & products", text: "Log device settings, products and parameters accurately.", points: ["Laser/IPL", "Products", "Aftercare"] },
       { icon: "pen-tool", title: "Digital signature", text: "Capture consent or confirmation digitally on the tablet.", points: ["On the device", "In the profile", "Traceable"] },
       { icon: "shield", title: "Secure archive", text: "All treatment records are stored on EU servers and can be retrieved at any time.", points: ["EU servers", "Encrypted", "Always available"] },
-      { icon: "clipboard-check", title: "Treatment templates", text: "Define once which details a treatment needs – then document quickly and consistently.", points: ["Choice, text and number fields", "Zone packages, e.g. for laser", "Default price and duration"] },
     ],
   },
   faq: {
@@ -133,6 +132,11 @@ export const treatmentDocumentationEn: TreatmentDocumentationContent = {
         question: "Can I mark treatment areas on photos or sketches?",
         answer:
           "You save before-and-after photos directly with the treatment and mark areas on the photos; forms offer sketch fields with a face or body template. There is no separate body chart module.",
+      },
+      {
+        question: "Can I create templates for treatments I do regularly?",
+        answer:
+          "Yes. In a treatment template you define which details a treatment needs: choice, text and number fields, plus a default price and duration. Zone packages group the details for treatment areas, for example for laser hair removal.",
       },
     ],
   },

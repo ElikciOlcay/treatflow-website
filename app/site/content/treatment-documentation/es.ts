@@ -88,7 +88,6 @@ export const treatmentDocumentationEs: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parámetros y productos", text: "Registra con orden los valores de la aparatología, los productos y los ajustes.", points: ["Láser/IPL", "Productos", "Cuidados posteriores"] },
       { icon: "pen-tool", title: "Firma digital", text: "Recoge el consentimiento o la conformidad del cliente en la tablet.", points: ["En la tablet", "En la ficha", "Trazable"] },
       { icon: "shield", title: "Archivo seguro", text: "Toda la documentación se guarda en servidores de la UE y se puede consultar en cualquier momento.", points: ["Servidores en la UE", "Cifrado", "Siempre disponible"] },
-      { icon: "clipboard-check", title: "Plantillas de tratamiento", text: "Define una vez qué datos necesita un tratamiento y documenta después de forma rápida y uniforme.", points: ["Campos de selección, texto y número", "Paquetes de zonas, p. ej. para láser", "Precio y duración por defecto"] },
     ],
   },
   faq: {
@@ -133,6 +132,11 @@ export const treatmentDocumentationEs: TreatmentDocumentationContent = {
         question: "¿Puedo marcar zonas de tratamiento en fotos o bocetos?",
         answer:
           "Las fotos de antes y después se guardan directamente con el tratamiento y las zonas se marcan sobre las fotos; en los formularios hay campos de boceto con plantilla de rostro o cuerpo. No existe un módulo independiente de mapa corporal.",
+      },
+      {
+        question: "¿Puedo crear plantillas para tratamientos habituales?",
+        answer:
+          "Sí. En una plantilla de tratamiento defines qué datos necesita: campos de selección, texto y número, además del precio y la duración por defecto. Los paquetes de zonas agrupan los datos de las zonas tratadas, por ejemplo en depilación láser.",
       },
     ],
   },

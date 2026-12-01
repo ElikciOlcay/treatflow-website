@@ -89,7 +89,6 @@ export const treatmentDocumentationFr: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Paramètres et produits", text: "Consignez proprement les réglages des appareils, les produits et les paramètres.", points: ["Laser/IPL", "Produits", "Conseils post-soin"] },
       { icon: "pen-tool", title: "Signature électronique", text: "Recueillez le consentement ou une confirmation sur la tablette.", points: ["Sur l'appareil", "Dans la fiche", "Traçable"] },
       { icon: "shield", title: "Archivage sécurisé", text: "Toute la documentation est conservée sur des serveurs dans l'UE et reste accessible à tout moment.", points: ["Serveurs dans l'UE", "Chiffrée", "Toujours accessible"] },
-      { icon: "clipboard-check", title: "Modèles de soin", text: "Définissez une fois les informations nécessaires à un soin, puis documentez vite et de façon homogène.", points: ["Champs de choix, texte et nombre", "Forfaits de zones, par ex. pour le laser", "Prix et durée par défaut"] },
     ],
   },
   faq: {
@@ -134,6 +133,11 @@ export const treatmentDocumentationFr: TreatmentDocumentationContent = {
         question: "Puis-je marquer les zones traitées sur des photos ou des croquis ?",
         answer:
           "Vous enregistrez les photos avant/après directement avec le soin et marquez les zones sur les photos ; les formulaires proposent des champs croquis avec un modèle de visage ou de corps. Il n'y a pas de module de cartographie corporelle séparé.",
+      },
+      {
+        question: "Puis-je créer des modèles pour les soins récurrents ?",
+        answer:
+          "Oui. Dans un modèle de soin, vous définissez les informations nécessaires : champs de choix, de texte et de nombre, ainsi que le prix et la durée par défaut. Les forfaits de zones regroupent les informations par zone traitée, par exemple pour l’épilation laser.",
       },
     ],
   },

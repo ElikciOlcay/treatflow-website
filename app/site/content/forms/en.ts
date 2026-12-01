@@ -89,7 +89,6 @@ export const formsEn: FormsContent = {
       { icon: "send", title: "Sent in advance by link", text: "The form goes out by email before the appointment. Saves 10–15 minutes at reception.", points: ["By email", "On their own device", "Saved to the client profile"] },
       { icon: "pen-tool", title: "Digital signature", text: "Clients sign consent on the tablet. Timestamped and archived in the EU.", points: ["On the device", "Timestamp", "Fully traceable"] },
       { icon: "shield", title: "Secure archive", text: "Every completed form is stored with signature and timestamp on EU servers and stays with the client record.", points: ["EU servers", "Encrypted", "GDPR-compliant"] },
-      { icon: "shield-check", title: "Hand over the tablet safely", text: "When you open a form for a client, the screen locks. The rest of Treatflow stays protected.", points: ["Locks when handing over a form", "Personal PIN per staff member", "Auto-lock when inactive"] },
     ],
   },
   faq: {
@@ -114,6 +113,11 @@ export const formsEn: FormsContent = {
         question: "Are digital consent forms legally valid?",
         answer:
           "In most countries, consent forms signed electronically are legally recognised. Treatflow stores every form with a timestamp and signature, GDPR-compliantly in the EU.",
+      },
+      {
+        question: "Can I hand the tablet to a client to fill in a form?",
+        answer:
+          "Yes. When you open a form for a client, the screen locks and the rest of Treatflow stays protected. There is also a personal PIN for each staff member and an automatic lock when the device is inactive.",
       },
     ],
   },

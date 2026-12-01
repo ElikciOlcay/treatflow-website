@@ -90,7 +90,6 @@ export const formsNl: FormsContent = {
       { icon: "send", title: "Vooraf via link", text: "Het formulier gaat vóór de afspraak per e-mail naar je klant. Dat scheelt 10–15 minuten aan de balie.", points: ["Per e-mail", "Op de eigen telefoon", "In het klantdossier"] },
       { icon: "pen-tool", title: "Digitale handtekening", text: "Toestemming ondertekenen op de tablet. Met tijdstempel, bewaard in de EU.", points: ["Op de tablet", "Tijdstempel", "Altijd na te gaan"] },
       { icon: "shield", title: "Veilig bewaard", text: "Elk ingevuld formulier wordt met handtekening en tijdstempel op EU-servers bewaard en blijft bij het klantdossier.", points: ["EU-servers", "Versleuteld", "AVG-conform"] },
-      { icon: "shield-check", title: "Tablet veilig overhandigen", text: "Open je een formulier voor een klant, dan vergrendelt het scherm. De rest van Treatflow blijft afgeschermd.", points: ["Vergrendeling bij overhandigen", "Eigen pincode per medewerker", "Automatisch vergrendelen bij inactiviteit"] },
     ],
   },
   faq: {
@@ -115,6 +114,11 @@ export const formsNl: FormsContent = {
         question: "Zijn digitale toestemmingsformulieren rechtsgeldig?",
         answer:
           "In de meeste landen worden elektronisch ondertekende toestemmingsformulieren juridisch erkend. Treatflow bewaart elk formulier met tijdstempel en handtekening AVG-conform in de EU.",
+      },
+      {
+        question: "Kan ik de tablet aan een klant geven om een formulier in te vullen?",
+        answer:
+          "Ja. Open je een formulier voor een klant, dan vergrendelt het scherm en blijft de rest van Treatflow afgeschermd. Daarnaast is er een eigen pincode per medewerker en een automatische vergrendeling bij inactiviteit.",
       },
     ],
   },

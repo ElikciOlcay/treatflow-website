@@ -88,7 +88,6 @@ export const treatmentDocumentationTr: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parametreler ve ürünler", text: "Cihaz değerlerini, kullanılan ürünleri ve ayarları düzenli şekilde kaydedin.", points: ["Lazer/IPL", "Ürünler", "Bakım önerileri"] },
       { icon: "pen-tool", title: "Dijital imza", text: "Müşterinin onayını tablette dijital olarak alın.", points: ["Tablette imza", "Müşteri kartında", "İzlenebilir"] },
       { icon: "shield", title: "Güvenli arşiv", text: "Tüm kayıtlar AB sunucularında saklanır ve her an erişilebilir.", points: ["AB sunucuları", "Şifreli", "Her zaman erişilebilir"] },
-      { icon: "clipboard-check", title: "İşlem şablonları", text: "Bir işlem için hangi bilgilerin gerektiğini bir kez belirleyin; ardından hızlı ve tutarlı kayıt tutun.", points: ["Seçim, metin ve sayı alanları", "Bölge paketleri, örn. lazer için", "Varsayılan fiyat ve süre"] },
     ],
   },
   faq: {
@@ -133,6 +132,11 @@ export const treatmentDocumentationTr: TreatmentDocumentationContent = {
         question: "Uygulama bölgelerini fotoğraflarda veya çizimlerde işaretleyebilir miyim?",
         answer:
           "Öncesi-sonrası fotoğrafları doğrudan işleme ekler, bölgeleri fotoğraf üzerinde işaretlersiniz; formlarda yüz veya vücut şablonlu çizim alanları da vardır. Ayrı bir vücut haritası modülü yoktur.",
+      },
+      {
+        question: "Sık yaptığım işlemler için şablon oluşturabilir miyim?",
+        answer:
+          "Evet. Bir işlem şablonunda işlem için hangi bilgilerin gerektiğini belirlersiniz: seçim, metin ve sayı alanları ile varsayılan fiyat ve süre. Bölge paketleri, örneğin lazer epilasyonda işlem bölgelerine ait bilgileri bir araya getirir.",
       },
     ],
   },

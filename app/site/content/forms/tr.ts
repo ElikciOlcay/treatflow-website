@@ -90,7 +90,6 @@ export const formsTr: FormsContent = {
       { icon: "send", title: "Randevudan önce bağlantıyla", text: "Form randevudan önce e-postayla gider. Resepsiyonda 10–15 dakika kazandırır.", points: ["E-postayla", "Müşterinin kendi telefonunda", "Müşteri kartında"] },
       { icon: "pen-tool", title: "Dijital imza", text: "Onam formu tablette imzalanır. Zaman damgası ve arşiv AB'de.", points: ["Cihaz üzerinde", "Zaman damgası", "İzlenebilir"] },
       { icon: "shield", title: "Güvenli arşiv", text: "Doldurulan her form imza ve zaman damgasıyla AB sunucularında saklanır ve müşteri kartında kalır.", points: ["AB sunucuları", "Şifreli", "Her zaman erişilebilir"] },
-      { icon: "shield-check", title: "Tableti güvenle verin", text: "Müşteri için bir form açtığınızda ekran kilitlenir. Treatflow'un geri kalanı korunur.", points: ["Form verilirken kilit", "Her personele özel PIN", "Hareketsizlikte otomatik kilit"] },
     ],
   },
   faq: {
@@ -115,6 +114,11 @@ export const formsTr: FormsContent = {
         question: "Dijital onam formları hukuken geçerli mi?",
         answer:
           "Elektronik olarak imzalanan onam formları birçok ülkede hukuken kabul görür. Treatflow her formu zaman damgası ve imzayla AB'deki sunucularda güvenle saklar.",
+      },
+      {
+        question: "Formu doldurması için tableti müşteriye verebilir miyim?",
+        answer:
+          "Evet. Müşteri için bir form açtığınızda ekran kilitlenir ve Treatflow'un geri kalanı korunur. Ayrıca her personel için kişisel PIN ve hareketsizlikte otomatik kilit vardır.",
       },
     ],
   },

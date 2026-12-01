@@ -91,7 +91,6 @@ export const formsIt: FormsContent = {
       { icon: "send", title: "In anticipo via link", text: "Il modulo arriva via email prima dell'appuntamento. Alla reception risparmi 10–15 minuti.", points: ["Via email", "Dal proprio smartphone", "Nella scheda cliente"] },
       { icon: "pen-tool", title: "Firma digitale", text: "Il consenso informato si firma sul tablet, con marca temporale e archiviazione nell'UE.", points: ["Sul dispositivo", "Marca temporale", "Tracciabile"] },
       { icon: "shield", title: "Archivio sicuro", text: "Ogni modulo compilato viene conservato con firma e marca temporale su server nell'UE e resta nella scheda cliente.", points: ["Server UE", "Crittografato", "Conforme al GDPR"] },
-      { icon: "shield-check", title: "Consegna il tablet in sicurezza", text: "Quando apri un modulo per un cliente, lo schermo si blocca. Il resto di Treatflow resta protetto.", points: ["Blocco alla consegna del modulo", "PIN personale per collaboratore", "Blocco automatico per inattività"] },
     ],
   },
   faq: {
@@ -116,6 +115,11 @@ export const formsIt: FormsContent = {
         question: "Il consenso informato firmato in digitale ha valore legale?",
         answer:
           "Nella maggior parte dei paesi i moduli di consenso firmati elettronicamente sono riconosciuti legalmente. Treatflow conserva ogni modulo con marca temporale e firma nell'UE, nel rispetto del GDPR.",
+      },
+      {
+        question: "Posso dare il tablet al cliente per compilare un modulo?",
+        answer:
+          "Sì. Quando apri un modulo per un cliente, lo schermo si blocca e il resto di Treatflow resta protetto. In più c’è un PIN personale per ogni collaboratore e il blocco automatico in caso di inattività.",
       },
     ],
   },
