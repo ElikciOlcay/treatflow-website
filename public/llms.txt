@@ -99,6 +99,7 @@ Stand: 2026-11-09. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website
 - [NiSV-Checkliste PDF](https://www.treatflow.io/nisv-checkliste-kosmetikstudio-pdf): Vorlage zum Download
 - [Kundenkartei-Vorlage PDF](https://www.treatflow.io/kundenkartei-vorlage-kosmetikstudio-pdf): Vorlage zum Download
 - [No-Show-Playbook PDF](https://www.treatflow.io/no-show-playbook-kosmetikstudio-pdf): Vorlage zum Download
+- [No-Show-Rechner für Kosmetikstudios](https://www.treatflow.io/no-show-rechner-kosmetikstudio): Umsatzverlust durch nicht erschienene Termine pro Jahr berechnen
 - [Preislisten-Vorlage PDF](https://www.treatflow.io/preisliste-vorlage-kosmetikstudio-pdf): Vorlage zum Download
 - [Preisrechner für Kosmetikstudios](https://www.treatflow.io/preisrechner-kosmetikstudio): Mindestpreis je Behandlung aus Fixkosten, Einkommen und Auslastung berechnen
 - [Kosmetikstudio-Software Deutschland](https://www.treatflow.io/kosmetikstudio-software-deutschland): Studios in Deutschland
