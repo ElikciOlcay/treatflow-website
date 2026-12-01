@@ -17,7 +17,7 @@ export const appointmentCalendarEs: AppointmentCalendarContent = {
       "gestión de citas centro de estética",
     ],
   },
-  dates: { modified: "2026-11-09", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "terminkalender",
     webPage: {
@@ -108,6 +108,9 @@ export const appointmentCalendarEs: AppointmentCalendarContent = {
       { icon: "bell", title: "Recordatorios automáticos", text: "Recordatorios por email antes de cada cita. Menos plantones y menos llamadas para confirmar.", points: ["Recordatorios por email", "Momento de envío flexible", "Enlace de cancelación"] },
       { icon: "calendar", title: "Reservas online", text: "Las reservas entran directamente en la agenda, sin duplicados y con confirmación automática.", points: ["Tu propio enlace de reservas", "Al instante en la agenda", "Sin comisiones"] },
       { icon: "clock", title: "Menos tiempo administrativo", text: "Menos llamadas y procesos más claros: más tiempo para tratar y menos para cuadrar la agenda.", points: ["Menos llamadas", "Franjas horarias claras", "Visión rápida"] },
+      { icon: "refresh", title: "Citas periódicas y bloqueos", text: "Crea citas recurrentes de una sola vez y bloquea horas para descansos o ausencias.", points: ["Serie con intervalo y número", "Vista previa antes de guardar", "Bloqueos por empleado"] },
+      { icon: "clock", title: "Cuadrícula horaria fina", text: "Planifica en tramos de 5 o 10 minutos y ve dónde acaba el tratamiento y empieza el margen.", points: ["Tramos de 5 o 10 minutos", "Margen visible", "Oculta los días cerrados"] },
+      { icon: "calendar-clock", title: "Servicios por día de trabajo", text: "Define qué servicios ofrece cada persona en cada día de trabajo: la reserva online se ajusta sola.", points: ["Todos o solo algunos", "Categorías o servicios sueltos", "También en la reserva online"] },
     ],
   },
   faq: {

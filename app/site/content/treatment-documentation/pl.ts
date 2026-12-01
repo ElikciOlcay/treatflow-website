@@ -16,7 +16,7 @@ export const treatmentDocumentationPl: TreatmentDocumentationContent = {
       "dokumentacja zabiegów laserowych",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -90,6 +90,7 @@ export const treatmentDocumentationPl: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parametry i produkty", text: "Zapisuj ustawienia urządzeń, użyte produkty i parametry zabiegu.", points: ["Laser/IPL", "Produkty", "Pielęgnacja pozabiegowa"] },
       { icon: "pen-tool", title: "Podpis elektroniczny", text: "Zbieraj zgodę lub potwierdzenie elektronicznie, na tablecie.", points: ["Na tablecie", "W karcie klienta", "Przejrzyście"] },
       { icon: "shield", title: "Bezpieczne archiwum", text: "Cała dokumentacja jest przechowywana na serwerach w UE i zawsze dostępna.", points: ["Serwery w UE", "Szyfrowanie", "Zawsze dostępna"] },
+      { icon: "clipboard-check", title: "Szablony zabiegów", text: "Ustal raz, jakie dane są potrzebne przy zabiegu – potem dokumentujesz szybko i jednolicie.", points: ["Pola wyboru, tekstowe i liczbowe", "Pakiety stref, np. do lasera", "Domyślna cena i czas"] },
     ],
   },
   faq: {

@@ -13,7 +13,7 @@ export const pricingFr: PricingPageContent = {
       "logiciel médecine esthétique tarif",
     ],
   },
-  dates: { modified: "2026-11-05", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   breadcrumb: "Tarifs",
   capsule: {
     question: "Combien coûte Treatflow ?",
@@ -55,6 +55,7 @@ export const pricingFr: PricingPageContent = {
       { label: "Parcours clients", basic: false, booking: true },
       { label: "Codes promo", basic: false, booking: true },
       { label: "Page de réservation multilingue", basic: false, booking: true },
+      { label: "E-mails aux clients", basic: false, booking: true },
       { label: "Intégrations (Google Agenda, Zapier, assistants IA)", basic: false, booking: true },
       { label: "Support prioritaire", basic: false, booking: true },
     ],
@@ -98,6 +99,11 @@ export const pricingFr: PricingPageContent = {
         question: "La formule Booking vaut-elle le coup ?",
         answer:
           "Oui, si vous avez besoin de la réservation en ligne, de rappels automatiques par e-mail et d'un agenda numérique. Avec la formule Booking, vous limitez nettement les rendez-vous non honorés et passez moins de temps au téléphone.",
+      },
+      {
+        question: "Combien coûte la newsletter ?",
+        answer:
+          "La newsletter est une application à ajouter à Basic comme à Booking : 9 € par mois pour 1 000 e-mails, 19 € pour 5 000 ou 39 € pour 15 000, hors TVA. Vous l’essayez gratuitement pendant 14 jours avec 250 e-mails.",
       },
     ],
   },

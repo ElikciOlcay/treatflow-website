@@ -14,7 +14,7 @@ export const treatmentDocumentationNl: TreatmentDocumentationContent = {
       "documentatie esthetische kliniek",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -88,6 +88,7 @@ export const treatmentDocumentationNl: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Instellingen & producten", text: "Apparaatwaarden, producten en instellingen netjes vastleggen.", points: ["Laser/IPL", "Producten", "Nazorg"] },
       { icon: "pen-tool", title: "Digitale handtekening", text: "Toestemming of akkoord digitaal op de tablet laten tekenen.", points: ["Op de tablet", "In het klantdossier", "Altijd na te gaan"] },
       { icon: "shield", title: "Veilig bewaard", text: "Alle verslagen worden op EU-servers bewaard en zijn altijd terug te vinden.", points: ["EU-servers", "Versleuteld", "Altijd beschikbaar"] },
+      { icon: "clipboard-check", title: "Behandelsjablonen", text: "Leg één keer vast welke gegevens een behandeling nodig heeft – daarna leg je snel en uniform vast.", points: ["Keuze-, tekst- en getalvelden", "Zonepakketten, bijv. voor laser", "Standaardprijs en -duur"] },
     ],
   },
   faq: {

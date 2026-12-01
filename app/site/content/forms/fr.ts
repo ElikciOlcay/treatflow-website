@@ -15,7 +15,7 @@ export const formsFr: FormsContent = {
       "signature électronique institut de beauté",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -90,6 +90,7 @@ export const formsFr: FormsContent = {
       { icon: "send", title: "Envoyé à l'avance par lien", text: "Le formulaire part par e-mail avant le rendez-vous. Vous gagnez 10 à 15 minutes à l'accueil.", points: ["Par e-mail", "Sur son propre appareil", "Dans la fiche client"] },
       { icon: "pen-tool", title: "Signature électronique", text: "Le consentement se signe sur la tablette. Horodatage et archivage dans l'UE.", points: ["Sur l'appareil", "Horodatage", "Traçable"] },
       { icon: "shield", title: "Archivage sécurisé", text: "Chaque formulaire rempli est conservé avec signature et horodatage sur des serveurs dans l'UE et reste dans la fiche client.", points: ["Serveurs dans l'UE", "Chiffré", "Conforme au RGPD"] },
+      { icon: "shield-check", title: "Confiez la tablette en toute sécurité", text: "Quand vous ouvrez un formulaire pour un client, l’écran se verrouille. Le reste de Treatflow reste protégé.", points: ["Verrouillage à la remise du formulaire", "Code PIN par collaborateur", "Verrouillage automatique en cas d’inactivité"] },
     ],
   },
   faq: {

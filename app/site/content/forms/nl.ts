@@ -15,7 +15,7 @@ export const formsNl: FormsContent = {
       "digitale handtekening salon",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -90,6 +90,7 @@ export const formsNl: FormsContent = {
       { icon: "send", title: "Vooraf via link", text: "Het formulier gaat vóór de afspraak per e-mail naar je klant. Dat scheelt 10–15 minuten aan de balie.", points: ["Per e-mail", "Op de eigen telefoon", "In het klantdossier"] },
       { icon: "pen-tool", title: "Digitale handtekening", text: "Toestemming ondertekenen op de tablet. Met tijdstempel, bewaard in de EU.", points: ["Op de tablet", "Tijdstempel", "Altijd na te gaan"] },
       { icon: "shield", title: "Veilig bewaard", text: "Elk ingevuld formulier wordt met handtekening en tijdstempel op EU-servers bewaard en blijft bij het klantdossier.", points: ["EU-servers", "Versleuteld", "AVG-conform"] },
+      { icon: "shield-check", title: "Tablet veilig overhandigen", text: "Open je een formulier voor een klant, dan vergrendelt het scherm. De rest van Treatflow blijft afgeschermd.", points: ["Vergrendeling bij overhandigen", "Eigen pincode per medewerker", "Automatisch vergrendelen bij inactiviteit"] },
     ],
   },
   faq: {

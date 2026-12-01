@@ -18,7 +18,7 @@ export const appointmentCalendarNl: AppointmentCalendarContent = {
       "agenda drag-and-drop",
     ],
   },
-  dates: { modified: "2026-11-09", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "terminkalender",
     webPage: {
@@ -109,6 +109,9 @@ export const appointmentCalendarNl: AppointmentCalendarContent = {
       { icon: "bell", title: "Automatische herinneringen", text: "Een herinnering per e-mail voor elke afspraak. Minder no-shows, minder nabellen.", points: ["Herinneringen per e-mail", "Tijdstip naar keuze", "Annuleringslink"] },
       { icon: "calendar", title: "Online boeken", text: "Boekingen komen direct in de agenda, met automatische bevestiging. Dubbele boekingen zijn uitgesloten.", points: ["Persoonlijke boekingslink", "Direct in de agenda", "Geen commissie"] },
       { icon: "clock", title: "Minder administratie", text: "Minder telefoontjes, duidelijke afspraken – meer tijd voor behandelingen in plaats van voor planning.", points: ["Minder telefoontjes", "Duidelijke tijdsloten", "Snel overzicht"] },
+      { icon: "refresh", title: "Terugkerende afspraken & blokkades", text: "Maak terugkerende afspraken in één keer aan en blokkeer tijd voor pauzes of afwezigheid.", points: ["Reeks met interval en aantal", "Voorbeeld vóór het opslaan", "Blokkades per medewerker"] },
+      { icon: "clock", title: "Fijn tijdraster", text: "Plan per 5 of 10 minuten en zie waar de behandeling eindigt en de buffertijd begint.", points: ["Per 5 of 10 minuten", "Buffertijd zichtbaar", "Gesloten dagen verbergen"] },
+      { icon: "calendar-clock", title: "Behandelingen per werkdag", text: "Bepaal per werkdag welke behandelingen iemand aanbiedt – online boeken volgt automatisch.", points: ["Alles of alleen bepaalde", "Categorieën of losse behandelingen", "Geldt ook voor online boeken"] },
     ],
   },
   faq: {

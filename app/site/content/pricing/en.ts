@@ -13,7 +13,7 @@ export const pricingEn: PricingPageContent = {
       "aesthetic clinic software pricing",
     ],
   },
-  dates: { modified: "2026-11-05", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   breadcrumb: "Pricing",
   capsule: {
     question: "How much does Treatflow cost?",
@@ -55,6 +55,7 @@ export const pricingEn: PricingPageContent = {
       { label: "Client workflows", basic: false, booking: true },
       { label: "Discount codes", basic: false, booking: true },
       { label: "Multilingual booking page", basic: false, booking: true },
+      { label: "Emails to clients", basic: false, booking: true },
       { label: "Integrations (Google Calendar, Zapier, AI assistants)", basic: false, booking: true },
       { label: "Priority support", basic: false, booking: true },
     ],
@@ -98,6 +99,11 @@ export const pricingEn: PricingPageContent = {
         question: "Is the Booking plan worth it?",
         answer:
           "If you need online booking, automatic email appointment reminders and a digital appointment calendar, yes. With the Booking plan you'll see significantly fewer no-shows and spend less time on the phone.",
+      },
+      {
+        question: "How much does the newsletter cost?",
+        answer:
+          "The newsletter is an app you can add to Basic and Booking: €9 per month for 1,000 emails, €19 for 5,000 or €39 for 15,000, plus VAT. You can try it free for 14 days with 250 emails.",
       },
     ],
   },

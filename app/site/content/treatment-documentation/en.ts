@@ -14,7 +14,7 @@ export const treatmentDocumentationEn: TreatmentDocumentationContent = {
       "aesthetics clinic treatment notes",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -88,6 +88,7 @@ export const treatmentDocumentationEn: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parameters & products", text: "Log device settings, products and parameters accurately.", points: ["Laser/IPL", "Products", "Aftercare"] },
       { icon: "pen-tool", title: "Digital signature", text: "Capture consent or confirmation digitally on the tablet.", points: ["On the device", "In the profile", "Traceable"] },
       { icon: "shield", title: "Secure archive", text: "All treatment records are stored on EU servers and can be retrieved at any time.", points: ["EU servers", "Encrypted", "Always available"] },
+      { icon: "clipboard-check", title: "Treatment templates", text: "Define once which details a treatment needs – then document quickly and consistently.", points: ["Choice, text and number fields", "Zone packages, e.g. for laser", "Default price and duration"] },
     ],
   },
   faq: {

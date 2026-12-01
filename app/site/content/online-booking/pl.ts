@@ -17,7 +17,7 @@ export const onlineBookingPl: OnlineBookingContent = {
       "zadatek za wizytę online",
     ],
   },
-  dates: { modified: "2026-10-02", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "online-buchungen",
     webPage: {
@@ -88,6 +88,8 @@ export const onlineBookingPl: OnlineBookingContent = {
       { icon: "ticket", title: "Kody rabatowe", text: "Kody dla nowych klientów i akcji promocyjnych – realizowane od razu przy rezerwacji online.", points: ["Nowi klienci i promocje", "Realizacja przy rezerwacji", "Statystyki użycia"] },
       { icon: "bell", title: "Przypomnienia", text: "Przypomnienia e-mail przed wizytą. Klienci mogą odwołać wizytę z wyprzedzeniem, a termin znów staje się wolny.", points: ["Przypomnienia e-mail", "Elastyczny termin wysyłki", "Mniej nieodwołanych wizyt"] },
       { icon: "calendar", title: "Elastyczne planowanie", text: "Godziny pracy, czas trwania zabiegów, przerwy i urlopy – klienci widzą tylko naprawdę wolne terminy.", points: ["Godziny pracy", "Przerwy i urlopy", "Bez podwójnych rezerwacji"] },
+      { icon: "layout", title: "Własna strona potwierdzenia", text: "Po rezerwacji klienci widzą filmy, wskazówki i linki dopasowane do wybranej usługi.", points: ["Film, tekst i przyciski z linkami", "Według usługi lub kategorii", "Podgląd dla każdej usługi"] },
+      { icon: "percent", title: "Oferty i ceny „od”", text: "Promocje są na samej górze strony rezerwacji, a usługi o zmiennej cenie pokazują cenę „od”.", points: ["Etykieta, cena promocyjna i odliczanie", "Ceny „od” dla usług o zmiennej cenie", "Bezpośrednie linki do kategorii"] },
     ],
   },
   faq: {
@@ -127,6 +129,17 @@ export const onlineBookingPl: OnlineBookingContent = {
         question: "Czy klienci mogą zapłacić od razu przy rezerwacji online?",
         answer:
           "Tak. Z Treatflow Pay klienci wpłacają zaliczkę lub pełną kwotę już przy rezerwacji. Ustawiasz to osobno dla każdej usługi. Opłata wynosi 2,69% za transakcję.",
+        feature: "pay",
+      },
+      {
+        question: "Czy mogę mierzyć rezerwacje w Google Analytics lub Google Ads?",
+        answer:
+          "Tak. Na stronie rezerwacji możesz włączyć śledzenie przez Google Tag Manager, opcjonalnie z GA4 i konwersjami Google Ads. Mierzone są: wyświetlenie strony, wybrana usługa, rozpoczęta i zakończona rezerwacja. Tagi ładują się dopiero po zgodzie na pliki cookie i nie zawierają imion klientów, adresów e-mail ani danych z wywiadu.",
+      },
+      {
+        question: "Czy mogę wymagać zaliczki tylko od nowych klientów?",
+        answer:
+          "Tak. Dla każdej usługi możesz ustawić, że nowi klienci przy rezerwacji online płacą zaliczkę lub całą kwotę – nawet jeśli stali klienci rezerwują bez płatności online. Nowy klient to osoba, która nie miała jeszcze u Ciebie wizyty.",
         feature: "pay",
       },
     ],

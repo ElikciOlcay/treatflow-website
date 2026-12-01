@@ -15,7 +15,7 @@ export const formsTr: FormsContent = {
       "dijital imza formu",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -90,6 +90,7 @@ export const formsTr: FormsContent = {
       { icon: "send", title: "Randevudan önce bağlantıyla", text: "Form randevudan önce e-postayla gider. Resepsiyonda 10–15 dakika kazandırır.", points: ["E-postayla", "Müşterinin kendi telefonunda", "Müşteri kartında"] },
       { icon: "pen-tool", title: "Dijital imza", text: "Onam formu tablette imzalanır. Zaman damgası ve arşiv AB'de.", points: ["Cihaz üzerinde", "Zaman damgası", "İzlenebilir"] },
       { icon: "shield", title: "Güvenli arşiv", text: "Doldurulan her form imza ve zaman damgasıyla AB sunucularında saklanır ve müşteri kartında kalır.", points: ["AB sunucuları", "Şifreli", "Her zaman erişilebilir"] },
+      { icon: "shield-check", title: "Tableti güvenle verin", text: "Müşteri için bir form açtığınızda ekran kilitlenir. Treatflow'un geri kalanı korunur.", points: ["Form verilirken kilit", "Her personele özel PIN", "Hareketsizlikte otomatik kilit"] },
     ],
   },
   faq: {

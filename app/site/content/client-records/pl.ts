@@ -15,7 +15,7 @@ export const clientRecordsPl: ClientRecordsContent = {
       "RODO dane klientów salon",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "kundenverwaltung",
     webPage: {
@@ -90,6 +90,9 @@ export const clientRecordsPl: ClientRecordsContent = {
       { icon: "search", title: "Szybka wyszukiwarka", text: "Znajdź kartę klienta po imieniu i nazwisku, numerze telefonu, adresie e-mail lub zabiegu – w kilka sekund.", points: ["Wyszukiwanie pełnotekstowe", "Filtry", "Sortowanie"] },
       { icon: "camera", title: "Zdjęcia i historia", text: "Zdjęcia przed i po oraz historia zabiegów bezpośrednio w karcie klienta, a nie w osobnych folderach.", points: ["Zdjęcia w karcie", "Historia zabiegów", "Notatki"] },
       { icon: "users", title: "Zawsze pod ręką", text: "W przeglądarce na smartfonie, tablecie i komputerze – bez instalowania dodatkowej aplikacji.", points: ["Smartfon", "Tablet przy fotelu zabiegowym", "Komputer"] },
+      { icon: "mail", title: "E-maile do klientów", text: "Pisz prosto z profilu klienta – bez przechodzenia do programu pocztowego. W pakiecie Booking.", points: ["Dostarczono, otwarto, kliknięto", "Odpowiedzi w profilu", "Własny adres nadawcy"] },
+      { icon: "clock", title: "Historia w profilu", text: "Wszystko, co się dotąd wydarzyło – od założenia profilu po ostatnią sprzedaż.", points: ["Od założenia do ostatniej sprzedaży", "E-maile i odpowiedzi", "W jednym miejscu"] },
+      { icon: "calendar", title: "Szybki podgląd w kalendarzu", text: "Przy dodawaniu wizyty najważniejsze informacje o kliencie są tuż obok.", points: ["Telefon i e-mail jednym dotknięciem", "Notatki i ostatnie wizyty", "Ostatnie zabiegi z parametrami"] },
     ],
   },
   faq: {
@@ -124,6 +127,11 @@ export const clientRecordsPl: ClientRecordsContent = {
         question: "Czy Treatflow może wysyłać automatyczne wiadomości do moich klientów?",
         answer:
           "Tak. Treatflow ma wbudowane automatyczne wiadomości: przypomnienia o wizytach, życzenia urodzinowe i wiadomości po zabiegu, które budują lojalność klientów – bez dodatkowej pracy.",
+      },
+      {
+        question: "Czy mogę pisać e-maile do klientów prosto z Treatflow?",
+        answer:
+          "Tak. W profilu klienta jest zakładka „E-maile”. Widzisz, czy wiadomość została dostarczona, otwarta lub kliknięta. Odpowiedzi pojawiają się w profilu i są dodatkowo przekazywane na Twój adres kontaktowy. Jako nadawcy używasz adresu Treatflow lub własnej domeny. Funkcja jest w pakiecie Booking.",
       },
     ],
   },

@@ -26,7 +26,7 @@ export const treatmentDocumentationDe: TreatmentDocumentationContent = {
       image: { url: "/images/mockups/ai-doc.png", alt: "Treatflow Behandlungsdokumentation" },
     },
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -111,6 +111,7 @@ export const treatmentDocumentationDe: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parameter & Produkte", text: "Gerätewerte, Produkte und Einstellungen sauber festhalten.", points: ["Laser/IPL", "Produkte", "Nachsorge"] },
       { icon: "pen-tool", title: "Digitale Unterschrift", text: "Einwilligung oder Bestätigung digital am Tablet erfassen.", points: ["Am Gerät", "Im Profil", "Nachvollziehbar"] },
       { icon: "shield", title: "NiSV-tauglich", text: "Für apparative Behandlungen die Pflichtfelder abdecken und archivieren.", points: ["Beratung", "Einwilligung", "Archiv"], feature: "nisv" },
+      { icon: "clipboard-check", title: "Behandlungsvorlagen", text: "Lege einmal fest, welche Angaben eine Behandlung braucht – dann dokumentierst du einheitlich und schnell.", points: ["Auswahl-, Text- und Zahlenfelder", "Zonenpakete, z. B. für Laser", "Standardpreis und -dauer"] },
     ],
   },
   faq: {

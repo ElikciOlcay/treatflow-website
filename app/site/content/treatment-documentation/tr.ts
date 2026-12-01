@@ -14,7 +14,7 @@ export const treatmentDocumentationTr: TreatmentDocumentationContent = {
       "estetik klinik hasta kaydı",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -88,6 +88,7 @@ export const treatmentDocumentationTr: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parametreler ve ürünler", text: "Cihaz değerlerini, kullanılan ürünleri ve ayarları düzenli şekilde kaydedin.", points: ["Lazer/IPL", "Ürünler", "Bakım önerileri"] },
       { icon: "pen-tool", title: "Dijital imza", text: "Müşterinin onayını tablette dijital olarak alın.", points: ["Tablette imza", "Müşteri kartında", "İzlenebilir"] },
       { icon: "shield", title: "Güvenli arşiv", text: "Tüm kayıtlar AB sunucularında saklanır ve her an erişilebilir.", points: ["AB sunucuları", "Şifreli", "Her zaman erişilebilir"] },
+      { icon: "clipboard-check", title: "İşlem şablonları", text: "Bir işlem için hangi bilgilerin gerektiğini bir kez belirleyin; ardından hızlı ve tutarlı kayıt tutun.", points: ["Seçim, metin ve sayı alanları", "Bölge paketleri, örn. lazer için", "Varsayılan fiyat ve süre"] },
     ],
   },
   faq: {

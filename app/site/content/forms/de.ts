@@ -24,7 +24,7 @@ export const formsDe: FormsContent = {
       image: { url: "/images/mockups/formulare-marketplace.png", alt: "Treatflow Formulare Marketplace" },
     },
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -109,6 +109,7 @@ export const formsDe: FormsContent = {
       { icon: "send", title: "Vorab per Link", text: "Formular vor dem Termin per WhatsApp oder E-Mail. Spart 10–15 Minuten am Empfang.", points: [{ text: "WhatsApp & E-Mail", feature: "whatsapp" }, "Eigenes Gerät", "Im Kundenprofil"] },
       { icon: "pen-tool", title: "Digitale Unterschrift", text: "Einwilligung am Tablet unterschreiben. Zeitstempel und Archiv in der EU.", points: ["Am Gerät", "Zeitstempel", "Nachvollziehbar"] },
       { icon: "shield", title: "NiSV-tauglich", text: "Beratung, Risikoaufklärung und Einwilligung für Laser, IPL und weitere apparative Leistungen.", points: ["Beratungsprotokoll", "Einwilligung", "DSGVO-Archiv"], feature: "nisv" },
+      { icon: "shield-check", title: "Tablet sicher übergeben", text: "Öffnest du ein Formular für Kunden, sperrt sich der Bildschirm. Der Rest von Treatflow bleibt geschützt.", points: ["Sperre bei Formularübergabe", "Eigene PIN je Mitarbeiter", "Automatische Sperre bei Inaktivität"] },
     ],
   },
   faq: {

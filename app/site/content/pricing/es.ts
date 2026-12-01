@@ -13,7 +13,7 @@ export const pricingEs: PricingPageContent = {
       "precio software clínica estética",
     ],
   },
-  dates: { modified: "2026-11-05", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   breadcrumb: "Precios",
   capsule: {
     question: "¿Cuánto cuesta Treatflow?",
@@ -55,6 +55,7 @@ export const pricingEs: PricingPageContent = {
       { label: "Flujos de clientes", basic: false, booking: true },
       { label: "Códigos de descuento", basic: false, booking: true },
       { label: "Página de reservas en varios idiomas", basic: false, booking: true },
+      { label: "Emails a clientes", basic: false, booking: true },
       { label: "Integraciones (Google Calendar, Zapier, asistentes de IA)", basic: false, booking: true },
       { label: "Soporte prioritario", basic: false, booking: true },
     ],
@@ -98,6 +99,11 @@ export const pricingEs: PricingPageContent = {
         question: "¿Merece la pena el plan Booking?",
         answer:
           "Sí, si necesitas reservas online, recordatorios automáticos de citas por email y una agenda digital. Con el plan Booking tendrás muchos menos plantones y pasarás mucho menos tiempo al teléfono.",
+      },
+      {
+        question: "¿Cuánto cuesta la newsletter?",
+        answer:
+          "La newsletter es una app que puedes añadir a Basic y Booking: 9 € al mes por 1.000 emails, 19 € por 5.000 o 39 € por 15.000, sin IVA. La pruebas gratis durante 14 días con 250 emails.",
       },
     ],
   },

@@ -17,7 +17,7 @@ export const appointmentCalendarEn: AppointmentCalendarContent = {
       "online appointment book salon",
     ],
   },
-  dates: { modified: "2026-11-09", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "terminkalender",
     webPage: {
@@ -108,6 +108,9 @@ export const appointmentCalendarEn: AppointmentCalendarContent = {
       { icon: "bell", title: "Automatic reminders", text: "Email reminders before every appointment. Fewer no-shows, fewer follow-up calls.", points: ["Email reminders", "Flexible timing", "Cancellation link"] },
       { icon: "calendar", title: "Online booking", text: "Bookings land straight in the calendar. No double bookings, automatic confirmation.", points: ["Personal booking link", "Instantly in the calendar", "No commission"] },
       { icon: "clock", title: "Less admin time", text: "Fewer calls, clearer processes – more time for treatments, less time on the diary.", points: ["Fewer phone calls", "Clear time slots", "Quick overview"] },
+      { icon: "refresh", title: "Recurring appointments & blocks", text: "Create repeat appointments in one go and block out time for breaks or absences.", points: ["Series with interval and count", "Preview before saving", "Blocks per staff member"] },
+      { icon: "clock", title: "Fine time grid", text: "Plan in 5- or 10-minute steps and see where the treatment ends and the buffer begins.", points: ["5- or 10-minute steps", "Buffer time visible", "Hide closed days"] },
+      { icon: "calendar-clock", title: "Services per working day", text: "Set which services someone offers on each working day – online booking follows automatically.", points: ["All or only selected", "Categories or single services", "Applies to online booking too"] },
     ],
   },
   faq: {

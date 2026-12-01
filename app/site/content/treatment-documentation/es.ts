@@ -14,7 +14,7 @@ export const treatmentDocumentationEs: TreatmentDocumentationContent = {
       "historia clínica estética digital",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -88,6 +88,7 @@ export const treatmentDocumentationEs: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parámetros y productos", text: "Registra con orden los valores de la aparatología, los productos y los ajustes.", points: ["Láser/IPL", "Productos", "Cuidados posteriores"] },
       { icon: "pen-tool", title: "Firma digital", text: "Recoge el consentimiento o la conformidad del cliente en la tablet.", points: ["En la tablet", "En la ficha", "Trazable"] },
       { icon: "shield", title: "Archivo seguro", text: "Toda la documentación se guarda en servidores de la UE y se puede consultar en cualquier momento.", points: ["Servidores en la UE", "Cifrado", "Siempre disponible"] },
+      { icon: "clipboard-check", title: "Plantillas de tratamiento", text: "Define una vez qué datos necesita un tratamiento y documenta después de forma rápida y uniforme.", points: ["Campos de selección, texto y número", "Paquetes de zonas, p. ej. para láser", "Precio y duración por defecto"] },
     ],
   },
   faq: {

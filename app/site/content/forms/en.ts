@@ -14,7 +14,7 @@ export const formsEn: FormsContent = {
       "consent form templates salon",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -89,6 +89,7 @@ export const formsEn: FormsContent = {
       { icon: "send", title: "Sent in advance by link", text: "The form goes out by email before the appointment. Saves 10–15 minutes at reception.", points: ["By email", "On their own device", "Saved to the client profile"] },
       { icon: "pen-tool", title: "Digital signature", text: "Clients sign consent on the tablet. Timestamped and archived in the EU.", points: ["On the device", "Timestamp", "Fully traceable"] },
       { icon: "shield", title: "Secure archive", text: "Every completed form is stored with signature and timestamp on EU servers and stays with the client record.", points: ["EU servers", "Encrypted", "GDPR-compliant"] },
+      { icon: "shield-check", title: "Hand over the tablet safely", text: "When you open a form for a client, the screen locks. The rest of Treatflow stays protected.", points: ["Locks when handing over a form", "Personal PIN per staff member", "Auto-lock when inactive"] },
     ],
   },
   faq: {

@@ -15,7 +15,7 @@ export const onlineBookingEs: OnlineBookingContent = {
       "cobrar señal reserva online",
     ],
   },
-  dates: { modified: "2026-10-02", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "online-buchungen",
     webPage: {
@@ -86,6 +86,8 @@ export const onlineBookingEs: OnlineBookingContent = {
       { icon: "ticket", title: "Códigos de descuento", text: "Códigos para nuevos clientes y promociones que se canjean al reservar online.", points: ["Captación de nuevos clientes", "Se canjean al reservar", "Estadísticas de uso"] },
       { icon: "bell", title: "Recordatorios", text: "Recordatorios por email antes de la cita. Si tu cliente no puede venir, cancela a tiempo y el hueco vuelve a quedar libre.", points: ["Recordatorios por email", "Momento de envío flexible", "Menos plantones"] },
       { icon: "calendar", title: "Planificación flexible", text: "Horarios, duración de los tratamientos, descansos y vacaciones: solo se ofrecen las horas realmente disponibles.", points: ["Horarios de trabajo", "Descansos y vacaciones", "Sin reservas duplicadas"] },
+      { icon: "layout", title: "Página de confirmación propia", text: "Tras reservar, los clientes ven los vídeos, indicaciones y enlaces adecuados al servicio elegido.", points: ["Vídeo, texto y botones de enlace", "Por servicio o categoría", "Vista previa por servicio"] },
+      { icon: "percent", title: "Ofertas y precios «desde»", text: "Las promociones aparecen arriba en tu página de reservas y los servicios flexibles muestran un precio «desde».", points: ["Etiqueta, precio de oferta y cuenta atrás", "Precios «desde» para servicios flexibles", "Enlaces directos a categorías"] },
     ],
   },
   faq: {
@@ -125,6 +127,17 @@ export const onlineBookingEs: OnlineBookingContent = {
         question: "¿Pueden mis clientes pagar directamente al reservar online?",
         answer:
           "Sí. Con Treatflow Pay, tus clientes pagan una señal o el importe completo al reservar. Tú lo configuras para cada servicio. La comisión es del 2,69 % por transacción.",
+        feature: "pay",
+      },
+      {
+        question: "¿Puedo medir las reservas con Google Analytics o Google Ads?",
+        answer:
+          "Sí. En tu página de reservas puedes configurar el seguimiento con Google Tag Manager y, si quieres, con GA4 y conversiones de Google Ads. Se miden la vista de página, el servicio elegido y las reservas iniciadas y completadas. Las etiquetas solo se cargan tras el consentimiento de cookies y no incluyen nombres de clientes, emails ni datos de anamnesis.",
+      },
+      {
+        question: "¿Puedo pedir una señal solo a los clientes nuevos?",
+        answer:
+          "Sí. En cada servicio puedes establecer que los clientes nuevos paguen una señal o el importe completo al reservar online, aunque los clientes habituales reserven sin pago online. Es cliente nuevo quien todavía no ha tenido ninguna cita contigo.",
         feature: "pay",
       },
     ],

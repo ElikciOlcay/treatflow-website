@@ -15,7 +15,7 @@ export const clientRecordsTr: ClientRecordsContent = {
       "KVKK uyumlu müşteri kaydı",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "kundenverwaltung",
     webPage: {
@@ -90,6 +90,9 @@ export const clientRecordsTr: ClientRecordsContent = {
       { icon: "search", title: "Hızlı arama", text: "Müşteri kartlarını ad, telefon, e-posta veya işleme göre saniyeler içinde bulun.", points: ["Tam metin arama", "Filtreler", "Sıralama"] },
       { icon: "camera", title: "Fotoğraflar ve geçmiş", text: "Öncesi-sonrası fotoğraflar ve işlemler ayrı klasörlerde değil, doğrudan müşteri kartında.", points: ["Kartta fotoğraflar", "İşlem geçmişi", "Notlar"] },
       { icon: "users", title: "Her an yanınızda", text: "Akıllı telefon, tablet ve bilgisayarda tarayıcıdan çalışır – ayrıca uygulama kurmanız gerekmez.", points: ["Akıllı telefon", "Uygulama koltuğunda tablet", "Bilgisayar"] },
+      { icon: "mail", title: "Müşterilere e-posta", text: "Doğrudan müşteri profilinden yazın; e-posta programına geçmenize gerek yok. Booking paketine dahildir.", points: ["Teslim edildi, açıldı, tıklandı", "Yanıtlar profilde", "Kendi gönderen adresiniz"] },
+      { icon: "clock", title: "Profilde geçmiş", text: "Şimdiye kadar olan her şey: profilin oluşturulmasından son satışa kadar.", points: ["İlk kayıttan son satışa", "E-postalar ve yanıtlar", "Tek bakışta"] },
+      { icon: "calendar", title: "Takvimde hızlı görünüm", text: "Randevu oluştururken müşteriyle ilgili en önemli bilgiler hemen yanında durur.", points: ["Dokunarak arama ve e-posta", "Notlar ve son randevular", "Değerleriyle son işlemler"] },
     ],
   },
   faq: {
@@ -124,6 +127,11 @@ export const clientRecordsTr: ClientRecordsContent = {
         question: "Treatflow müşterilerime otomatik mesaj gönderebilir mi?",
         answer:
           "Evet. Treatflow'un Booking paketinde mesaj otomasyonu dahildir. Randevu hatırlatmalarını, doğum günü mesajlarını ve işlem sonrası takip e-postalarını bir kez ayarlarsınız; müşteri bağlılığı ek çaba harcamadan güçlenir.",
+      },
+      {
+        question: "Müşterilere doğrudan Treatflow'dan e-posta yazabilir miyim?",
+        answer:
+          "Evet. Müşteri profilinde “E-postalar” sekmesi bulunur. Bir e-postanın teslim edildiğini, açıldığını veya tıklandığını görürsünüz. Yanıtlar profilde görünür ve ayrıca iletişim adresinize iletilir. Gönderen olarak bir Treatflow adresi veya kendi alan adınızı kullanırsınız. Bu özellik Booking paketine dahildir.",
       },
     ],
   },

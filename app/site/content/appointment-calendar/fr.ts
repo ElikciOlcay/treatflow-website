@@ -17,7 +17,7 @@ export const appointmentCalendarFr: AppointmentCalendarContent = {
       "agenda en ligne esthéticienne",
     ],
   },
-  dates: { modified: "2026-11-09", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "terminkalender",
     webPage: {
@@ -108,6 +108,9 @@ export const appointmentCalendarFr: AppointmentCalendarContent = {
       { icon: "bell", title: "Rappels automatiques", text: "Des rappels par e-mail avant chaque rendez-vous. Moins d'absences, moins d'appels de relance.", points: ["Rappels par e-mail", "Moment d'envoi au choix", "Lien d'annulation"] },
       { icon: "calendar", title: "Réservation en ligne", text: "Les réservations arrivent directement dans l'agenda. Aucune double réservation, confirmation automatique.", points: ["Lien de réservation personnel", "Immédiatement dans l'agenda", "Sans commission"] },
       { icon: "clock", title: "Moins de tâches administratives", text: "Moins d'appels, une organisation plus fluide – et plus de temps pour vos soins que pour votre planning.", points: ["Moins d'appels", "Créneaux clairs", "Vue d'ensemble rapide"] },
+      { icon: "refresh", title: "Rendez-vous récurrents et blocages", text: "Créez des rendez-vous récurrents en une fois et bloquez des créneaux pour les pauses ou les absences.", points: ["Série avec intervalle et nombre", "Aperçu avant d’enregistrer", "Blocages par collaborateur"] },
+      { icon: "clock", title: "Grille horaire fine", text: "Planifiez par tranches de 5 ou 10 minutes et voyez où se termine le soin et où commence le temps de battement.", points: ["Tranches de 5 ou 10 minutes", "Temps de battement visible", "Masquer les jours fermés"] },
+      { icon: "calendar-clock", title: "Prestations par jour de travail", text: "Définissez pour chaque jour de travail les prestations proposées par chacun : la réservation en ligne s’y adapte.", points: ["Toutes ou seulement certaines", "Catégories ou prestations précises", "Valable aussi pour la réservation en ligne"] },
     ],
   },
   faq: {

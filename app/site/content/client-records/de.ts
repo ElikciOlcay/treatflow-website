@@ -26,7 +26,7 @@ export const clientRecordsDe: ClientRecordsContent = {
       image: { url: "/images/mockups/kundenverwaltung-overview.png", alt: "Treatflow Kundenverwaltung Interface" },
     },
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "kundenverwaltung",
     webPage: {
@@ -111,6 +111,9 @@ export const clientRecordsDe: ClientRecordsContent = {
       { icon: "search", title: "Schnelle Suche", text: "Finde Profile nach Name, Telefon, E-Mail oder Behandlung – in Sekunden.", points: ["Volltextsuche", "Filter", "Sortierung"] },
       { icon: "camera", title: "Fotos & Historie", text: "Vorher-Nachher-Bilder und Behandlungen direkt am Profil, nicht in extra Ordnern.", points: ["Fotos im Profil", "Behandlungshistorie", "Notizen"] },
       { icon: "users", title: "Überall dabei", text: "Webbasiert auf Smartphone, Tablet und Desktop – ohne extra App-Installation.", points: ["Smartphone", "Tablet am Platz", "Desktop"] },
+      { icon: "mail", title: "E-Mails an Kunden", text: "Direkt aus dem Kundenprofil schreiben – ohne Umweg über das Mailprogramm. Im Booking-Paket enthalten.", points: ["Zugestellt, geöffnet, geklickt", "Antworten im Profil", "Eigener Absender"] },
+      { icon: "clock", title: "Verlauf im Profil", text: "Was bisher passiert ist – von der Anlage des Profils bis zum letzten Verkauf.", points: ["Von der Anlage bis zum letzten Verkauf", "E-Mails und Antworten", "Auf einen Blick"] },
+      { icon: "calendar", title: "Kurzansicht im Kalender", text: "Beim Anlegen eines Termins steht das Wichtigste zum Kunden direkt daneben.", points: ["Telefon und E-Mail zum Antippen", "Notizen und letzte Termine", "Letzte Behandlungen mit Werten"] },
     ],
   },
   faq: {
@@ -145,6 +148,11 @@ export const clientRecordsDe: ClientRecordsContent = {
         question: "Kann Treatflow automatische Nachrichten an meine Kunden senden?",
         answer:
           "Ja. Treatflow bietet eine integrierte Nachrichtenautomatisierung. Du kannst automatische Terminerinnerungen, Geburtstagsnachrichten und Follow-up-Nachrichten nach Behandlungen einrichten, um die Kundenbindung zu stärken – ohne zusätzlichen Aufwand.",
+      },
+      {
+        question: "Kann ich Kunden direkt aus Treatflow eine E-Mail schreiben?",
+        answer:
+          "Ja. Im Kundenprofil gibt es den Tab „E-Mails“. Du siehst, ob eine Mail zugestellt, geöffnet oder angeklickt wurde. Antworten erscheinen im Profil und werden zusätzlich an deine Kontakt-Adresse weitergeleitet. Als Absender nutzt du eine Treatflow-Adresse oder deine eigene Domain. Die Funktion ist im Booking-Paket enthalten.",
       },
     ],
   },

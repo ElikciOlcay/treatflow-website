@@ -16,7 +16,7 @@ export const onlineBookingIt: OnlineBookingContent = {
       "acconto prenotazione online",
     ],
   },
-  dates: { modified: "2026-10-02", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "online-buchungen",
     webPage: {
@@ -87,6 +87,8 @@ export const onlineBookingIt: OnlineBookingContent = {
       { icon: "ticket", title: "Codici sconto", text: "Codici per nuovi clienti e promozioni, da inserire direttamente nella prenotazione online.", points: ["Nuovi clienti e promozioni", "Riscatto alla prenotazione", "Statistiche di utilizzo"] },
       { icon: "bell", title: "Promemoria", text: "Promemoria via email prima dell'appuntamento. Chi non può venire disdice per tempo e l'orario torna disponibile.", points: ["Promemoria via email", "Orari personalizzabili", "Meno no-show"] },
       { icon: "calendar", title: "Pianificazione flessibile", text: "Orari di lavoro, durata dei trattamenti, pause e ferie: vengono proposti solo gli orari realmente disponibili.", points: ["Orari di lavoro", "Pause e ferie", "Nessuna doppia prenotazione"] },
+      { icon: "layout", title: "Pagina di conferma personalizzata", text: "Dopo la prenotazione i clienti vedono video, indicazioni e link adatti al trattamento scelto.", points: ["Video, testo e pulsanti link", "Per trattamento o categoria", "Anteprima per ogni trattamento"] },
+      { icon: "percent", title: "Offerte e prezzi «da»", text: "Le promozioni compaiono in cima alla pagina di prenotazione e i trattamenti flessibili mostrano un prezzo «da».", points: ["Badge, prezzo in offerta e conto alla rovescia", "Prezzi «da» per trattamenti flessibili", "Link diretti alle categorie"] },
     ],
   },
   faq: {
@@ -126,6 +128,17 @@ export const onlineBookingIt: OnlineBookingContent = {
         question: "I clienti possono pagare direttamente con la prenotazione online?",
         answer:
           "Sì. Con Treatflow Pay i clienti pagano un acconto o l'intero importo al momento della prenotazione. Lo imposti per ogni servizio. Il costo è del 2,69% per transazione.",
+        feature: "pay",
+      },
+      {
+        question: "Posso misurare le prenotazioni con Google Analytics o Google Ads?",
+        answer:
+          "Sì. Sulla pagina di prenotazione puoi attivare il tracciamento con Google Tag Manager, facoltativamente con GA4 e le conversioni Google Ads. Vengono misurati visualizzazione della pagina, trattamento scelto, prenotazione avviata e completata. I tag si caricano solo dopo il consenso ai cookie e non contengono nomi dei clienti, indirizzi email o dati di anamnesi.",
+      },
+      {
+        question: "Posso chiedere un acconto solo ai nuovi clienti?",
+        answer:
+          "Sì. Per ogni trattamento puoi stabilire che i nuovi clienti paghino un acconto o l’intero importo alla prenotazione online, anche se i clienti abituali prenotano senza pagare online. È un nuovo cliente chi non ha ancora avuto un appuntamento da te.",
         feature: "pay",
       },
     ],

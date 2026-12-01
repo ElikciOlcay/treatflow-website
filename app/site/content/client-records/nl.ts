@@ -14,7 +14,7 @@ export const clientRecordsNl: ClientRecordsContent = {
       "AVG klantgegevens salon",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "kundenverwaltung",
     webPage: {
@@ -89,6 +89,9 @@ export const clientRecordsNl: ClientRecordsContent = {
       { icon: "search", title: "Snel zoeken", text: "Vind klanten op naam, telefoonnummer, e-mail of behandeling – in een paar seconden.", points: ["Zoeken in alle tekst", "Filters", "Sorteren"] },
       { icon: "camera", title: "Foto's & historie", text: "Voor- en nafoto's en behandelingen direct in het dossier, niet in losse mappen.", points: ["Foto's in het dossier", "Behandelhistorie", "Notities"] },
       { icon: "users", title: "Altijd bij de hand", text: "Werkt in de browser op smartphone, tablet en computer – geen extra app nodig.", points: ["Smartphone", "Tablet naast de behandelstoel", "Computer"] },
+      { icon: "mail", title: "E-mails naar klanten", text: "Schrijf direct vanuit het klantprofiel – zonder omweg via je mailprogramma. Inbegrepen in het Booking-pakket.", points: ["Afgeleverd, geopend, geklikt", "Antwoorden in het profiel", "Eigen afzenderadres"] },
+      { icon: "clock", title: "Tijdlijn in het profiel", text: "Alles wat er tot nu toe is gebeurd – van het aanmaken van het profiel tot de laatste verkoop.", points: ["Van aanmaken tot laatste verkoop", "E-mails en antwoorden", "In één oogopslag"] },
+      { icon: "calendar", title: "Snelle weergave in de agenda", text: "Bij het aanmaken van een afspraak staat het belangrijkste over de klant er direct naast.", points: ["Telefoon en e-mail om aan te tikken", "Notities en laatste afspraken", "Laatste behandelingen met waarden"] },
     ],
   },
   faq: {
@@ -123,6 +126,11 @@ export const clientRecordsNl: ClientRecordsContent = {
         question: "Kan Treatflow automatisch berichten naar mijn klanten sturen?",
         answer:
           "Ja. Treatflow verstuurt berichten automatisch. Je stelt afspraakherinneringen, verjaardagswensen en opvolgberichten na behandelingen in en bouwt zo aan klantbinding – zonder extra werk.",
+      },
+      {
+        question: "Kan ik klanten direct vanuit Treatflow mailen?",
+        answer:
+          "Ja. In het klantprofiel staat het tabblad ‘E-mails’. Je ziet of een mail is afgeleverd, geopend of aangeklikt. Antwoorden verschijnen in het profiel en worden ook doorgestuurd naar je contactadres. Als afzender gebruik je een Treatflow-adres of je eigen domein. De functie zit in het Booking-pakket.",
       },
     ],
   },

@@ -14,7 +14,7 @@ export const pricingTr: PricingPageContent = {
       "salon programı aylık ücret",
     ],
   },
-  dates: { modified: "2026-11-05", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   breadcrumb: "Fiyatlar",
   capsule: {
     question: "Treatflow'un fiyatı ne kadar?",
@@ -56,6 +56,7 @@ export const pricingTr: PricingPageContent = {
       { label: "Müşteri otomasyonları", basic: false, booking: true },
       { label: "İndirim kodları", basic: false, booking: true },
       { label: "Çok dilli randevu sayfası", basic: false, booking: true },
+      { label: "Müşterilere e-posta", basic: false, booking: true },
       { label: "Entegrasyonlar (Google Takvim, Zapier, yapay zekâ asistanları)", basic: false, booking: true },
       { label: "Öncelikli destek", basic: false, booking: true },
     ],
@@ -99,6 +100,11 @@ export const pricingTr: PricingPageContent = {
         question: "Booking paketi buna değer mi?",
         answer:
           "Online randevuya, otomatik e-posta hatırlatmalarına ve dijital randevu takvimine ihtiyacınız varsa kesinlikle. Booking paketiyle randevuya gelmeyen müşteri sayısı belirgin şekilde azalır, telefonda daha az zaman harcarsınız.",
+      },
+      {
+        question: "E-bülten ne kadar?",
+        answer:
+          "E-bülten, Basic ve Booking paketlerine ekleyebileceğiniz bir uygulamadır: ayda 1.000 e-posta için 9 €, 5.000 için 19 €, 15.000 için 39 € (KDV hariç). 250 e-posta ile 14 gün ücretsiz deneyebilirsiniz.",
       },
     ],
   },

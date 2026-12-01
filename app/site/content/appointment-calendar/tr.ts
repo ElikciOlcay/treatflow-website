@@ -18,7 +18,7 @@ export const appointmentCalendarTr: AppointmentCalendarContent = {
       "sürükle bırak randevu takvimi",
     ],
   },
-  dates: { modified: "2026-11-09", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "terminkalender",
     webPage: {
@@ -109,6 +109,9 @@ export const appointmentCalendarTr: AppointmentCalendarContent = {
       { icon: "bell", title: "Otomatik hatırlatmalar", text: "Her randevudan önce e-posta hatırlatması. Daha az gelmeyen müşteri, daha az telefon.", points: ["E-posta hatırlatmaları", "Esnek zamanlama", "İptal bağlantısı"] },
       { icon: "calendar", title: "Online randevu", text: "Randevular doğrudan takvime düşer. Çakışma yok, onay otomatik.", points: ["Size özel randevu bağlantısı", "Anında takvimde", "Komisyon yok"] },
       { icon: "clock", title: "Daha az idari iş", text: "Daha az telefon, daha net süreçler – takvimle uğraşmak yerine müşterilerinize daha çok zaman.", points: ["Daha az telefon", "Net zaman dilimleri", "Hızlı genel bakış"] },
+      { icon: "refresh", title: "Seri randevular ve blokeler", text: "Tekrarlayan randevuları tek adımda oluşturun; mola veya izin için saatleri kapatın.", points: ["Aralık ve adetle seri", "Kaydetmeden önce önizleme", "Personele göre bloke"] },
+      { icon: "clock", title: "Hassas zaman aralığı", text: "5 veya 10 dakikalık aralıklarla planlayın; işlemin bittiği ve tampon sürenin başladığı yeri görün.", points: ["5 veya 10 dakikalık aralık", "Tampon süre görünür", "Kapalı günleri gizleyin"] },
+      { icon: "calendar-clock", title: "Çalışma gününe göre hizmetler", text: "Her çalışma günü için kimin hangi hizmetleri sunduğunu belirleyin; online randevu buna göre çalışır.", points: ["Tümü veya yalnızca seçilenler", "Kategoriler veya tek tek hizmetler", "Online randevuda da geçerli"] },
     ],
   },
   faq: {

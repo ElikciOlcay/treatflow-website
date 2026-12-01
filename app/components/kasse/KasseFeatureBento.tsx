@@ -17,12 +17,14 @@ import {
     Landmark,
     LayoutDashboard,
     MonitorSmartphone,
+    QrCode,
     Smartphone,
     Split,
     Tablet,
     Undo2,
     UserRound,
 } from 'lucide-react';
+import ReceiptQr from './ReceiptQr';
 import { formatEuro, useCountUp, useInView, usePrefersReducedMotion } from '@/app/components/motion';
 
 const PAYMENT_METHODS = [
@@ -367,6 +369,42 @@ export default function KasseFeatureBento() {
                             <MonitorSmartphone className="h-12 w-12" />
                             <Tablet className="h-10 w-10 text-indigo-400" />
                             <Smartphone className="h-8 w-8" />
+                        </div>
+                    </Tile>
+
+                    {/* 11. Kundendisplay */}
+                    <Tile
+                        className="md:col-span-2"
+                        icon={Tablet}
+                        title="Kundendisplay an der Theke"
+                        text="Ein Tablet oder zweiter Monitor zeigt Warenkorb, Rabatte, Betrag und bei Barzahlung das Rückgeld. Zum Koppeln genügt ein sechsstelliger Code – ohne Zusatzkosten."
+                    >
+                        <div className="mx-auto max-w-sm rounded-2xl border border-gray-200 bg-gray-50 p-4 text-sm" aria-hidden="true">
+                            <p className="text-xs font-semibold uppercase tracking-wide text-gray-400">Studio Aurora</p>
+                            <div className="mt-2 flex justify-between text-gray-700">
+                                <span>Hydrafacial</span>
+                                <span className="tabular-nums">129,00 €</span>
+                            </div>
+                            <div className="mt-1 flex justify-between text-emerald-600">
+                                <span>Rabatt 10 %</span>
+                                <span className="tabular-nums">−12,90 €</span>
+                            </div>
+                            <div className="mt-3 flex items-baseline justify-between border-t border-gray-200 pt-3">
+                                <span className="text-gray-500">Zu zahlen</span>
+                                <span className="text-xl font-bold tabular-nums text-gray-900">116,10 €</span>
+                            </div>
+                        </div>
+                    </Tile>
+
+                    {/* 12. Beleg per QR-Code */}
+                    <Tile
+                        icon={QrCode}
+                        title="Beleg per QR-Code"
+                        text="Nach dem Kassieren zeigt die Kasse einen QR-Code. Einmal scannen, und der Beleg ist als Ansicht und PDF auf dem Handy – ohne App und ohne Anmeldung."
+                    >
+                        <div className="flex items-center justify-center gap-4" aria-hidden="true">
+                            <ReceiptQr className="h-16 w-16 flex-shrink-0 text-gray-900" />
+                            <Smartphone className="h-10 w-10 text-indigo-400" />
                         </div>
                     </Tile>
                 </div>

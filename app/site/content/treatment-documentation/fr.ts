@@ -15,7 +15,7 @@ export const treatmentDocumentationFr: TreatmentDocumentationContent = {
       "traçabilité des soins médecine esthétique",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -89,6 +89,7 @@ export const treatmentDocumentationFr: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Paramètres et produits", text: "Consignez proprement les réglages des appareils, les produits et les paramètres.", points: ["Laser/IPL", "Produits", "Conseils post-soin"] },
       { icon: "pen-tool", title: "Signature électronique", text: "Recueillez le consentement ou une confirmation sur la tablette.", points: ["Sur l'appareil", "Dans la fiche", "Traçable"] },
       { icon: "shield", title: "Archivage sécurisé", text: "Toute la documentation est conservée sur des serveurs dans l'UE et reste accessible à tout moment.", points: ["Serveurs dans l'UE", "Chiffrée", "Toujours accessible"] },
+      { icon: "clipboard-check", title: "Modèles de soin", text: "Définissez une fois les informations nécessaires à un soin, puis documentez vite et de façon homogène.", points: ["Champs de choix, texte et nombre", "Forfaits de zones, par ex. pour le laser", "Prix et durée par défaut"] },
     ],
   },
   faq: {

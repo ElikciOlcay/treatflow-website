@@ -15,7 +15,7 @@ export const treatmentDocumentationIt: TreatmentDocumentationContent = {
       "documentazione medicina estetica",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -89,6 +89,7 @@ export const treatmentDocumentationIt: TreatmentDocumentationContent = {
       { icon: "file-text", title: "Parametri e prodotti", text: "Registra con ordine valori delle apparecchiature, prodotti e impostazioni.", points: ["Laser/IPL", "Prodotti", "Cura post-trattamento"] },
       { icon: "pen-tool", title: "Firma digitale", text: "Raccogli consenso o conferma del cliente in digitale, sul tablet.", points: ["Sul tablet", "Nella scheda cliente", "Tracciabile"] },
       { icon: "shield", title: "Archivio sicuro", text: "Tutta la documentazione è conservata su server nell'UE ed è sempre consultabile.", points: ["Server UE", "Crittografata", "Sempre disponibile"] },
+      { icon: "clipboard-check", title: "Modelli di trattamento", text: "Definisci una volta quali dati servono per un trattamento, poi documenti in modo rapido e uniforme.", points: ["Campi a scelta, testo e numeri", "Pacchetti di zone, ad es. per il laser", "Prezzo e durata predefiniti"] },
     ],
   },
   faq: {

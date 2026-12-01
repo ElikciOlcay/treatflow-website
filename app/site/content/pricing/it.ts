@@ -14,7 +14,7 @@ export const pricingIt: PricingPageContent = {
       "quanto costa un gestionale per centro estetico",
     ],
   },
-  dates: { modified: "2026-11-05", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   breadcrumb: "Prezzi",
   capsule: {
     question: "Quanto costa Treatflow?",
@@ -56,6 +56,7 @@ export const pricingIt: PricingPageContent = {
       { label: "Flussi automatici per i clienti", basic: false, booking: true },
       { label: "Codici sconto", basic: false, booking: true },
       { label: "Pagina di prenotazione multilingue", basic: false, booking: true },
+      { label: "Email ai clienti", basic: false, booking: true },
       { label: "Integrazioni (Google Calendar, Zapier, assistenti IA)", basic: false, booking: true },
       { label: "Supporto prioritario", basic: false, booking: true },
     ],
@@ -99,6 +100,11 @@ export const pricingIt: PricingPageContent = {
         question: "Conviene il piano Booking?",
         answer:
           "Sì, se ti servono prenotazioni online, promemoria automatici via email e un'agenda digitale. Con il piano Booking hai molti meno no-show e passi molto meno tempo al telefono.",
+      },
+      {
+        question: "Quanto costa la newsletter?",
+        answer:
+          "La newsletter è un’app che puoi aggiungere a Basic e Booking: 9 € al mese per 1.000 email, 19 € per 5.000 o 39 € per 15.000, IVA esclusa. La provi gratis per 14 giorni con 250 email.",
       },
     ],
   },

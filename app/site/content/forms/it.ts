@@ -16,7 +16,7 @@ export const formsIt: FormsContent = {
       "firma digitale centro estetico",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -91,6 +91,7 @@ export const formsIt: FormsContent = {
       { icon: "send", title: "In anticipo via link", text: "Il modulo arriva via email prima dell'appuntamento. Alla reception risparmi 10–15 minuti.", points: ["Via email", "Dal proprio smartphone", "Nella scheda cliente"] },
       { icon: "pen-tool", title: "Firma digitale", text: "Il consenso informato si firma sul tablet, con marca temporale e archiviazione nell'UE.", points: ["Sul dispositivo", "Marca temporale", "Tracciabile"] },
       { icon: "shield", title: "Archivio sicuro", text: "Ogni modulo compilato viene conservato con firma e marca temporale su server nell'UE e resta nella scheda cliente.", points: ["Server UE", "Crittografato", "Conforme al GDPR"] },
+      { icon: "shield-check", title: "Consegna il tablet in sicurezza", text: "Quando apri un modulo per un cliente, lo schermo si blocca. Il resto di Treatflow resta protetto.", points: ["Blocco alla consegna del modulo", "PIN personale per collaboratore", "Blocco automatico per inattività"] },
     ],
   },
   faq: {

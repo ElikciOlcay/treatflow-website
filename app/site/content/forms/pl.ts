@@ -16,7 +16,7 @@ export const formsPl: FormsContent = {
       "podpis elektroniczny salon",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -91,6 +91,7 @@ export const formsPl: FormsContent = {
       { icon: "send", title: "Link przed wizytą", text: "Klient dostaje formularz e-mailem jeszcze przed wizytą. To 10–15 minut mniej w recepcji.", points: ["E-mailem", "Na własnym telefonie", "W karcie klienta"] },
       { icon: "pen-tool", title: "Podpis elektroniczny", text: "Zgodę na zabieg klient podpisuje na tablecie. Znacznik czasu i archiwum w UE.", points: ["Na urządzeniu", "Znacznik czasu", "Pełna przejrzystość"] },
       { icon: "shield", title: "Bezpieczne archiwum", text: "Każdy wypełniony formularz jest przechowywany z podpisem i znacznikiem czasu na serwerach w UE i pozostaje w kartotece klienta.", points: ["Serwery w UE", "Szyfrowanie", "Zgodność z RODO"] },
+      { icon: "shield-check", title: "Bezpieczne przekazanie tabletu", text: "Gdy otwierasz formularz dla klienta, ekran się blokuje. Reszta Treatflow pozostaje chroniona.", points: ["Blokada przy przekazaniu formularza", "Osobny PIN dla pracownika", "Automatyczna blokada przy bezczynności"] },
     ],
   },
   faq: {
