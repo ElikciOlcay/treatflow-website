@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { identifyLead, localeFromReferer } from '@/lib/lead-revisit/identify';
+import { PREISRECHNER_LEAD_SOURCE } from '@/lib/preisrechner';
 import {
     ensureLoopsContactProperties,
     formatViennaTimestamp,
@@ -12,6 +13,9 @@ import { normalizePhone } from '@/lib/phone';
 
 const NOTIFY_TRANSACTIONAL_ID = 'cmpwetiyf21im0jybyi331fig';
 const NOTIFY_EMAIL = 'olcay.elikci@treatflow.io';
+
+/** Lead-Quellen, bei denen die Telefonnummer freiwillig ist (Rechner statt PDF-Vorlage). */
+const PHONE_OPTIONAL_SOURCES = new Set<string>([PREISRECHNER_LEAD_SOURCE]);
 
 export async function POST(request: NextRequest) {
     try {
@@ -39,8 +43,11 @@ export async function POST(request: NextRequest) {
             );
         }
 
-        const normalizedPhone = normalizePhone(phone, phoneCountry);
-        if (!normalizedPhone) {
+        // Bei den Rechnern ist die Telefonnummer freiwillig; eine angegebene Nummer muss gültig sein.
+        const phoneOptional = PHONE_OPTIONAL_SOURCES.has(leadSource);
+        const phoneGiven = typeof phone === 'string' && phone.trim() !== '';
+        const normalizedPhone = phoneGiven || !phoneOptional ? normalizePhone(phone, phoneCountry) : null;
+        if (!normalizedPhone && (phoneGiven || !phoneOptional)) {
             return NextResponse.json(
                 { error: 'Bitte gib eine gültige Telefonnummer ein.' },
                 { status: 400 }
@@ -56,7 +63,7 @@ export async function POST(request: NextRequest) {
             email,
             source,
             studioName: studio,
-            phone: normalizedPhone,
+            ...(normalizedPhone ? { phone: normalizedPhone } : {}),
             // Nachweis der Einwilligung (E-Mail + Telefon inkl. KI-Anruf), § 174 TKG / § 7 UWG
             contactConsentAt: new Date().toISOString(),
             userType: 'lead_magnet',
@@ -76,10 +83,10 @@ export async function POST(request: NextRequest) {
             sendLoopsTransactional(NOTIFY_TRANSACTIONAL_ID, NOTIFY_EMAIL, {
                 email,
                 studioName: studio,
-                phone: normalizedPhone,
+                phone: normalizedPhone || 'Nicht angegeben',
                 leadSource: source,
                 timestamp,
-                contactConsent: 'Ja (E-Mail + Telefon/KI)',
+                contactConsent: normalizedPhone ? 'Ja (E-Mail + Telefon/KI)' : 'Ja (E-Mail)',
             }),
         ]);
 
@@ -89,7 +96,7 @@ export async function POST(request: NextRequest) {
             source: 'download',
             email,
             studioName: studio,
-            phone: normalizedPhone,
+            phone: normalizedPhone || undefined,
             detail: source,
             locale: localeFromReferer(request),
         });
