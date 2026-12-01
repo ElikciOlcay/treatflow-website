@@ -2220,4 +2220,171 @@ export const posts: BlogArticle[] = [
       { label: "Gelir İdaresi Başkanlığı", url: "https://www.gib.gov.tr" },
     ],
   },
+  {
+    topic: "treatment-documentation-guide",
+    lang: "tr",
+    slug: "islem-kaydi-seans-takibi-guzellik-salonu",
+    title: "Güzellik Salonunda İşlem Kaydı ve Seans Takibi: Ne Yazılır, Nasıl Saklanır?",
+    metaTitle: "Güzellik Salonunda İşlem Kaydı ve Seans Takibi",
+    description:
+      "Güzellik salonunda işlem kaydı nasıl tutulur? İşleme göre kayıt tablosu, lazer epilasyon seans takibi, fotoğraf kuralları, KVKK ve saklama için pratik rehber.",
+    excerpt:
+      "İyi tutulmuş bir işlem kaydı; anlaşmazlıkta sizi korur, sonuçları tekrarlanabilir kılar ve müşteriyi başka bir uzmana devretmeyi kolaylaştırır. Her işlemde neyi, nasıl ve ne kadar süre kaydetmeniz gerektiğini adım adım anlatıyoruz.",
+    category: "Organizasyon",
+    keywords: [
+      "işlem kaydı",
+      "seans takibi",
+      "lazer epilasyon seans takibi",
+      "güzellik salonu müşteri takip programı",
+      "müşteri kartı",
+      "güzellik salonu programı",
+      "cilt bakımı müşteri formu",
+    ],
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readMinutes: 8,
+    answer:
+      "İşlem kaydı, her uygulamadan sonra müşteri kartına eklenen kısa ve yapılandırılmış bir nottur: tarih, uygulayan kişi, bölge, kullanılan ürün veya cihaz parametreleri, cilt reaksiyonu, müşteriye verilen bakım önerisi ve varsa öncesi-sonrası fotoğraf. Lazer gibi seanslı işlemlerde her seans numaralanarak kaydedilir; böylece bir sonraki uygulayıcı nereden devam edeceğini bilir. Kayıtlar sağlık verisi içerebileceği için KVKK'ya uygun, erişimi sınırlı bir sistemde ve yalnızca gerektiği kadar saklanmalıdır.",
+    takeaways: [
+      "İşlem kaydı, anlaşmazlık durumunda neyin, ne zaman ve nasıl yapıldığını gösteren en güçlü dayanağınızdır.",
+      "Her işlem türü için sabit alanlar belirleyin: lazerde enerji ve atım ayarı, kirpikte kıvrım ve uzunluk, pilingde ürün ve bekleme süresi gibi.",
+      "Seans takibi, seri işlemlerde sonucu ölçmenin ve müşteriyi motive etmenin en basit yoludur.",
+      "Fotoğraflar standart ışık ve açıyla, ayrı bir izinle çekilmeli ve personelin kişisel telefonunda kalmamalıdır.",
+      "Sağlık bilgisi içeren kayıtlar KVKK kapsamında özel nitelikli kişisel veridir; yazılı bir saklama ve imha kuralı belirleyin.",
+    ],
+    intro: [
+      "Bir müşteri üç ay sonra gelip “Geçen sefer cildim hiç bu kadar kızarmamıştı, ne değişti?” diye sorduğunda, cevabınız hafızanıza değil kayıtlarınıza dayanmalı. Aynı şey, lazer epilasyonun beşinci seansında hangi ayarla devam edileceğini bilmek ya da izne çıkan bir çalışma arkadaşınızın müşterisini sorunsuz devralmak için de geçerli. Pek çok salonda bu bilgiler hâlâ ajandalarda, kâğıt kartlarda veya uygulayıcının aklında duruyor.",
+      "Bu rehber, dijital onam formunun bir sonraki adımına odaklanıyor: formu aldıktan sonra **her işlemde** neyi kaydetmeniz gerektiğine. İşlem türüne göre kayıt tablosu, lazer epilasyon seans takibi, iki dakikalık günlük rutin, fotoğraf kuralları, KVKK ve saklama süresi, kâğıt ile dijital kayıt karşılaştırması ve sık yapılan hataları ele alıyoruz. Hukuki konular genel bilgi niteliğindedir ve danışmanlık yerine geçmez.",
+    ],
+    sections: [
+      {
+        heading: "Güzellik salonunda işlem kaydı neden bu kadar önemli?",
+        paragraphs: [
+          "İşlem kaydı çoğu zaman bürokratik bir yük gibi görülür, oysa salonun kalitesini ve güvenliğini doğrudan etkiler. Üç somut faydası vardır:",
+        ],
+        bullets: [
+          "**Anlaşmazlıkta koruma:** Bir müşteri yanık, leke veya alerjik reaksiyon iddiasıyla geri döndüğünde, hangi ürünün ve ayarın kullanıldığını, müşterinin nasıl bilgilendirildiğini ve sonrasında ne önerildiğini gösterebilirsiniz. Kayıt yoksa elinizde yalnızca hatıralar kalır.",
+          "**Tekrarlanabilir sonuç:** Müşterinin memnun kaldığı kirpik kıvrımı, peeling süresi veya kaş rengi formülü kayıtlıysa, bir sonraki randevuda aynı sonucu tekrar elde edersiniz. Sonuç beklenenden kötüyse neyin değiştiğini görebilirsiniz.",
+          "**Ekip içinde süreklilik:** Müşteri her zaman aynı uzmana denk gelmez. İyi bir işlem kaydı, başka bir çalışanın hiçbir şey sormadan doğru noktadan devam etmesini sağlar ve müşteriye “her şey not edilmiş” güvenini verir.",
+        ],
+        callout:
+          "Basit bir kural: Kaydı, sizi hiç tanımayan bir meslektaşın okuyup işleme aynı şekilde devam edebileceği kadar açık yazın.",
+      },
+      {
+        heading: "Her işlem kaydında neler olmalı?",
+        paragraphs: [
+          "İşlem türü ne olursa olsun, her kaydın aynı temel alanları içermesi gerekir. Bu alanlar müşteri kartındaki genel bilgilerden (iletişim, anamnez, onam) ayrıdır; her ziyarette yeniden doldurulur.",
+          "**Temel alanlar:** tarih ve saat, uygulayan kişi, işlem ve bölge, kullanılan ürünler (gerekiyorsa seri veya lot numarasıyla), cihaz ve parametreler, işlem sırasında gözlemler (kızarıklık, hassasiyet, müşterinin geri bildirimi), müşteriye verilen bakım önerileri ve bir sonraki randevu için not. Anamnezde son ziyaretten bu yana değişiklik olup olmadığını (yeni ilaç, güneşlenme, hamilelik gibi) kısaca sorup bunu da işaretleyin.",
+          "Aşağıdaki tablo, sık yapılan işlemler için temel alanlara ek olarak nelerin kaydedilmesi gerektiğini özetliyor:",
+        ],
+        table: {
+          headers: ["İşlem", "Mutlaka kaydedin", "Dikkat"],
+          rows: [
+            ["Cilt bakımı / kimyasal peeling", "Cilt tipi ve durumu, ürünler, asit türü ve oranı, bekleme süresi, nötralizasyon", "Reaksiyon ve güneş koruma önerisini yazın"],
+            ["Lazer epilasyon / IPL", "Seans numarası, bölge, cilt ve kıl tipi, cihaz, dalga boyu, enerji, atım süresi, spot boyutu, soğutma", "Test atışı ve sonucunu ayrıca not edin"],
+            ["Kirpik ve kaş", "Kıvrım, uzunluk, kalınlık, yapıştırıcı veya boya, lifting süresi", "Göz hassasiyeti ve yama testi"],
+            ["Tırnak", "Sistem (jel, akrilik, kalıcı oje), renk kodu, şekil, uzunluk", "Tırnak yatağı ve tırnak etinde sorun"],
+            ["Ağda", "Ağda türü, sıcaklık, bölge, cilt tepkisi", "Retinoid veya ilaç kullanımı sorusu"],
+            ["Kalıcı makyaj", "Pigment ve renk karışımı, iğne tipi, teknik, bölge çizimi, rötuş tarihi", "Öncesi-sonrası fotoğraf özellikle önemli"],
+          ],
+        },
+      },
+      {
+        heading: "Lazer epilasyon seans takibi nasıl yapılır?",
+        paragraphs: [
+          "Lazer epilasyon, seans takibinin en kritik olduğu işlemdir. Müşteri genellikle haftalar arayla birden çok seansa gelir ve her seansta ayarlar kıl yoğunluğuna, cilt tonuna ve önceki reaksiyonlara göre değişebilir. Bu bilgiyi her seferinde baştan sormak hem zaman kaybıdır hem de risklidir.",
+          "Her seansı numaralandırın (örneğin “Koltuk altı – 4. seans”) ve önceki seansın ayarlarını yeni kaydın hemen yanında görebileceğiniz bir düzen kurun. Seans arasındaki süreyi, müşterinin arada güneşlenip güneşlenmediğini, kıl azalmasına dair kendi gözleminizi ve müşterinin geri bildirimini yazın. Böylece seri ilerledikçe bir **seans geçmişi** oluşur ve hem siz hem müşteri ilerlemeyi net biçimde görürsünüz.",
+          "Paket satışı yapıyorsanız kalan seans sayısını da kayıtta takip edin. Müşteri “kaç seansım kaldı?” diye sorduğunda tahmin yerine kayda bakarsınız. Aynı mantık bölgesel incelme, cilt bakımı kürleri veya mikro iğneleme gibi diğer seri işlemlere de uygulanır.",
+          "Seans takibi aynı zamanda güvenlik içindir. Önceki seansta kızarıklık veya hassasiyet olduysa bunu yeni seansın başında görmeniz gerekir. Enerji ayarını artırmadan önce bir önceki kayda bakmayı alışkanlık hâline getirin ve ayarı neden değiştirdiğinizi kısa bir cümleyle not edin. Müşteri seri sırasında başka bir uzmana geçerse, bu not o kişinin aynı kararı yeniden vermesine gerek bırakmaz.",
+        ],
+      },
+      {
+        heading: "İşlem kaydını iki dakikada tutmak için günlük rutin nedir?",
+        paragraphs: [
+          "Kayıt tutmanın en büyük düşmanı zaman baskısıdır. Gün sonuna bırakılan notlar ya eksik kalır ya da hiç yazılmaz. Kaydı işlemin doğal akışına yerleştirirseniz iş yükü belirgin biçimde azalır:",
+        ],
+        steps: [
+          "**Öncesi:** Müşteri kartını açın, anamnez ve onam formunun güncel olduğunu kontrol edin, son işlem kaydını ve seans notlarını okuyun.",
+          "**Başlangıç:** Müşteriye son ziyaretten bu yana sağlık durumunda, ilaç kullanımında veya cilt bakım rutininde değişiklik olup olmadığını sorun ve not edin.",
+          "**Gerekirse fotoğraf:** Standart ışık ve açıyla “öncesi” fotoğrafını salonun sisteminde çekin.",
+          "**İşlem sırasında:** Ürün, parametre ve reaksiyonları kısa notlarla veya sesli notla hemen kaydedin; hafızaya bırakmayın.",
+          "**Sonrası:** Verdiğiniz bakım önerilerini, “sonrası” fotoğrafını ve bir sonraki randevu için hatırlatmayı ekleyin.",
+          "**Kapanış:** Müşteri salondan çıkmadan önce kaydın tamamlandığını kontrol edin; yarım kayıt bırakmayın.",
+        ],
+      },
+      {
+        heading: "Öncesi-sonrası fotoğraflar nasıl çekilmeli ve saklanmalı?",
+        paragraphs: [
+          "Fotoğraflar, yazılı kaydın en güçlü tamamlayıcısıdır; özellikle kalıcı makyaj, cilt bakımı kürleri ve lazer serilerinde ilerlemeyi gösterir. Ancak karşılaştırılabilir olmaları için standart gerekir: aynı ışık, aynı arka plan, aynı mesafe ve aynı açılar (örneğin önden, sağ ve sol profil). Makyajsız, filtresiz ve rötuşsuz çekin.",
+          "Fotoğraf çekmek için müşterinin bilgilendirilmesi ve rızası gerekir. Belgeleme amaçlı çekim ile fotoğrafın Instagram veya web sitesinde paylaşılmasını **ayrı ayrı** sorun; paylaşım için ayrı ve açık bir izin alın. Müşteri bu izni her zaman geri alabilir.",
+          "En sık görülen risk, fotoğrafların çalışanların kişisel telefonlarında kalmasıdır. Telefon kaybolabilir, galeri buluta yedeklenebilir, çalışan işten ayrılabilir. Fotoğrafları doğrudan müşteri kartına kaydeden bir sistem kullanın ve cihazda kopya bırakmayın.",
+        ],
+      },
+      {
+        heading: "KVKK açısından işlem kayıtları ne kadar süre saklanmalı?",
+        paragraphs: [
+          "İşlem kayıtları çoğu zaman alerji, cilt hastalığı veya ilaç kullanımı gibi sağlık bilgileri içerir. 6698 sayılı **Kişisel Verilerin Korunması Kanunu (KVKK)** kapsamında sağlık verileri **özel nitelikli kişisel veri** sayılır ve daha sıkı korunur. Bu verileri işlerken müşteriyi aydınlatma metniyle bilgilendirin, gerektiğinde **açık rıza** alın, kayıtlara yalnızca işi gereği ihtiyaç duyan çalışanların erişmesini sağlayın.",
+          "KVKK, kişisel verilerin işlendikleri amaç için gerekli olan süre kadar saklanmasını öngörür. Güzellik salonları için tek ve sabit bir saklama süresi yoktur. Pratikte salonlar kayıtları hizmet ilişkisi devam ettiği sürece ve olası bir talep veya uyuşmazlıkta ispat için gerekli olduğu sürece (yasal zamanaşımı süreleri dikkate alınarak) saklar. Kendi işletmeniz için **yazılı bir saklama ve imha kuralı** belirleyin, süre dolduğunda kayıtları güvenli şekilde silin veya imha edin. Kesin süreyi bir hukuk danışmanıyla netleştirin; bu bölüm genel bilgidir, hukuki danışmanlık değildir. Ayrıntılar için Kişisel Verileri Koruma Kurumu'nun yayınlarına bakabilirsiniz.",
+          "Saklama kadar güvenlik de önemlidir. Kâğıt kayıtları kilitli bir dolapta, dijital kayıtları kişiye özel kullanıcı hesaplarıyla tutun; ortak şifre kullanmayın. İşten ayrılan çalışanın erişimini aynı gün kapatın. Kayıtları başka bir hizmet sağlayıcının sisteminde tutuyorsanız verilerin nerede saklandığını, nasıl şifrelendiğini ve nasıl yedeklendiğini sorun.",
+        ],
+      },
+      {
+        heading: "Kâğıt müşteri kartı mı, dijital işlem kaydı mı?",
+        paragraphs: [
+          "Kâğıt müşteri kartı ilk bakışta basit ve ucuzdur. Ama kart dolabı büyüdükçe geçmiş seansları bulmak zorlaşır, el yazısı okunmaz hâle gelir, fotoğraflar ayrı bir yerde durur ve kartın kopyası yoktur. Dolap kilitli değilse KVKK açısından da risklidir. Su, yağ veya boya lekesi gibi salon ortamına özgü küçük kazalar da kâğıt kartı kısa sürede okunmaz hâle getirebilir. Dijitale geçerken eski kâğıt kartları hemen atmayın; önemli bilgileri müşteri kartına aktarın, kâğıtları ise kendi saklama kuralınıza göre güvenli biçimde arşivleyin veya imha edin.",
+          "Dijital kayıtta geçmiş işlemler tek ekranda listelenir, seans geçmişi aranabilir, fotoğraflar doğru müşteriye bağlıdır ve yetkiler kişi bazında ayarlanabilir. Önemli olan, sistemin verileri şifreli ve yedekli tutması ve gerektiğinde tüm verileri dışa aktarabilmenizdir.",
+          "Treatflow'da her işlem için notları, parametreleri, kullanılan ürünleri ve öncesi-sonrası fotoğrafları doğrudan müşteri kartındaki işlem geçmişine kaydedersiniz; elleriniz doluyken sesli notla da yazdırabilirsiniz. Anamnez ve onam formları dijital imzayla, randevudan önce bağlantıyla doldurulur; form şablonlarını hazır formlardan seçebilir veya sürükle-bırak editörle uyarlayabilirsiniz. Ekip notları, görevler ve rollerle kimin neyi göreceğini belirlersiniz. Veriler şifrelenerek Frankfurt'taki AB sunucularında, günlük yedeklemeyle saklanır ve her zaman dışa aktarılabilir. Mevcut müşteri listenizi CSV ile aktarabilirsiniz. Basic paket ilk 100 işletmeye özel lansman fiyatıyla aylık ₺1.490'dır (KDV hariç); 14 gün ücretsiz, kredi kartı gerekmeden deneyebilirsiniz.",
+        ],
+      },
+      {
+        heading: "Ekipte ortak kayıt standardı nasıl kurulur ve hangi hatalardan kaçınılmalı?",
+        paragraphs: [
+          "Birden fazla kişinin çalıştığı salonda herkes farklı yazarsa kayıtlar karşılaştırılamaz. Her işlem türü için kısa bir şablon belirleyin, kısaltmaları ortak bir listede toplayın ve yeni çalışanlara ilk haftada kayıt standardını gösterin. Ayda bir birkaç kaydı rastgele seçip birlikte gözden geçirmek, eksikleri erkenden yakalar. Kayıtları yalnızca kendiniz için değil, olası bir şikâyette bunları okuyacak üçüncü bir kişi için yazdığınızı unutmayın: tarafsız, kısa ve ölçülebilir ifadeler kullanın; müşteri hakkında kişisel yorum yazmayın. Kendi kayıtlarınızı da şu kontrol listesiyle denetleyin:",
+        ],
+        bullets: [
+          "“Her şey normal” veya “standart uygulama” gibi içi boş notlar yerine somut değerler yazılıyor mu?",
+          "Lazer ve cihazlı işlemlerde parametreler her seansta eksiksiz kaydediliyor mu?",
+          "Kayıtlar işlemden hemen sonra mı yazılıyor, yoksa gün sonuna mı kalıyor?",
+          "Anamnezdeki değişiklikler her ziyarette soruluyor ve işaretleniyor mu?",
+          "Fotoğraflar standart koşullarda çekiliyor ve kişisel telefonlarda kalmıyor mu?",
+          "Sosyal medya paylaşımı için ayrı izin alınmış mı?",
+          "Kayıtlara yalnızca yetkili çalışanlar erişebiliyor mu?",
+          "Kayıtlar sonradan değiştirildiğinde bu açıkça görülebiliyor mu?",
+        ],
+        callout:
+          "En sık hata, kaydı “sonra yazarım” diye ertelemektir. İki dakikalık rutin, iki hafta sonra hatırlamaya çalışmaktan her zaman daha güvenilirdir.",
+      },
+    ],
+    faq: [
+      {
+        q: "İşlem kaydı ile onam formu arasındaki fark nedir?",
+        a: "Onam ve anamnez formu, işlemden önce müşterinin sağlık bilgilerini ve rızasını alır; genellikle bir kez doldurulur ve gerektiğinde güncellenir. İşlem kaydı ise her uygulamadan sonra neyin, nasıl yapıldığını belgeler. İkisi birlikte müşteri kartını tamamlar.",
+      },
+      {
+        q: "Lazer epilasyon seans takibinde hangi bilgiler yazılmalı?",
+        a: "Seans numarası, bölge, cilt ve kıl tipi, cihaz, dalga boyu, enerji, atım süresi, spot boyutu, soğutma, test atışı, reaksiyonlar, seans arası güneşlenme ve müşterinin geri bildirimi. Paket varsa kalan seans sayısını da not edin.",
+      },
+      {
+        q: "Müşteri kendi işlem kayıtlarını isteyebilir mi?",
+        a: "Evet. KVKK kapsamında kişiler, hakkında işlenen kişisel veriler hakkında bilgi talep etme hakkına sahiptir. Bu nedenle kayıtları düzenli, okunaklı ve kolayca bulunabilir tutmanız önemlidir. Başvuruların nasıl yanıtlanacağını bir uzmanla netleştirin.",
+      },
+      {
+        q: "Öncesi-sonrası fotoğrafları Instagram'da paylaşabilir miyim?",
+        a: "Yalnızca müşterinin bu paylaşım için ayrıca ve açıkça izin vermesi durumunda. Belgeleme amaçlı çekim izni, sosyal medyada paylaşım izni anlamına gelmez. Müşteri izni geri alırsa paylaşımı kaldırın.",
+      },
+      {
+        q: "Cilt bakımı müşteri formu ile işlem kaydı aynı belge olabilir mi?",
+        a: "Olabilir, ama ayrı tutmak daha düzenlidir. Cilt bakımı müşteri formu genel bilgileri ve cilt analizini içerir; her seansın kaydı ise ürünleri, süreleri ve reaksiyonları ayrı ayrı gösterir. Dijital müşteri kartında ikisi aynı müşteriye bağlı durur.",
+      },
+    ],
+    related: [
+      { pageKey: "treatment-documentation", label: "Sesli not destekli işlem kayıtları" },
+      { pageKey: "client-records", label: "Müşteri kartıyla müşteri takip programı" },
+      { pageKey: "forms", label: "Dijital imzalı onam ve anamnez formları" },
+    ],
+    sources: [
+      { label: "Kişisel Verileri Koruma Kurumu", url: "https://www.kvkk.gov.tr" },
+      { label: "6698 sayılı Kişisel Verilerin Korunması Kanunu (Mevzuat Bilgi Sistemi)", url: "https://www.mevzuat.gov.tr/mevzuatmetin/1.5.6698.pdf" },
+    ],
+  },
 ];

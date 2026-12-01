@@ -92,6 +92,11 @@ export const blogTopics: Record<
     pageKeys: ["client-records", "forms", "treatment-documentation"],
     markets: ["fr"],
   },
+  "treatment-documentation-guide": {
+    deSlug: "behandlungsdokumentation-kosmetik",
+    image: "/images/lifestyle/dokumentation-waehrend-behandlung.png",
+    pageKeys: ["treatment-documentation", "client-records", "forms"],
+  },
 };
 
 export const blogTopicOrder: BlogTopicId[] = [
@@ -111,4 +116,5 @@ export const blogTopicOrder: BlogTopicId[] = [
   "es-online-agenda-beauty-centre",
   "open-beauty-salon",
   "fr-client-record-beauty-institute",
+  "treatment-documentation-guide",
 ];
