@@ -82,7 +82,7 @@ export const featuresIt: FeaturesOverviewContent = {
       {
         href: { page: "client-records" },
         icon: "users",
-        title: "Schede clienti digitali",
+        title: "Schede clienti",
         description:
           "La scheda cliente digitale con storico dei trattamenti, foto prima/dopo, allergie e note. Tutto in un unico posto.",
         color: "text-emerald-600",
@@ -93,7 +93,7 @@ export const featuresIt: FeaturesOverviewContent = {
       {
         href: { page: "forms" },
         icon: "clipboard-check",
-        title: "Anamnesi e consenso informato",
+        title: "Moduli",
         description:
           "Schede anamnestiche e moduli di consenso informato digitali. I clienti li compilano in anticipo dallo smartphone: niente carta, tutto a norma.",
         color: "text-orange-600",
@@ -104,7 +104,7 @@ export const featuresIt: FeaturesOverviewContent = {
       {
         href: { page: "treatment-documentation" },
         icon: "file-text",
-        title: "Documentazione dei trattamenti",
+        title: "Documentazione",
         description:
           "La scheda trattamento digitale: foto, prodotti utilizzati, note e risultati di ogni seduta. Alla seduta successiva sai subito da dove ripartire.",
         color: "text-blue-600",
@@ -115,7 +115,7 @@ export const featuresIt: FeaturesOverviewContent = {
       {
         href: { page: "messaging" },
         icon: "bell",
-        title: "Promemoria automatici",
+        title: "Promemoria",
         description: "Promemoria via email prima di ogni appuntamento. Meno no-show, in modo completamente automatico.",
         color: "text-purple-600",
         bg: "bg-purple-50",
@@ -158,7 +158,7 @@ export const featuresIt: FeaturesOverviewContent = {
       {
         href: { page: "shop" },
         icon: "shopping-bag",
-        title: "Vendita prodotti e magazzino",
+        title: "Shop",
         description:
           "Vendi i prodotti per la cura a casa direttamente ai tuoi clienti. Gestisci il magazzino, registra le vendite e aumenta gli incassi extra.",
         color: "text-amber-600",

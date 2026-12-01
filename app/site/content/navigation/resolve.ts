@@ -24,6 +24,8 @@ export type ResolvedNavigation = {
   industriesLabel: string;
   industries: ResolvedNavItem[];
   links: ResolvedNavLink[];
+  moreLinksLabel: string;
+  moreLinks: ResolvedNavLink[];
   login: string;
   cta: string;
   menuAria?: string;
@@ -57,6 +59,8 @@ export function resolveNavigation(content: NavigationContent, market: SiteMarket
     industriesLabel: content.industriesLabel,
     industries: resolveItems(content.industries, market),
     links: content.links.flatMap((link) => resolveLink(link, market) ?? []),
+    moreLinksLabel: content.moreLinksLabel,
+    moreLinks: content.moreLinks.flatMap((link) => resolveLink(link, market) ?? []),
     login: content.login,
     cta: content.cta,
     menuAria: content.menuAria,

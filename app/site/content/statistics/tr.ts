@@ -145,7 +145,7 @@ export const statisticsTr: StatisticsContent = {
   related: {
     items: [
       { href: { page: "appointment-calendar" }, title: "Randevu takvimi", description: "Doluluğu gün gün yönetin" },
-      { href: { page: "client-records" }, title: "Müşteri kayıtları", description: "Müşteri bazında geçmiş ve ciro" },
+      { href: { page: "client-records" }, title: "Müşteri takibi", description: "Müşteri bazında geçmiş ve ciro" },
       { href: { page: "newsletter" }, title: "E-bülten", description: "E-bülten bazında randevu ve ciro" },
     ],
   },

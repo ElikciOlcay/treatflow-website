@@ -144,8 +144,8 @@ export const statisticsEs: StatisticsContent = {
   },
   related: {
     items: [
-      { href: { page: "appointment-calendar" }, title: "Calendario de citas", description: "Gestiona la ocupación día a día" },
-      { href: { page: "client-records" }, title: "Fichas de clientes", description: "Historial e ingresos por cliente" },
+      { href: { page: "appointment-calendar" }, title: "Agenda de citas", description: "Gestiona la ocupación día a día" },
+      { href: { page: "client-records" }, title: "Fichas de cliente", description: "Historial e ingresos por cliente" },
       { href: { page: "newsletter" }, title: "Newsletter", description: "Reservas e ingresos por newsletter" },
     ],
   },

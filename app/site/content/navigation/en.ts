@@ -57,9 +57,12 @@ export const navigationEn: NavigationContent = {
   ],
   links: [
     { href: { page: "pricing" }, label: "Pricing" },
+    { href: { page: "home", hash: "testimonials" }, label: "Reviews" },
+  ],
+  moreLinksLabel: "More",
+  moreLinks: [
     { href: { page: "blog" }, label: "Blog" },
     { href: { page: "news" }, label: "News" },
-    { href: { page: "home", hash: "testimonials" }, label: "Reviews" },
     { href: { page: "contact" }, label: "Contact" },
   ],
   login: "Log in",

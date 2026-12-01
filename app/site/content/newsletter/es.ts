@@ -161,7 +161,7 @@ export const newsletterEs: NewsletterContent = {
     items: [
       { href: { page: "messaging" }, title: "Recordatorios", description: "Emails antes de la cita" },
       { href: { page: "customer-workflows" }, title: "Flujos de clientes", description: "Seguimiento y recuperación" },
-      { href: { page: "client-records" }, title: "Fichas de clientes", description: "Grupos y consentimientos" },
+      { href: { page: "client-records" }, title: "Fichas de cliente", description: "Grupos y consentimientos" },
     ],
   },
   cta: {

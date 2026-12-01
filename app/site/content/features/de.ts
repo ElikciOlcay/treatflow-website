@@ -114,10 +114,9 @@ export const featuresDe: FeaturesOverviewContent = {
         highlights: ["24/7 Buchungslink", "Automatische Bestätigungen", "Keine Doppelbuchungen"],
       },
       {
-        // DE-only Landingpage (nicht der Seiten-Key "client-records" = /kundenverwaltung)
-        href: "/kundenkartei-software",
+        href: { page: "client-records" },
         icon: "users",
-        title: "Digitale Kundenkartei",
+        title: "Kundenverwaltung",
         description:
           "Digitale Kundenkartei mit Behandlungshistorie, Vorher-Nachher-Fotos, Allergien und Notizen. Alles an einem Ort.",
         color: "text-emerald-600",
@@ -128,7 +127,7 @@ export const featuresDe: FeaturesOverviewContent = {
       {
         href: { page: "forms" },
         icon: "clipboard-check",
-        title: "Formulare & Anamnese",
+        title: "Formulare",
         description:
           "Digitale Anamnesebögen und Einwilligungserklärungen. Kunden füllen sie vorab auf dem Smartphone aus - papierfrei und rechtssicher.",
         color: "text-orange-600",
@@ -139,7 +138,7 @@ export const featuresDe: FeaturesOverviewContent = {
       {
         href: { page: "treatment-documentation" },
         icon: "file-text",
-        title: "Behandlungsdokumentation",
+        title: "Dokumentation",
         description:
           "Dokumentiere jede Behandlung digital: Fotos, verwendete Produkte, Notizen und Ergebnisse. Perfekt für Nachbehandlungen.",
         color: "text-blue-600",
@@ -150,7 +149,7 @@ export const featuresDe: FeaturesOverviewContent = {
       {
         href: { page: "messaging" },
         icon: "bell",
-        title: "Automatische Erinnerungen",
+        title: "Erinnerungen",
         description: "WhatsApp- und E-Mail-Erinnerungen vor jedem Termin. Reduziere No-Shows - ganz automatisch.",
         color: "text-purple-600",
         bg: "bg-purple-50",
@@ -216,7 +215,7 @@ export const featuresDe: FeaturesOverviewContent = {
       {
         href: { page: "shop" },
         icon: "shopping-bag",
-        title: "Produktverkauf & Lager",
+        title: "Shop",
         description:
           "Verkaufe Pflegeprodukte direkt an deine Kunden. Lagerbestand verwalten, Verkäufe dokumentieren und Zusatzumsatz steigern.",
         color: "text-amber-600",

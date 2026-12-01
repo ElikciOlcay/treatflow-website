@@ -126,7 +126,7 @@ export const formsPl: FormsContent = {
   related: {
     items: [
       { href: { page: "try-forms" }, title: "Wypróbuj formularze", description: "Wypełnij przykładowe formularze bez rejestracji" },
-      { href: { page: "treatment-documentation" }, title: "Dokumentacja zabiegów", description: "Formularze i historia zabiegów" },
+      { href: { page: "treatment-documentation" }, title: "Dokumentacja", description: "Formularze i historia zabiegów" },
       { href: { page: "client-records" }, title: "Kartoteka klientów", description: "Wypełnione formularze w karcie klienta" },
     ],
   },

@@ -161,7 +161,7 @@ export const newsletterNl: NewsletterContent = {
     items: [
       { href: { page: "messaging" }, title: "Herinneringen", description: "E-mails vóór de afspraak" },
       { href: { page: "customer-workflows" }, title: "Klantworkflows", description: "Nazorg en klanten terughalen" },
-      { href: { page: "client-records" }, title: "Klantenbeheer", description: "Groepen en toestemming" },
+      { href: { page: "client-records" }, title: "Klantdossiers", description: "Groepen en toestemming" },
     ],
   },
   cta: {

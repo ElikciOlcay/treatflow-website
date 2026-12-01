@@ -82,7 +82,7 @@ export const featuresPl: FeaturesOverviewContent = {
       {
         href: { page: "client-records" },
         icon: "users",
-        title: "Cyfrowa kartoteka klientów",
+        title: "Kartoteka klientów",
         description:
           "Cyfrowa kartoteka z historią zabiegów, zdjęciami przed i po, alergiami i notatkami. Wszystko w jednym miejscu.",
         color: "text-emerald-600",
@@ -93,7 +93,7 @@ export const featuresPl: FeaturesOverviewContent = {
       {
         href: { page: "forms" },
         icon: "clipboard-check",
-        title: "Formularze i wywiad",
+        title: "Formularze",
         description:
           "Karty wywiadu i zgody na zabieg online. Klienci wypełniają je przed wizytą na smartfonie – bez papieru i zgodnie z RODO.",
         color: "text-orange-600",
@@ -104,7 +104,7 @@ export const featuresPl: FeaturesOverviewContent = {
       {
         href: { page: "treatment-documentation" },
         icon: "file-text",
-        title: "Dokumentacja zabiegów",
+        title: "Dokumentacja",
         description:
           "Każdy zabieg w jednym wpisie: zdjęcia, użyte produkty, notatki i efekty. Przy kolejnej wizycie wszystko masz pod ręką.",
         color: "text-blue-600",
@@ -115,7 +115,7 @@ export const featuresPl: FeaturesOverviewContent = {
       {
         href: { page: "messaging" },
         icon: "bell",
-        title: "Automatyczne przypomnienia",
+        title: "Przypomnienia",
         description: "Przypomnienie e-mail przed każdą wizytą. Mniej nieodwołanych wizyt – w pełni automatycznie.",
         color: "text-purple-600",
         bg: "bg-purple-50",
@@ -158,7 +158,7 @@ export const featuresPl: FeaturesOverviewContent = {
       {
         href: { page: "shop" },
         icon: "shopping-bag",
-        title: "Sprzedaż produktów i magazyn",
+        title: "Sklep",
         description:
           "Sprzedawaj kosmetyki do pielęgnacji domowej prosto w salonie. Kontroluj magazyn, rejestruj sprzedaż i buduj dodatkowe przychody.",
         color: "text-amber-600",
