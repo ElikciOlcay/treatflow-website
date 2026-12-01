@@ -161,7 +161,7 @@ export const newsletterTr: NewsletterContent = {
     items: [
       { href: { page: "messaging" }, title: "Hatırlatmalar", description: "Randevu öncesi e-postalar" },
       { href: { page: "customer-workflows" }, title: "Müşteri otomasyonları", description: "Takip ve yeniden kazanım" },
-      { href: { page: "client-records" }, title: "Müşteri kayıtları", description: "Gruplar ve izinler" },
+      { href: { page: "client-records" }, title: "Müşteri takibi", description: "Gruplar ve izinler" },
     ],
   },
   cta: {

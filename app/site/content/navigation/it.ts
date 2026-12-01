@@ -56,9 +56,12 @@ export const navigationIt: NavigationContent = {
   ],
   links: [
     { href: { page: "pricing" }, label: "Prezzi" },
+    { href: { page: "home", hash: "testimonials" }, label: "Recensioni" },
+  ],
+  moreLinksLabel: "Altro",
+  moreLinks: [
     { href: { page: "blog" }, label: "Blog" },
     { href: { page: "news" }, label: "Novità" },
-    { href: { page: "home", hash: "testimonials" }, label: "Recensioni" },
     { href: { page: "contact" }, label: "Contatti" },
   ],
   login: "Accedi",

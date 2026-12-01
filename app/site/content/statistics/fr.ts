@@ -144,7 +144,7 @@ export const statisticsFr: StatisticsContent = {
   },
   related: {
     items: [
-      { href: { page: "appointment-calendar" }, title: "Calendrier de rendez-vous", description: "Piloter le remplissage au quotidien" },
+      { href: { page: "appointment-calendar" }, title: "Agenda et planning", description: "Piloter le remplissage au quotidien" },
       { href: { page: "client-records" }, title: "Fiches clients", description: "Historique et chiffre d’affaires par client" },
       { href: { page: "newsletter" }, title: "Newsletter", description: "Réservations et chiffre d’affaires par newsletter" },
     ],

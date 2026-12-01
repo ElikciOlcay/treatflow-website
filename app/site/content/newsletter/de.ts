@@ -174,7 +174,7 @@ export const newsletterDe: NewsletterContent = {
   },
   related: {
     items: [
-      { href: { page: "messaging" }, title: "Nachrichten", description: "Erinnerungen vor dem Termin" },
+      { href: { page: "messaging" }, title: "Erinnerungen", description: "Automatisch vor dem Termin" },
       { href: { page: "customer-workflows" }, title: "Kunden-Workflows", description: "Nachsorge & Reaktivierung" },
       { href: { page: "client-records" }, title: "Kundenverwaltung", description: "Gruppen und Einwilligungen" },
     ],

@@ -57,9 +57,12 @@ export const navigationTr: NavigationContent = {
   ],
   links: [
     { href: { page: "pricing" }, label: "Fiyatlar" },
+    { href: { page: "home", hash: "testimonials" }, label: "Yorumlar" },
+  ],
+  moreLinksLabel: "Daha fazla",
+  moreLinks: [
     { href: { page: "blog" }, label: "Blog" },
     { href: { page: "news" }, label: "Yenilikler" },
-    { href: { page: "home", hash: "testimonials" }, label: "Yorumlar" },
     { href: { page: "contact" }, label: "İletişim" },
   ],
   login: "Giriş yap",

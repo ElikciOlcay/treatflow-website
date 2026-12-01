@@ -141,6 +141,27 @@ export default function Navigation({
                         {nav.links.map((link) => (
                             <Link key={link.href} href={link.href} className="text-sm font-medium text-gray-600 hover:text-indigo-600 transition-colors">{link.label}</Link>
                         ))}
+                        {nav.moreLinks.length > 0 && (
+                            <div className="relative group">
+                                <button className="flex items-center text-gray-600 hover:text-indigo-600 transition-colors text-sm font-medium">
+                                    {nav.moreLinksLabel}
+                                    <ChevronDown className="ml-1 h-4 w-4" />
+                                </button>
+                                <div className="absolute top-full -left-4 pt-2 w-48 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200">
+                                    <div className="bg-white rounded-xl shadow-xl border border-gray-100 p-2">
+                                        {nav.moreLinks.map((link) => (
+                                            <Link
+                                                key={link.href}
+                                                href={link.href}
+                                                className="block rounded-lg px-3 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50 hover:text-indigo-600"
+                                            >
+                                                {link.label}
+                                            </Link>
+                                        ))}
+                                    </div>
+                                </div>
+                            </div>
+                        )}
                         <a
                             href={loginUrl}
                             target="_blank"

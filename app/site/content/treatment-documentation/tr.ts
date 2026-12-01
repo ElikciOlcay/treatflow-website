@@ -142,7 +142,7 @@ export const treatmentDocumentationTr: TreatmentDocumentationContent = {
   },
   related: {
     items: [
-      { href: { page: "forms" }, title: "Formlar", description: "Dijital anamnez ve onam formları" },
+      { href: { page: "forms" }, title: "Onam formları", description: "Dijital anamnez ve onam formları" },
       { href: { page: "client-records" }, title: "Müşteri takibi", description: "Tüm geçmiş müşteri kartında" },
       { href: { page: "appointment-calendar" }, title: "Randevu takvimi", description: "Kaydı randevudan açın" },
     ],

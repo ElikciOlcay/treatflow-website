@@ -217,7 +217,7 @@ export const shiftPlannerDe: ShiftPlannerContent = {
     items: [
       { href: { page: "appointment-calendar" }, title: "Terminkalender", description: "Team und Räume in einem Kalender" },
       { href: { page: "online-booking" }, title: "Online-Buchungen", description: "24/7 über deinen Buchungslink" },
-      { href: { page: "messaging" }, title: "Nachrichten", description: "Erinnerungen per WhatsApp und E-Mail" },
+      { href: { page: "messaging" }, title: "Erinnerungen", description: "Erinnerungen per WhatsApp und E-Mail" },
     ],
   },
   cta: {

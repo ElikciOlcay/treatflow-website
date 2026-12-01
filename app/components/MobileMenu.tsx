@@ -150,7 +150,7 @@ export default function MobileMenu({
                         <div className="border-t border-gray-100" />
 
                         {/* Direkte Links (Anker wie „Referenzen“ als <a>) */}
-                        {nav.links.map((link) =>
+                        {[...nav.links, ...nav.moreLinks].map((link) =>
                             link.href.includes('#') ? (
                                 <a
                                     key={link.href}

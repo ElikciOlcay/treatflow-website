@@ -17,7 +17,7 @@ export const navigationDe: NavigationContent = {
     {
       title: "Kunden binden",
       items: [
-        { href: { page: "messaging" }, label: "Nachrichten", desc: "WhatsApp und E-Mail automatisiert", icon: "bell", color: "text-purple-600 bg-purple-100" },
+        { href: { page: "messaging" }, label: "Erinnerungen", desc: "WhatsApp und E-Mail automatisiert", icon: "bell", color: "text-purple-600 bg-purple-100" },
         { href: { page: "customer-workflows" }, label: "Kunden-Workflows", desc: "Mehrstufige Automationen", icon: "workflow", color: "text-indigo-600 bg-indigo-100" },
         { href: { page: "newsletter" }, label: "Newsletter", desc: "Vorlagen, Gruppen, Auswertung", icon: "mail", color: "text-fuchsia-600 bg-fuchsia-100" },
       ],
@@ -57,9 +57,12 @@ export const navigationDe: NavigationContent = {
   ],
   links: [
     { href: { page: "pricing" }, label: "Preise" },
+    { href: { page: "home", hash: "testimonials" }, label: "Referenzen" },
+  ],
+  moreLinksLabel: "Mehr",
+  moreLinks: [
     { href: { page: "blog" }, label: "Blog" },
     { href: { page: "news" }, label: "Neuigkeiten" },
-    { href: { page: "home", hash: "testimonials" }, label: "Referenzen" },
     { href: { page: "contact" }, label: "Kontakt" },
   ],
   login: "Login",

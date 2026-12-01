@@ -42,6 +42,10 @@ export type NavigationContent = {
   industries: NavMenuItem[];
   /** Direkte Links rechts (Preise, Blog, Neuigkeiten, Referenzen, Kontakt). */
   links: NavTextLink[];
+  /** Beschriftung des Sammelpunkts in der Leiste („Mehr“) */
+  moreLinksLabel: string;
+  /** Links unter „Mehr“ (Blog, Neuigkeiten, Kontakt); mobil stehen sie direkt in der Liste. */
+  moreLinks: NavTextLink[];
   login: string;
   /** Primärer CTA („Kostenlos testen“) */
   cta: string;

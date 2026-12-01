@@ -174,7 +174,7 @@ export const onlineBookingDe: OnlineBookingContent = {
     items: [
       { href: { page: "treatflow-pay" }, title: "Treatflow Pay", description: "Anzahlung oder Vollzahlung", feature: "pay" },
       { href: { page: "appointment-calendar" }, title: "Terminkalender", description: "Buchungen landen direkt im Plan" },
-      { href: { page: "messaging" }, title: "Nachrichten", description: "Bestätigung und Reminder automatisch" },
+      { href: { page: "messaging" }, title: "Erinnerungen", description: "Bestätigung und Reminder automatisch" },
       { href: { page: "client-records" }, title: "Kundenverwaltung", description: "Neue Buchung, bekanntes Profil" },
     ],
   },

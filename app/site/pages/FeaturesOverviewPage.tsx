@@ -5,6 +5,8 @@ import FeatureHero, { FeatureTitleHighlight } from "@/app/components/FeatureHero
 import { filterByFeature } from "@/app/i18n/feature-availability";
 import { resolveHref, sitePagePath } from "@/app/i18n/site-pages";
 import { getFeaturesContent } from "@/app/site/content/features";
+import { getNavigationContent } from "@/app/site/content/navigation";
+import { resolveNavigation } from "@/app/site/content/navigation/resolve";
 import type { SiteMarket } from "@/app/site/content/shared";
 import { siteIcons } from "@/app/site/icons";
 import { PageSchemas } from "@/app/site/schema";
@@ -24,6 +26,20 @@ export default function FeaturesOverviewPage({ market }: { market: SiteMarket })
     const href = resolveHref(market, item.href);
     return href ? [{ ...item, href, Icon: siteIcons[item.icon] }] : [];
   });
+
+  // Gleiche Gewichtung wie im Menü: Kernfunktionen groß, der Rest kompakt nach Aufgabe gruppiert
+  const nav = resolveNavigation(getNavigationContent(market), market);
+  const featuredHrefs = nav.featured.map((item) => item.href);
+  const featured = featuredHrefs.flatMap((href) => items.filter((item) => item.href === href));
+  const groups = nav.featureGroups
+    .map((group) => ({
+      title: group.title,
+      items: group.items.flatMap((navItem) => items.filter((item) => item.href === navItem.href)),
+    }))
+    .filter((group) => group.items.length > 0);
+  const grouped = new Set([...featured, ...groups.flatMap((group) => group.items)].map((item) => item.href));
+  const rest = items.filter((item) => !grouped.has(item.href));
+  if (rest.length > 0) groups.push({ title: "", items: rest });
 
   return (
     <>
@@ -74,7 +90,7 @@ export default function FeaturesOverviewPage({ market }: { market: SiteMarket })
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="text-3xl lg:text-4xl font-bold text-gray-900 mb-4">
-              {grid.title.replace("{count}", String(items.length))}
+              {grid.title.replace("{count}", String(featured.length))}
             </h2>
             <p className="text-lg text-gray-600 max-w-2xl mx-auto">
               {grid.subtitle}
@@ -82,7 +98,7 @@ export default function FeaturesOverviewPage({ market }: { market: SiteMarket })
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {items.map((feature) => (
+            {featured.map((feature) => (
               <Link
                 key={feature.href}
                 href={feature.href}
@@ -112,6 +128,42 @@ export default function FeaturesOverviewPage({ market }: { market: SiteMarket })
               </Link>
             ))}
           </div>
+
+          {/* Übrige Funktionen: kompakt, nach Aufgabe gruppiert */}
+          {groups.length > 0 && (
+            <div className="mt-16">
+              <h2 className="text-2xl lg:text-3xl font-bold text-gray-900 text-center mb-10">{nav.moreLabel}</h2>
+              <div className="grid gap-8 lg:grid-cols-3">
+                {groups.map((group) => (
+                  <div key={group.title || "rest"}>
+                    {group.title && (
+                      <p className="mb-3 px-1 text-xs font-semibold uppercase tracking-wider text-gray-400">{group.title}</p>
+                    )}
+                    <div className="space-y-3">
+                      {group.items.map((feature) => (
+                        <Link
+                          key={feature.href}
+                          href={feature.href}
+                          className="group flex items-start gap-3 rounded-2xl border border-gray-100 bg-white p-4 transition-all duration-300 hover:border-indigo-200 hover:shadow-md"
+                        >
+                          <span className={`flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-lg ${feature.bg} ${feature.color}`}>
+                            <feature.Icon className="h-4 w-4" />
+                          </span>
+                          <span className="min-w-0">
+                            <span className="flex items-center gap-1 text-sm font-semibold text-gray-900 transition-colors group-hover:text-indigo-600">
+                              {feature.title}
+                              <ArrowRight className="h-3.5 w-3.5 opacity-0 transition-all group-hover:translate-x-0.5 group-hover:opacity-100" />
+                            </span>
+                            <span className="mt-0.5 text-sm leading-snug text-gray-600 line-clamp-2">{feature.description}</span>
+                          </span>
+                        </Link>
+                      ))}
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
         </div>
       </section>
 

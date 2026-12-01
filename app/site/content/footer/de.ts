@@ -20,7 +20,7 @@ export const footerDe: FooterContent = {
             { href: { page: "forms" }, label: "Formulare" },
             { href: { page: "try-forms" }, label: "Formulare testen" },
             { href: { page: "treatment-documentation" }, label: "Dokumentation" },
-            { href: { page: "messaging" }, label: "Nachrichten" },
+            { href: { page: "messaging" }, label: "Erinnerungen" },
             { href: { page: "customer-workflows" }, label: "Kunden-Workflows" },
             { href: { page: "newsletter" }, label: "Newsletter" },
             { href: { page: "statistics" }, label: "Statistiken" },

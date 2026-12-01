@@ -83,7 +83,7 @@ export const featuresEn: FeaturesOverviewContent = {
       {
         href: { page: "client-records" },
         icon: "users",
-        title: "Digital client records",
+        title: "Client records",
         description:
           "Digital client records with treatment history, before-and-after photos, allergies and notes. Everything in one place.",
         color: "text-emerald-600",
@@ -94,7 +94,7 @@ export const featuresEn: FeaturesOverviewContent = {
       {
         href: { page: "forms" },
         icon: "clipboard-check",
-        title: "Consultation & consent forms",
+        title: "Forms",
         description:
           "Digital consultation and consent forms. Clients fill them in on their smartphone before the appointment – paperless and legally sound.",
         color: "text-orange-600",
@@ -116,7 +116,7 @@ export const featuresEn: FeaturesOverviewContent = {
       {
         href: { page: "messaging" },
         icon: "bell",
-        title: "Automatic reminders",
+        title: "Reminders",
         description: "Email reminders before every appointment. Reduce no-shows – fully automatically.",
         color: "text-purple-600",
         bg: "bg-purple-50",
@@ -159,7 +159,7 @@ export const featuresEn: FeaturesOverviewContent = {
       {
         href: { page: "shop" },
         icon: "shopping-bag",
-        title: "Retail & stock",
+        title: "Shop",
         description:
           "Sell aftercare products directly to your clients. Manage stock, record sales and boost your retail revenue.",
         color: "text-amber-600",

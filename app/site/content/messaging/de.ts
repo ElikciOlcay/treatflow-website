@@ -31,7 +31,7 @@ export const messagingDe: MessagingContent = {
         "Automatische Nachrichten per WhatsApp und E-Mail für Kosmetikstudios: Terminbestätigungen, Erinnerungen, Stornierungen und Follow-ups.",
     },
   },
-  breadcrumb: "Nachrichten",
+  breadcrumb: "Erinnerungen",
   hero: {
     eyebrow: "Nachrichtenautomatisierung",
     eyebrowIcon: "message-circle",

@@ -73,7 +73,7 @@ export const featuresTr: FeaturesOverviewContent = {
       {
         href: { page: "client-records" },
         icon: "users",
-        title: "Dijital müşteri takibi",
+        title: "Müşteri takibi",
         description:
           "İşlem geçmişi, öncesi-sonrası fotoğraflar, alerjiler ve notlarla dijital müşteri kartı. Her şey tek yerde.",
         color: "text-emerald-600",
@@ -84,7 +84,7 @@ export const featuresTr: FeaturesOverviewContent = {
       {
         href: { page: "forms" },
         icon: "clipboard-check",
-        title: "Anamnez ve onam formları",
+        title: "Onam formları",
         description:
           "Dijital anamnez ve onam formları. Müşterileriniz randevudan önce kendi telefonlarından doldurur – kâğıtsız ve güvenli.",
         color: "text-orange-600",
@@ -106,7 +106,7 @@ export const featuresTr: FeaturesOverviewContent = {
       {
         href: { page: "messaging" },
         icon: "bell",
-        title: "Otomatik hatırlatmalar",
+        title: "Hatırlatmalar",
         description: "Her randevudan önce e-posta hatırlatması. Randevuya gelmeyen müşterileri azaltın – tamamen otomatik.",
         color: "text-purple-600",
         bg: "bg-purple-50",
@@ -149,7 +149,7 @@ export const featuresTr: FeaturesOverviewContent = {
       {
         href: { page: "shop" },
         icon: "shopping-bag",
-        title: "Ürün satışı ve stok",
+        title: "Mağaza",
         description:
           "Bakım ürünlerini doğrudan müşterilerinize satın. Stoğu yönetin, satışları kaydedin ve ek gelir elde edin.",
         color: "text-amber-600",

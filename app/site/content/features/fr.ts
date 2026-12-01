@@ -37,7 +37,7 @@ export const featuresFr: FeaturesOverviewContent = {
       {
         href: { page: "appointment-calendar" },
         icon: "calendar",
-        title: "Agenda",
+        title: "Agenda et planning",
         description:
           "Planifiez collaborateurs et cabines dans des colonnes dédiées. Repérez les créneaux libres, évitez les doubles réservations et coordonnez les changements plus vite.",
         color: "text-indigo-600",
@@ -81,7 +81,7 @@ export const featuresFr: FeaturesOverviewContent = {
       {
         href: { page: "client-records" },
         icon: "users",
-        title: "Fiches clients numériques",
+        title: "Fiches clients",
         description:
           "Fiche client numérique avec historique des soins, photos avant/après, allergies et notes. Tout au même endroit.",
         color: "text-emerald-600",
@@ -92,7 +92,7 @@ export const featuresFr: FeaturesOverviewContent = {
       {
         href: { page: "forms" },
         icon: "clipboard-check",
-        title: "Formulaires et consentements",
+        title: "Formulaires",
         description:
           "Questionnaires de santé et formulaires de consentement numériques. Vos clients les remplissent à l'avance sur leur smartphone – sans papier et juridiquement fiable.",
         color: "text-orange-600",
@@ -114,7 +114,7 @@ export const featuresFr: FeaturesOverviewContent = {
       {
         href: { page: "messaging" },
         icon: "bell",
-        title: "Rappels automatiques",
+        title: "Rappels",
         description: "Rappels par e-mail avant chaque rendez-vous. Moins de rendez-vous non honorés, sans lever le petit doigt.",
         color: "text-purple-600",
         bg: "bg-purple-50",
@@ -157,7 +157,7 @@ export const featuresFr: FeaturesOverviewContent = {
       {
         href: { page: "shop" },
         icon: "shopping-bag",
-        title: "Vente de produits et stock",
+        title: "Boutique",
         description:
           "Vendez vos produits de soin directement à vos clients. Gérez le stock, enregistrez les ventes et développez un complément de chiffre d'affaires.",
         color: "text-amber-600",

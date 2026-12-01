@@ -82,7 +82,7 @@ export const featuresEs: FeaturesOverviewContent = {
       {
         href: { page: "client-records" },
         icon: "users",
-        title: "Fichas de cliente digitales",
+        title: "Fichas de cliente",
         description:
           "Ficha digital con historial de tratamientos, fotos de antes y después, alergias y notas, todo en un mismo sitio.",
         color: "text-emerald-600",
@@ -93,7 +93,7 @@ export const featuresEs: FeaturesOverviewContent = {
       {
         href: { page: "forms" },
         icon: "clipboard-check",
-        title: "Formularios y anamnesis",
+        title: "Formularios",
         description:
           "Fichas de anamnesis y consentimientos informados digitales. Tus clientes los rellenan desde el móvil antes de la cita: sin papel y con seguridad jurídica.",
         color: "text-orange-600",
@@ -104,7 +104,7 @@ export const featuresEs: FeaturesOverviewContent = {
       {
         href: { page: "treatment-documentation" },
         icon: "file-text",
-        title: "Documentación de tratamientos",
+        title: "Documentación",
         description:
           "Documenta cada tratamiento en digital: fotos, productos utilizados, notas y resultados. Ideal para tratamientos por sesiones.",
         color: "text-blue-600",
@@ -115,7 +115,7 @@ export const featuresEs: FeaturesOverviewContent = {
       {
         href: { page: "messaging" },
         icon: "bell",
-        title: "Recordatorios automáticos",
+        title: "Recordatorios",
         description: "Recordatorios por email antes de cada cita. Menos plantones, en piloto automático.",
         color: "text-purple-600",
         bg: "bg-purple-50",
@@ -158,7 +158,7 @@ export const featuresEs: FeaturesOverviewContent = {
       {
         href: { page: "shop" },
         icon: "shopping-bag",
-        title: "Venta de productos e inventario",
+        title: "Tienda",
         description:
           "Vende productos de cuidado directamente a tus clientes. Controla el stock, registra las ventas y aumenta tus ingresos extra.",
         color: "text-amber-600",

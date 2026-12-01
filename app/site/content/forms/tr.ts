@@ -125,7 +125,7 @@ export const formsTr: FormsContent = {
   related: {
     items: [
       { href: { page: "try-forms" }, title: "Örnek formlar", description: "Kayıt olmadan doldurup deneyin" },
-      { href: { page: "treatment-documentation" }, title: "İşlem kaydı", description: "Formlar ve işlem geçmişi bir arada" },
+      { href: { page: "treatment-documentation" }, title: "İşlem kayıtları", description: "Formlar ve işlem geçmişi bir arada" },
       { href: { page: "client-records" }, title: "Müşteri takibi", description: "Doldurulan formlar müşteri kartında" },
     ],
   },

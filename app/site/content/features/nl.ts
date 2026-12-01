@@ -82,7 +82,7 @@ export const featuresNl: FeaturesOverviewContent = {
       {
         href: { page: "client-records" },
         icon: "users",
-        title: "Digitaal klantdossier",
+        title: "Klantdossiers",
         description:
           "Behandelhistorie, voor- en nafoto's, allergieën en notities van elke klant. Alles op één plek.",
         color: "text-emerald-600",
@@ -93,7 +93,7 @@ export const featuresNl: FeaturesOverviewContent = {
       {
         href: { page: "forms" },
         icon: "clipboard-check",
-        title: "Formulieren en intake",
+        title: "Formulieren",
         description:
           "Digitale intake- en toestemmingsformulieren. Klanten vullen ze vooraf in op hun telefoon – papierloos en juridisch netjes geregeld.",
         color: "text-orange-600",
@@ -115,7 +115,7 @@ export const featuresNl: FeaturesOverviewContent = {
       {
         href: { page: "messaging" },
         icon: "bell",
-        title: "Automatische herinneringen",
+        title: "Herinneringen",
         description: "Een herinnering per e-mail vóór elke afspraak. Minder no-shows – volledig automatisch.",
         color: "text-purple-600",
         bg: "bg-purple-50",
@@ -158,7 +158,7 @@ export const featuresNl: FeaturesOverviewContent = {
       {
         href: { page: "shop" },
         icon: "shopping-bag",
-        title: "Productverkoop en voorraad",
+        title: "Shop",
         description:
           "Verkoop verzorgingsproducten direct aan je klanten. Beheer je voorraad, registreer verkopen en verdien extra bij.",
         color: "text-amber-600",

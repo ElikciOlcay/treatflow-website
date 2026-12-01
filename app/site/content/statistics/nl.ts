@@ -144,8 +144,8 @@ export const statisticsNl: StatisticsContent = {
   },
   related: {
     items: [
-      { href: { page: "appointment-calendar" }, title: "Afsprakenkalender", description: "Bezetting van dag tot dag sturen" },
-      { href: { page: "client-records" }, title: "Klantenbeheer", description: "Historie en omzet per klant" },
+      { href: { page: "appointment-calendar" }, title: "Online agenda", description: "Bezetting van dag tot dag sturen" },
+      { href: { page: "client-records" }, title: "Klantdossiers", description: "Historie en omzet per klant" },
       { href: { page: "newsletter" }, title: "Nieuwsbrief", description: "Boekingen en omzet per nieuwsbrief" },
     ],
   },
