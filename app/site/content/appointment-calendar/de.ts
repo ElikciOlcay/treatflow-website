@@ -88,7 +88,7 @@ export const appointmentCalendarDe: AppointmentCalendarContent = {
       image: { url: "/images/mockups/kalender-overview.png", alt: "Treatflow Terminkalender Interface" },
     },
   },
-  dates: { modified: "2026-11-09", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "terminkalender",
     webPage: {
@@ -189,6 +189,9 @@ export const appointmentCalendarDe: AppointmentCalendarContent = {
       { icon: "bell", title: "Automatische Erinnerungen", text: "WhatsApp und E-Mail vor dem Termin. Weniger No-Shows, weniger Nachtelefonieren.", points: [{ text: "WhatsApp & E-Mail", feature: "whatsapp" }, "Flexible Zeitpunkte", "Storno-Hinweis"] },
       { icon: "calendar", title: "Online-Buchung", text: "Buchungen landen direkt im Kalender. Keine Doppelbuchung, automatische Bestätigung.", points: ["Persönlicher Link", "Sofort im Kalender", "Ohne Provision"] },
       { icon: "clock", title: "Weniger Verwaltungszeit", text: "Weniger Anrufe, klarere Abläufe – mehr Zeit für Behandlungen statt für den Plan.", points: ["Weniger Telefonate", "Klare Slots", "Schneller Überblick"] },
+      { icon: "refresh", title: "Serientermine & Blocker", text: "Wiederkehrende Termine in einem Schritt anlegen und Zeiten für Pausen oder Abwesenheiten sperren.", points: ["Serie mit Intervall und Anzahl", "Vorschau vor dem Anlegen", "Blocker je Mitarbeiter"] },
+      { icon: "clock", title: "Feines Zeitraster", text: "Plane im 5- oder 10-Minuten-Takt und sieh, wo die Behandlung endet und der Puffer beginnt.", points: ["5- oder 10-Minuten-Takt", "Pufferzeit erkennbar", "Geschlossene Tage ausblenden"] },
+      { icon: "calendar-clock", title: "Leistungen je Arbeitstag", text: "Lege pro Arbeitstag fest, welche Leistungen jemand anbietet – die Online-Buchung richtet sich danach.", points: ["Alle oder nur bestimmte", "Kategorien oder einzelne Leistungen", "Gilt auch für die Online-Buchung"] },
     ],
   },
   faq: {

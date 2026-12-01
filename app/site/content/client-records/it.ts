@@ -15,7 +15,7 @@ export const clientRecordsIt: ClientRecordsContent = {
       "privacy dati clienti centro estetico",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "kundenverwaltung",
     webPage: {
@@ -90,6 +90,9 @@ export const clientRecordsIt: ClientRecordsContent = {
       { icon: "search", title: "Ricerca rapida", text: "Trova le schede per nome, telefono, email o trattamento in pochi secondi.", points: ["Ricerca full-text", "Filtri", "Ordinamento"] },
       { icon: "camera", title: "Foto e storico", text: "Foto prima/dopo e trattamenti direttamente nella scheda, non in cartelle separate.", points: ["Foto nella scheda", "Storico dei trattamenti", "Note"] },
       { icon: "users", title: "Sempre con te", text: "Funziona dal browser su smartphone, tablet e computer: nessuna app da installare.", points: ["Smartphone", "Tablet accanto al lettino", "Computer"] },
+      { icon: "mail", title: "Email ai clienti", text: "Scrivi direttamente dalla scheda cliente, senza passare dal programma di posta. Incluse nel piano Booking.", points: ["Consegnata, aperta, cliccata", "Risposte nella scheda", "Indirizzo mittente personalizzato"] },
+      { icon: "clock", title: "Cronologia nella scheda", text: "Tutto ciò che è successo finora, dalla creazione della scheda all’ultima vendita.", points: ["Dalla creazione all’ultima vendita", "Email e risposte", "A colpo d’occhio"] },
+      { icon: "calendar", title: "Vista rapida nel calendario", text: "Quando crei un appuntamento, le informazioni essenziali sul cliente sono lì accanto.", points: ["Telefono ed email con un tocco", "Note e ultimi appuntamenti", "Ultimi trattamenti con i parametri"] },
     ],
   },
   faq: {
@@ -124,6 +127,11 @@ export const clientRecordsIt: ClientRecordsContent = {
         question: "Treatflow può inviare messaggi automatici ai miei clienti?",
         answer:
           "Sì. Con Treatflow imposti promemoria automatici degli appuntamenti, auguri di compleanno e messaggi di follow-up dopo i trattamenti: fidelizzi i clienti senza alcuno sforzo in più.",
+      },
+      {
+        question: "Posso scrivere ai clienti direttamente da Treatflow?",
+        answer:
+          "Sì. Nella scheda cliente c’è la sezione «Email». Vedi se un’email è stata consegnata, aperta o cliccata. Le risposte compaiono nella scheda e vengono anche inoltrate al tuo indirizzo di contatto. Come mittente usi un indirizzo Treatflow o il tuo dominio. La funzione è inclusa nel piano Booking.",
       },
     ],
   },

@@ -14,7 +14,7 @@ export const treatmentDocumentationTr: TreatmentDocumentationContent = {
       "estetik klinik hasta kaydı",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -132,6 +132,11 @@ export const treatmentDocumentationTr: TreatmentDocumentationContent = {
         question: "Uygulama bölgelerini fotoğraflarda veya çizimlerde işaretleyebilir miyim?",
         answer:
           "Öncesi-sonrası fotoğrafları doğrudan işleme ekler, bölgeleri fotoğraf üzerinde işaretlersiniz; formlarda yüz veya vücut şablonlu çizim alanları da vardır. Ayrı bir vücut haritası modülü yoktur.",
+      },
+      {
+        question: "Sık yaptığım işlemler için şablon oluşturabilir miyim?",
+        answer:
+          "Evet. Bir işlem şablonunda işlem için hangi bilgilerin gerektiğini belirlersiniz: seçim, metin ve sayı alanları ile varsayılan fiyat ve süre. Bölge paketleri, örneğin lazer epilasyonda işlem bölgelerine ait bilgileri bir araya getirir.",
       },
     ],
   },

@@ -15,7 +15,7 @@ export const formsNl: FormsContent = {
       "digitale handtekening salon",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -114,6 +114,11 @@ export const formsNl: FormsContent = {
         question: "Zijn digitale toestemmingsformulieren rechtsgeldig?",
         answer:
           "In de meeste landen worden elektronisch ondertekende toestemmingsformulieren juridisch erkend. Treatflow bewaart elk formulier met tijdstempel en handtekening AVG-conform in de EU.",
+      },
+      {
+        question: "Kan ik de tablet aan een klant geven om een formulier in te vullen?",
+        answer:
+          "Ja. Open je een formulier voor een klant, dan vergrendelt het scherm en blijft de rest van Treatflow afgeschermd. Daarnaast is er een eigen pincode per medewerker en een automatische vergrendeling bij inactiviteit.",
       },
     ],
   },

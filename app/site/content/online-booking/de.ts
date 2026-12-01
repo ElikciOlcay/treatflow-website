@@ -32,7 +32,7 @@ export const onlineBookingDe: OnlineBookingContent = {
       image: { url: "/images/og-online-buchungen.jpg", alt: "Treatflow Online-Buchungssystem" },
     },
   },
-  dates: { modified: "2026-10-02", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "online-buchungen",
     webPage: {
@@ -114,6 +114,8 @@ export const onlineBookingDe: OnlineBookingContent = {
       { icon: "ticket", title: "Rabattcodes", text: "Codes für Neukunden und Kampagnen – direkt bei der Online-Buchung einlösen.", points: ["Neukunden & Aktionen", "Einlösung beim Buchen", "Nutzungsstatistik"] },
       { icon: "bell", title: "Erinnerungen", text: "WhatsApp und E-Mail vor dem Termin. Kundinnen können rechtzeitig stornieren, der Slot wird frei.", points: [{ text: "WhatsApp & E-Mail", feature: "whatsapp" }, "Flexible Zeitpunkte", "Weniger No-Shows"] },
       { icon: "calendar", title: "Flexible Termine", text: "Arbeitszeiten, Behandlungsdauern, Pausen und Urlaub – nur echte Verfügbarkeit wird angeboten.", points: ["Arbeitszeiten", "Pausen & Urlaub", "Keine Doppelbuchung"] },
+      { icon: "layout", title: "Eigene Bestätigungsseite", text: "Nach der Buchung sehen Kunden passende Videos, Hinweise und Links – je nach gebuchter Leistung.", points: ["Video, Text und Link-Buttons", "Je Leistung oder Kategorie", "Fertige Behandlungsvideos zum Kauf"] },
+      { icon: "percent", title: "Angebote & Ab-Preise", text: "Aktionen stehen ganz oben auf der Buchungsseite, flexible Leistungen zeigen einen Ab-Preis.", points: ["Badge, Angebotspreis und Countdown", "Ab-Preise für flexible Leistungen", "Direktlinks zu Kategorien"] },
     ],
   },
   faq: {
@@ -153,6 +155,17 @@ export const onlineBookingDe: OnlineBookingContent = {
         question: "Können Kundinnen bei der Online-Buchung direkt bezahlen?",
         answer:
           "Ja. Mit Treatflow Pay bezahlt die Kundin bei der Buchung eine Anzahlung oder den vollen Betrag. Du stellst das pro Leistung ein. Die Gebühr beträgt 2,69 % pro Transaktion.",
+        feature: "pay",
+      },
+      {
+        question: "Kann ich Buchungen mit Google Analytics oder Google Ads messen?",
+        answer:
+          "Ja. Auf der Buchungsseite lässt sich Tracking über den Google Tag Manager einrichten, optional mit GA4 und Google-Ads-Conversion. Gemessen werden Seitenaufruf, gewählte Leistung, gestartete und abgeschlossene Buchung. Die Tags laden erst nach der Cookie-Einwilligung und enthalten keine Kundennamen, E-Mail-Adressen oder Anamnesedaten.",
+      },
+      {
+        question: "Kann ich nur von Neukunden eine Anzahlung verlangen?",
+        answer:
+          "Ja. Pro Leistung legst du fest, dass Neukunden bei der Online-Buchung eine Anzahlung oder den vollen Betrag zahlen – auch wenn Bestandskunden ohne Online-Zahlung buchen. Als Neukunde gilt, wer noch keinen Termin bei dir hatte.",
         feature: "pay",
       },
     ],

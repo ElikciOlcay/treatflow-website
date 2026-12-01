@@ -15,7 +15,7 @@ export const treatmentDocumentationIt: TreatmentDocumentationContent = {
       "documentazione medicina estetica",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -133,6 +133,11 @@ export const treatmentDocumentationIt: TreatmentDocumentationContent = {
         question: "Posso segnare le zone trattate su foto o schizzi?",
         answer:
           "Salvi le foto prima e dopo direttamente con il trattamento e segni le zone sulle foto; nei moduli trovi campi schizzo con la sagoma del viso o del corpo. Non esiste un modulo separato per la mappa corporea.",
+      },
+      {
+        question: "Posso creare modelli per i trattamenti ricorrenti?",
+        answer:
+          "Sì. In un modello di trattamento definisci quali dati servono: campi a scelta, di testo e numerici, oltre a prezzo e durata predefiniti. I pacchetti di zone raggruppano i dati delle aree trattate, per esempio per l’epilazione laser.",
       },
     ],
   },

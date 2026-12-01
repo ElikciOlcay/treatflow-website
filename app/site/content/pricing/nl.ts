@@ -13,7 +13,7 @@ export const pricingNl: PricingPageContent = {
       "software schoonheidssalon abonnement",
     ],
   },
-  dates: { modified: "2026-11-05", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   breadcrumb: "Prijzen",
   capsule: {
     question: "Wat kost Treatflow?",
@@ -55,6 +55,7 @@ export const pricingNl: PricingPageContent = {
       { label: "Klantworkflows", basic: false, booking: true },
       { label: "Kortingscodes", basic: false, booking: true },
       { label: "Meertalige boekingspagina", basic: false, booking: true },
+      { label: "E-mails naar klanten", basic: false, booking: true },
       { label: "Integraties (Google Agenda, Zapier, AI-assistenten)", basic: false, booking: true },
       { label: "Prioriteitssupport", basic: false, booking: true },
     ],
@@ -98,6 +99,11 @@ export const pricingNl: PricingPageContent = {
         question: "Is het Booking-pakket de moeite waard?",
         answer:
           "Als je online boekingen, automatische afspraakherinneringen per e-mail en een online agenda nodig hebt: ja. Met het Booking-pakket heb je duidelijk minder no-shows en hang je minder aan de telefoon.",
+      },
+      {
+        question: "Wat kost de nieuwsbrief?",
+        answer:
+          "De nieuwsbrief is een app die je bij Basic en Booking kunt afnemen: € 9 per maand voor 1.000 e-mails, € 19 voor 5.000 of € 39 voor 15.000, excl. btw. Je probeert het 14 dagen gratis met 250 e-mails.",
       },
     ],
   },

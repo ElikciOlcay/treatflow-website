@@ -21,7 +21,7 @@ export const pricingDe: PricingPageContent = {
         "Transparente Preise für Treatflow: Basic ab 39€/Monat, Booking ab 59€/Monat. 14 Tage kostenlos testen, keine Kreditkarte, keine versteckten Kosten.",
     },
   },
-  dates: { modified: "2026-09-07", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   breadcrumb: "Preise",
   capsule: {
     question: "Was kostet Treatflow?",
@@ -73,6 +73,8 @@ export const pricingDe: PricingPageContent = {
       { label: "Kunden-Workflows", basic: false, booking: true },
       { label: "Rabattcodes", basic: false, booking: true },
       { label: "Mehrsprachige Buchungsseite", basic: false, booking: true },
+      { label: "E-Mails an Kunden", basic: false, booking: true },
+      { label: "Rechnungen (Deutschland und Österreich)", basic: false, booking: true },
       { label: "Integrationen (Lexware, Google Kalender, Zapier, KI-Assistenten)", basic: false, booking: true },
       { label: "Priority Support", basic: false, booking: true },
     ],
@@ -128,6 +130,11 @@ export const pricingDe: PricingPageContent = {
         answer:
           "Ja. In Deutschland signiert Treatflow jeden Verkauf über eine zertifizierte TSE gemäß KassenSichV und erstellt DSFinV-K-Exporte. In Österreich erfüllt die Kasse die RKSV inklusive Start-, Monats-, Jahres- und Schlussbeleg sowie DEP7-Export. Belege tragen den maschinenlesbaren Signatur-QR-Code.",
         feature: "pos",
+      },
+      {
+        question: "Was kostet der Newsletter?",
+        answer:
+          "Der Newsletter ist eine App, die du zu Basic und Booking buchen kannst: 9 € im Monat für 1.000 E-Mails, 19 € für 5.000 oder 39 € für 15.000, zzgl. MwSt. Du testest 14 Tage kostenlos mit 250 E-Mails.",
       },
     ],
   },

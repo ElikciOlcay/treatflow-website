@@ -15,7 +15,7 @@ export const formsFr: FormsContent = {
       "signature électronique institut de beauté",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -114,6 +114,11 @@ export const formsFr: FormsContent = {
         question: "Les consentements numériques ont-ils une valeur juridique ?",
         answer:
           "Dans la plupart des pays, les consentements signés électroniquement sont juridiquement reconnus. Treatflow conserve chaque formulaire avec horodatage et signature, conformément au RGPD, dans l'UE.",
+      },
+      {
+        question: "Puis-je confier la tablette à un client pour remplir un formulaire ?",
+        answer:
+          "Oui. Quand vous ouvrez un formulaire pour un client, l’écran se verrouille et le reste de Treatflow reste protégé. S’y ajoutent un code PIN par collaborateur et un verrouillage automatique en cas d’inactivité.",
       },
     ],
   },

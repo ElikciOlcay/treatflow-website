@@ -148,6 +148,16 @@ const faqs = [
             'Nein. Die Kasse läuft im Browser auf Tablet, Laptop oder Smartphone. Belege druckst du als PDF auf jedem Drucker oder schickst sie per E-Mail. Für Kartenzahlungen brauchst du nur ein SumUp-Terminal (Solo oder Air).',
     },
     {
+        question: 'Wie bekommen Kunden ihren Beleg?',
+        answer:
+            'Nach dem Kassieren zeigt die Kasse einen QR-Code. Wer ihn scannt, hat den Beleg sofort als Ansicht und als PDF auf dem Handy – ohne App und ohne Anmeldung. Drucken und Versand per E-Mail gibt es weiterhin.',
+    },
+    {
+        question: 'Gibt es ein Kundendisplay?',
+        answer:
+            'Ja. Ein Tablet oder zweiter Monitor zeigt Warenkorb, Rabatte, den Betrag und bei Barzahlung das Rückgeld, danach den QR-Code zum Beleg. Gekoppelt wird das Display mit einem sechsstelligen Code, Zusatzkosten entstehen nicht.',
+    },
+    {
         question: 'Können mehrere Mitarbeiterinnen an einer Kasse arbeiten?',
         answer:
             'Ja. Mit der Mitarbeiter-PIN meldet sich jede Mitarbeiterin mit ihrer eigenen vierstelligen PIN an. Jeder Verkauf, jedes Storno und jede Bargeldbewegung wird der angemeldeten Person zugeordnet.',

@@ -14,7 +14,7 @@ export const treatmentDocumentationNl: TreatmentDocumentationContent = {
       "documentatie esthetische kliniek",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -132,6 +132,11 @@ export const treatmentDocumentationNl: TreatmentDocumentationContent = {
         question: "Kan ik behandelzones op foto's of schetsen aangeven?",
         answer:
           "Voor- en nafoto's sla je direct bij de behandeling op en zones markeer je op de foto's; in formulieren zijn er tekenvelden met een gezichts- of lichaamssjabloon. Een aparte bodychart-module is er niet.",
+      },
+      {
+        question: "Kan ik sjablonen maken voor behandelingen die ik vaak doe?",
+        answer:
+          "Ja. In een behandelsjabloon leg je vast welke gegevens een behandeling nodig heeft: keuze-, tekst- en getalvelden, plus een standaardprijs en -duur. Zonepakketten bundelen de gegevens per behandelzone, bijvoorbeeld voor laserontharing.",
       },
     ],
   },

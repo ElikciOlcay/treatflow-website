@@ -16,7 +16,7 @@ export const formsIt: FormsContent = {
       "firma digitale centro estetico",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -115,6 +115,11 @@ export const formsIt: FormsContent = {
         question: "Il consenso informato firmato in digitale ha valore legale?",
         answer:
           "Nella maggior parte dei paesi i moduli di consenso firmati elettronicamente sono riconosciuti legalmente. Treatflow conserva ogni modulo con marca temporale e firma nell'UE, nel rispetto del GDPR.",
+      },
+      {
+        question: "Posso dare il tablet al cliente per compilare un modulo?",
+        answer:
+          "Sì. Quando apri un modulo per un cliente, lo schermo si blocca e il resto di Treatflow resta protetto. In più c’è un PIN personale per ogni collaboratore e il blocco automatico in caso di inattività.",
       },
     ],
   },

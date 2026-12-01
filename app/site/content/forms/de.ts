@@ -24,7 +24,7 @@ export const formsDe: FormsContent = {
       image: { url: "/images/mockups/formulare-marketplace.png", alt: "Treatflow Formulare Marketplace" },
     },
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -139,6 +139,11 @@ export const formsDe: FormsContent = {
         answer:
           "Für NiSV-pflichtige Behandlungen (Laser, IPL, Ultraschall, Radiofrequenz) sind Beratungsprotokoll, Einwilligungserklärung mit Risikoaufklärung und die Behandlungsdokumentation mit Parametern gesetzlich vorgeschrieben.",
         feature: "nisv",
+      },
+      {
+        question: "Kann ich das Tablet zum Ausfüllen aus der Hand geben?",
+        answer:
+          "Ja. Öffnest du ein Formular für Kunden, sperrt sich der Bildschirm und der Rest von Treatflow bleibt geschützt. Dazu gibt es eine eigene PIN je Mitarbeiter und eine automatische Sperre bei Inaktivität.",
       },
     ],
   },

@@ -15,7 +15,7 @@ export const onlineBookingEn: OnlineBookingContent = {
       "deposit online booking",
     ],
   },
-  dates: { modified: "2026-10-02", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "online-buchungen",
     webPage: {
@@ -86,6 +86,8 @@ export const onlineBookingEn: OnlineBookingContent = {
       { icon: "ticket", title: "Discount codes", text: "Codes for new clients and promotions – redeemed right at online booking.", points: ["New clients & promotions", "Redeemed at booking", "Usage statistics"] },
       { icon: "bell", title: "Reminders", text: "Email reminders before the appointment. Clients can cancel in good time and the slot becomes free again.", points: ["Email reminders", "Flexible timing", "Fewer no-shows"] },
       { icon: "calendar", title: "Flexible scheduling", text: "Working hours, treatment durations, breaks and holidays – only genuinely free slots are offered.", points: ["Working hours", "Breaks & holidays", "No double bookings"] },
+      { icon: "layout", title: "Your own confirmation page", text: "After booking, clients see the right videos, notes and links for the service they booked.", points: ["Video, text and link buttons", "Per service or category", "Preview for each service"] },
+      { icon: "percent", title: "Offers & “from” prices", text: "Promotions appear at the top of your booking page, and flexible services show a “from” price.", points: ["Badge, offer price and countdown", "“From” prices for flexible services", "Direct links to categories"] },
     ],
   },
   faq: {
@@ -125,6 +127,17 @@ export const onlineBookingEn: OnlineBookingContent = {
         question: "Can clients pay directly when booking online?",
         answer:
           "Yes. With Treatflow Pay, clients pay a deposit or the full amount when they book. You set this per service. The fee is 2.69% per transaction.",
+        feature: "pay",
+      },
+      {
+        question: "Can I track bookings with Google Analytics or Google Ads?",
+        answer:
+          "Yes. You can set up tracking on your booking page via Google Tag Manager, optionally with GA4 and Google Ads conversions. It records page views, the selected service, bookings started and bookings completed. Tags only load after cookie consent and contain no client names, email addresses or consultation data.",
+      },
+      {
+        question: "Can I require a deposit from new clients only?",
+        answer:
+          "Yes. For each service you can require new clients to pay a deposit or the full amount when booking online – even if existing clients book without paying online. A new client is anyone who has not had an appointment with you yet.",
         feature: "pay",
       },
     ],

@@ -14,7 +14,7 @@ export const treatmentDocumentationEn: TreatmentDocumentationContent = {
       "aesthetics clinic treatment notes",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -132,6 +132,11 @@ export const treatmentDocumentationEn: TreatmentDocumentationContent = {
         question: "Can I mark treatment areas on photos or sketches?",
         answer:
           "You save before-and-after photos directly with the treatment and mark areas on the photos; forms offer sketch fields with a face or body template. There is no separate body chart module.",
+      },
+      {
+        question: "Can I create templates for treatments I do regularly?",
+        answer:
+          "Yes. In a treatment template you define which details a treatment needs: choice, text and number fields, plus a default price and duration. Zone packages group the details for treatment areas, for example for laser hair removal.",
       },
     ],
   },

@@ -15,7 +15,7 @@ export const formsTr: FormsContent = {
       "dijital imza formu",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -114,6 +114,11 @@ export const formsTr: FormsContent = {
         question: "Dijital onam formları hukuken geçerli mi?",
         answer:
           "Elektronik olarak imzalanan onam formları birçok ülkede hukuken kabul görür. Treatflow her formu zaman damgası ve imzayla AB'deki sunucularda güvenle saklar.",
+      },
+      {
+        question: "Formu doldurması için tableti müşteriye verebilir miyim?",
+        answer:
+          "Evet. Müşteri için bir form açtığınızda ekran kilitlenir ve Treatflow'un geri kalanı korunur. Ayrıca her personel için kişisel PIN ve hareketsizlikte otomatik kilit vardır.",
       },
     ],
   },

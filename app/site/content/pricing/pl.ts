@@ -13,7 +13,7 @@ export const pricingPl: PricingPageContent = {
       "program do gabinetu medycyny estetycznej cena",
     ],
   },
-  dates: { modified: "2026-11-05", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   breadcrumb: "Cennik",
   capsule: {
     question: "Ile kosztuje Treatflow?",
@@ -55,6 +55,7 @@ export const pricingPl: PricingPageContent = {
       { label: "Automatyzacje dla klientów", basic: false, booking: true },
       { label: "Kody rabatowe", basic: false, booking: true },
       { label: "Wielojęzyczna strona rezerwacji", basic: false, booking: true },
+      { label: "E-maile do klientów", basic: false, booking: true },
       { label: "Integracje (Kalendarz Google, Zapier, asystenci AI)", basic: false, booking: true },
       { label: "Wsparcie priorytetowe", basic: false, booking: true },
     ],
@@ -98,6 +99,11 @@ export const pricingPl: PricingPageContent = {
         question: "Czy pakiet Booking się opłaca?",
         answer:
           "Tak, jeśli potrzebujesz rezerwacji online, automatycznych przypomnień e-mail i elektronicznego kalendarza wizyt. Z pakietem Booking masz wyraźnie mniej nieodwołanych wizyt i spędzasz mniej czasu przy telefonie.",
+      },
+      {
+        question: "Ile kosztuje newsletter?",
+        answer:
+          "Newsletter to aplikacja, którą możesz dokupić do pakietów Basic i Booking: 9 € miesięcznie za 1000 e-maili, 19 € za 5000 lub 39 € za 15 000, netto. Przez 14 dni testujesz za darmo z 250 e-mailami.",
       },
     ],
   },

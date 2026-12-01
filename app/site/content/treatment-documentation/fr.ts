@@ -15,7 +15,7 @@ export const treatmentDocumentationFr: TreatmentDocumentationContent = {
       "traçabilité des soins médecine esthétique",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -133,6 +133,11 @@ export const treatmentDocumentationFr: TreatmentDocumentationContent = {
         question: "Puis-je marquer les zones traitées sur des photos ou des croquis ?",
         answer:
           "Vous enregistrez les photos avant/après directement avec le soin et marquez les zones sur les photos ; les formulaires proposent des champs croquis avec un modèle de visage ou de corps. Il n'y a pas de module de cartographie corporelle séparé.",
+      },
+      {
+        question: "Puis-je créer des modèles pour les soins récurrents ?",
+        answer:
+          "Oui. Dans un modèle de soin, vous définissez les informations nécessaires : champs de choix, de texte et de nombre, ainsi que le prix et la durée par défaut. Les forfaits de zones regroupent les informations par zone traitée, par exemple pour l’épilation laser.",
       },
     ],
   },

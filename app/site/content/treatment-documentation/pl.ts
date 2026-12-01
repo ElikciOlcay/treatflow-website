@@ -16,7 +16,7 @@ export const treatmentDocumentationPl: TreatmentDocumentationContent = {
       "dokumentacja zabiegów laserowych",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -134,6 +134,11 @@ export const treatmentDocumentationPl: TreatmentDocumentationContent = {
         question: "Czy mogę zaznaczać obszary zabiegowe na zdjęciach lub szkicach?",
         answer:
           "Zdjęcia przed i po zapisujesz bezpośrednio przy zabiegu, a obszary zaznaczasz na zdjęciach; w formularzach dostępne są pola szkicu z szablonem twarzy lub ciała. Nie ma osobnego modułu mapy ciała.",
+      },
+      {
+        question: "Czy mogę tworzyć szablony dla powtarzających się zabiegów?",
+        answer:
+          "Tak. W szablonie zabiegu ustalasz, jakie dane są potrzebne: pola wyboru, tekstowe i liczbowe oraz domyślną cenę i czas. Pakiety stref łączą dane dotyczące obszarów zabiegu, na przykład przy depilacji laserowej.",
       },
     ],
   },

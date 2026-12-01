@@ -14,7 +14,7 @@ export const clientRecordsFr: ClientRecordsContent = {
       "RGPD données clients institut",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "kundenverwaltung",
     webPage: {
@@ -89,6 +89,9 @@ export const clientRecordsFr: ClientRecordsContent = {
       { icon: "search", title: "Recherche rapide", text: "Retrouvez une fiche par nom, téléphone, e-mail ou soin – en quelques secondes.", points: ["Recherche plein texte", "Filtres", "Tri"] },
       { icon: "camera", title: "Photos et historique", text: "Photos avant/après et soins directement dans la fiche, et non dans des dossiers séparés.", points: ["Photos dans la fiche", "Historique des soins", "Notes"] },
       { icon: "users", title: "Toujours avec vous", text: "Accessible via le navigateur sur smartphone, tablette et ordinateur – aucune application supplémentaire à installer.", points: ["Smartphone", "Tablette en cabine", "Ordinateur"] },
+      { icon: "mail", title: "E-mails aux clients", text: "Écrivez directement depuis la fiche client, sans passer par votre messagerie. Inclus dans la formule Booking.", points: ["Délivré, ouvert, cliqué", "Réponses dans la fiche", "Votre propre adresse d’expéditeur"] },
+      { icon: "clock", title: "Historique dans la fiche", text: "Tout ce qui s’est passé jusqu’ici, de la création de la fiche à la dernière vente.", points: ["De la création à la dernière vente", "E-mails et réponses", "En un coup d’œil"] },
+      { icon: "calendar", title: "Aperçu rapide dans l’agenda", text: "Quand vous créez un rendez-vous, l’essentiel sur le client s’affiche juste à côté.", points: ["Téléphone et e-mail en un geste", "Notes et derniers rendez-vous", "Derniers soins avec leurs paramètres"] },
     ],
   },
   faq: {
@@ -123,6 +126,11 @@ export const clientRecordsFr: ClientRecordsContent = {
         question: "Treatflow peut-il envoyer des messages automatiques à mes clients ?",
         answer:
           "Oui. Treatflow intègre l'automatisation des messages. Vous pouvez configurer des rappels de rendez-vous automatiques, des messages d'anniversaire et des messages de suivi après les soins pour renforcer la fidélité de vos clients – sans effort supplémentaire.",
+      },
+      {
+        question: "Puis-je écrire à mes clients directement depuis Treatflow ?",
+        answer:
+          "Oui. La fiche client comporte un onglet « E-mails ». Vous voyez si un e-mail a été délivré, ouvert ou cliqué. Les réponses apparaissent dans la fiche et sont aussi transférées à votre adresse de contact. Comme expéditeur, vous utilisez une adresse Treatflow ou votre propre domaine. La fonction est incluse dans la formule Booking.",
       },
     ],
   },

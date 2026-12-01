@@ -16,7 +16,7 @@ export const formsPl: FormsContent = {
       "podpis elektroniczny salon",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -115,6 +115,11 @@ export const formsPl: FormsContent = {
         question: "Czy zgoda na zabieg podpisana online jest ważna?",
         answer:
           "W większości krajów formularze zgody podpisane elektronicznie są uznawane prawnie. Treatflow przechowuje każdy formularz ze znacznikiem czasu i podpisem, zgodnie z RODO, w UE.",
+      },
+      {
+        question: "Czy mogę dać klientowi tablet do wypełnienia formularza?",
+        answer:
+          "Tak. Gdy otwierasz formularz dla klienta, ekran się blokuje, a reszta Treatflow pozostaje chroniona. Do tego każdy pracownik ma własny PIN, a przy bezczynności włącza się automatyczna blokada.",
       },
     ],
   },

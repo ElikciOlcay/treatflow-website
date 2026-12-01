@@ -15,7 +15,7 @@ export const onlineBookingTr: OnlineBookingContent = {
       "bekleme listesi salon",
     ],
   },
-  dates: { modified: "2026-10-02", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "online-buchungen",
     webPage: {
@@ -86,6 +86,8 @@ export const onlineBookingTr: OnlineBookingContent = {
       { icon: "ticket", title: "İndirim kodları", text: "Yeni müşterilere ve kampanyalara özel kodlar – doğrudan online randevuda kullanılır.", points: ["Yeni müşteri ve kampanyalar", "Randevu sırasında kullanılır", "Kullanım istatistikleri"] },
       { icon: "bell", title: "Hatırlatmalar", text: "Randevudan önce e-posta hatırlatması. Müşteriler zamanında iptal edebilir, saat başka bir müşteriye açılır.", points: ["E-posta hatırlatmaları", "Esnek zamanlama", "Daha az gelmeyen müşteri"] },
       { icon: "calendar", title: "Esnek planlama", text: "Çalışma saatleri, hizmet süreleri, molalar ve izinler – yalnızca gerçekten müsait saatler gösterilir.", points: ["Çalışma saatleri", "Molalar ve izinler", "Çakışan randevu yok"] },
+      { icon: "layout", title: "Size özel onay sayfası", text: "Randevudan sonra müşteriler, aldıkları hizmete uygun videoları, notları ve bağlantıları görür.", points: ["Video, metin ve bağlantı butonları", "Hizmete veya kategoriye göre", "Her hizmet için önizleme"] },
+      { icon: "percent", title: "Kampanyalar ve başlangıç fiyatları", text: "Kampanyalar randevu sayfasının en üstünde yer alır; esnek hizmetlerde başlangıç fiyatı gösterilir.", points: ["Rozet, kampanya fiyatı ve geri sayım", "Esnek hizmetler için başlangıç fiyatı", "Kategorilere doğrudan bağlantı"] },
     ],
   },
   faq: {
@@ -125,6 +127,17 @@ export const onlineBookingTr: OnlineBookingContent = {
         question: "Müşteriler online randevu sırasında doğrudan ödeme yapabilir mi?",
         answer:
           "Evet. Treatflow Pay ile müşteriler randevu alırken kapora veya tam tutarı öder. Bunu hizmet bazında belirlersiniz. Ücret işlem başına %2,69'dur.",
+        feature: "pay",
+      },
+      {
+        question: "Randevuları Google Analytics veya Google Ads ile ölçebilir miyim?",
+        answer:
+          "Evet. Randevu sayfanızda Google Tag Manager üzerinden, isteğe bağlı olarak GA4 ve Google Ads dönüşümüyle izleme kurabilirsiniz. Sayfa görüntüleme, seçilen hizmet, başlatılan ve tamamlanan randevu ölçülür. Etiketler yalnızca çerez onayından sonra yüklenir; müşteri adı, e-posta adresi veya anamnez verisi içermez.",
+      },
+      {
+        question: "Yalnızca yeni müşterilerden ön ödeme isteyebilir miyim?",
+        answer:
+          "Evet. Her hizmet için yeni müşterilerin online randevuda ön ödeme veya tam ödeme yapmasını zorunlu kılabilirsiniz; mevcut müşteriler online ödeme yapmadan randevu alsa bile. Daha önce sizde randevusu olmayan herkes yeni müşteri sayılır.",
         feature: "pay",
       },
     ],

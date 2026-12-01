@@ -18,7 +18,7 @@ export const appointmentCalendarPl: AppointmentCalendarContent = {
       "kalendarz wizyt przeciągnij i upuść",
     ],
   },
-  dates: { modified: "2026-11-09", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "terminkalender",
     webPage: {
@@ -109,6 +109,9 @@ export const appointmentCalendarPl: AppointmentCalendarContent = {
       { icon: "bell", title: "Automatyczne przypomnienia", text: "Przypomnienie e-mail przed każdą wizytą. Mniej nieodwołanych wizyt i mniej obdzwaniania klientów.", points: ["Przypomnienia e-mail", "Elastyczny termin wysyłki", "Link do odwołania wizyty"] },
       { icon: "calendar", title: "Rezerwacje online", text: "Rezerwacje trafiają prosto do kalendarza. Bez podwójnych rezerwacji, z automatycznym potwierdzeniem.", points: ["Własny link do rezerwacji", "Od razu w kalendarzu", "Bez prowizji"] },
       { icon: "clock", title: "Mniej pracy administracyjnej", text: "Mniej telefonów, prostsza organizacja – więcej czasu na zabiegi, a mniej na układanie grafiku.", points: ["Mniej telefonów", "Przejrzyste terminy", "Szybki podgląd"] },
+      { icon: "refresh", title: "Wizyty cykliczne i blokady", text: "Dodawaj powtarzające się wizyty za jednym razem i blokuj czas na przerwy lub nieobecności.", points: ["Seria z odstępem i liczbą wizyt", "Podgląd przed zapisaniem", "Blokady dla pracownika"] },
+      { icon: "clock", title: "Dokładna siatka czasu", text: "Planuj co 5 lub 10 minut i zobacz, gdzie kończy się zabieg, a zaczyna bufor.", points: ["Co 5 lub 10 minut", "Widoczny czas buforowy", "Ukryj dni zamknięte"] },
+      { icon: "calendar-clock", title: "Usługi w wybrane dni pracy", text: "Ustal dla każdego dnia pracy, jakie usługi ktoś wykonuje – rezerwacja online to uwzględni.", points: ["Wszystkie lub tylko wybrane", "Kategorie lub pojedyncze usługi", "Działa też w rezerwacji online"] },
     ],
   },
   faq: {

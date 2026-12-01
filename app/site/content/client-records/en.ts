@@ -14,7 +14,7 @@ export const clientRecordsEn: ClientRecordsContent = {
       "GDPR client data salon",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "kundenverwaltung",
     webPage: {
@@ -89,6 +89,9 @@ export const clientRecordsEn: ClientRecordsContent = {
       { icon: "search", title: "Fast search", text: "Find profiles by name, phone, email or treatment – in seconds.", points: ["Full-text search", "Filters", "Sorting"] },
       { icon: "camera", title: "Photos & history", text: "Before-and-after photos and treatments right in the profile, not in separate folders.", points: ["Photos in the profile", "Treatment history", "Notes"] },
       { icon: "users", title: "Always with you", text: "Web-based on smartphone, tablet and desktop – no extra app to install.", points: ["Smartphone", "Tablet in the treatment room", "Desktop"] },
+      { icon: "mail", title: "Emails to clients", text: "Write straight from the client profile – no detour via your mail app. Included in the Booking plan.", points: ["Delivered, opened, clicked", "Replies in the profile", "Your own sender address"] },
+      { icon: "clock", title: "Activity timeline", text: "Everything that has happened so far – from creating the profile to the latest sale.", points: ["From first entry to latest sale", "Emails and replies", "At a glance"] },
+      { icon: "calendar", title: "Quick view in the calendar", text: "When you create an appointment, the key client details sit right beside it.", points: ["Tap-to-call phone and email", "Notes and recent appointments", "Latest treatments with settings"] },
     ],
   },
   faq: {
@@ -123,6 +126,11 @@ export const clientRecordsEn: ClientRecordsContent = {
         question: "Can Treatflow send automatic messages to my clients?",
         answer:
           "Yes. Treatflow includes built-in message automation. You can set up automatic appointment reminders, birthday messages and follow-up messages after treatments to strengthen client loyalty – with no extra effort.",
+      },
+      {
+        question: "Can I email clients directly from Treatflow?",
+        answer:
+          "Yes. The client profile has an “Emails” tab. You see whether an email was delivered, opened or clicked. Replies appear in the profile and are also forwarded to your contact address. As sender you use a Treatflow address or your own domain. The feature is included in the Booking plan.",
       },
     ],
   },

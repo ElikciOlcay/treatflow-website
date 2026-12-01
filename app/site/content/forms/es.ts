@@ -14,7 +14,7 @@ export const formsEs: FormsContent = {
       "firma digital consentimiento",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -113,6 +113,11 @@ export const formsEs: FormsContent = {
         question: "¿Tienen validez legal los consentimientos firmados en digital?",
         answer:
           "En la mayoría de los países, los consentimientos firmados electrónicamente están reconocidos legalmente. Treatflow guarda cada formulario con su firma, fecha y hora en la UE, conforme al RGPD.",
+      },
+      {
+        question: "¿Puedo dejarle la tablet al cliente para que rellene un formulario?",
+        answer:
+          "Sí. Al abrir un formulario para un cliente, la pantalla se bloquea y el resto de Treatflow queda protegido. Además, cada empleado tiene su propio PIN y hay bloqueo automático por inactividad.",
       },
     ],
   },

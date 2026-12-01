@@ -15,7 +15,7 @@ export const onlineBookingNl: OnlineBookingContent = {
       "aanbetaling online boeken",
     ],
   },
-  dates: { modified: "2026-10-02", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "online-buchungen",
     webPage: {
@@ -86,6 +86,8 @@ export const onlineBookingNl: OnlineBookingContent = {
       { icon: "ticket", title: "Kortingscodes", text: "Codes voor nieuwe klanten en acties – direct te gebruiken bij het online boeken.", points: ["Nieuwe klanten & acties", "Verzilveren bij het boeken", "Zien hoe vaak ze gebruikt worden"] },
       { icon: "bell", title: "Herinneringen", text: "Een herinnering per e-mail vóór de afspraak. Klanten kunnen op tijd annuleren en de plek komt weer vrij.", points: ["Herinneringen per e-mail", "Tijdstip naar keuze", "Minder no-shows"] },
       { icon: "calendar", title: "Flexibele planning", text: "Werktijden, behandelduur, pauzes en vakanties – klanten zien alleen tijden waarop je echt kunt.", points: ["Werktijden", "Pauzes & vakanties", "Geen dubbele boekingen"] },
+      { icon: "layout", title: "Eigen bevestigingspagina", text: "Na het boeken zien klanten de juiste video's, tips en links bij de geboekte behandeling.", points: ["Video, tekst en linkknoppen", "Per behandeling of categorie", "Voorbeeld per behandeling"] },
+      { icon: "percent", title: "Aanbiedingen & vanafprijzen", text: "Acties staan bovenaan je boekingspagina en flexibele behandelingen tonen een vanafprijs.", points: ["Badge, actieprijs en aftelklok", "Vanafprijzen voor flexibele behandelingen", "Directe links naar categorieën"] },
     ],
   },
   faq: {
@@ -125,6 +127,17 @@ export const onlineBookingNl: OnlineBookingContent = {
         question: "Kunnen klanten direct betalen bij het online boeken?",
         answer:
           "Ja. Met Treatflow Pay betalen klanten bij het boeken een aanbetaling of het hele bedrag. Dat stel je per behandeling in. De kosten zijn 2,69% per transactie.",
+        feature: "pay",
+      },
+      {
+        question: "Kan ik boekingen meten met Google Analytics of Google Ads?",
+        answer:
+          "Ja. Op je boekingspagina stel je tracking in via Google Tag Manager, optioneel met GA4 en Google Ads-conversies. Gemeten worden paginaweergave, gekozen behandeling, gestarte en afgeronde boeking. De tags laden pas na cookietoestemming en bevatten geen klantnamen, e-mailadressen of intakegegevens.",
+      },
+      {
+        question: "Kan ik alleen van nieuwe klanten een aanbetaling vragen?",
+        answer:
+          "Ja. Per behandeling stel je in dat nieuwe klanten bij het online boeken een aanbetaling of het volledige bedrag betalen – ook als bestaande klanten zonder online betaling boeken. Een nieuwe klant is iemand die nog geen afspraak bij je heeft gehad.",
         feature: "pay",
       },
     ],

@@ -14,7 +14,7 @@ export const treatmentDocumentationEs: TreatmentDocumentationContent = {
       "historia clínica estética digital",
     ],
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -132,6 +132,11 @@ export const treatmentDocumentationEs: TreatmentDocumentationContent = {
         question: "¿Puedo marcar zonas de tratamiento en fotos o bocetos?",
         answer:
           "Las fotos de antes y después se guardan directamente con el tratamiento y las zonas se marcan sobre las fotos; en los formularios hay campos de boceto con plantilla de rostro o cuerpo. No existe un módulo independiente de mapa corporal.",
+      },
+      {
+        question: "¿Puedo crear plantillas para tratamientos habituales?",
+        answer:
+          "Sí. En una plantilla de tratamiento defines qué datos necesita: campos de selección, texto y número, además del precio y la duración por defecto. Los paquetes de zonas agrupan los datos de las zonas tratadas, por ejemplo en depilación láser.",
       },
     ],
   },

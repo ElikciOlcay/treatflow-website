@@ -15,7 +15,7 @@ export const onlineBookingFr: OnlineBookingContent = {
       "acompte réservation en ligne",
     ],
   },
-  dates: { modified: "2026-10-02", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "online-buchungen",
     webPage: {
@@ -86,6 +86,8 @@ export const onlineBookingFr: OnlineBookingContent = {
       { icon: "ticket", title: "Codes promo", text: "Des codes pour les nouveaux clients et vos campagnes – utilisés directement lors de la réservation en ligne.", points: ["Nouveaux clients et promotions", "Utilisés à la réservation", "Statistiques d'utilisation"] },
       { icon: "bell", title: "Rappels", text: "Des rappels par e-mail avant le rendez-vous. Vos clients peuvent annuler à temps et le créneau redevient disponible.", points: ["Rappels par e-mail", "Moment d'envoi au choix", "Moins de rendez-vous non honorés"] },
       { icon: "calendar", title: "Planification flexible", text: "Horaires de travail, durées des soins, pauses et congés – seules les disponibilités réelles sont proposées.", points: ["Horaires de travail", "Pauses et congés", "Aucune double réservation"] },
+      { icon: "layout", title: "Votre page de confirmation", text: "Après la réservation, vos clients voient les vidéos, conseils et liens adaptés à la prestation choisie.", points: ["Vidéo, texte et boutons de lien", "Par prestation ou catégorie", "Aperçu pour chaque prestation"] },
+      { icon: "percent", title: "Offres et prix « à partir de »", text: "Les promotions s’affichent en haut de votre page de réservation et les prestations variables indiquent un prix « à partir de ».", points: ["Badge, prix promotionnel et compte à rebours", "Prix « à partir de » pour les prestations variables", "Liens directs vers les catégories"] },
     ],
   },
   faq: {
@@ -125,6 +127,17 @@ export const onlineBookingFr: OnlineBookingContent = {
         question: "Mes clients peuvent-ils payer directement lors de la réservation en ligne ?",
         answer:
           "Oui. Avec Treatflow Pay, vos clients règlent un acompte ou le montant total au moment de la réservation. Vous le définissez pour chaque prestation. Les frais s'élèvent à 2,69 % par transaction.",
+        feature: "pay",
+      },
+      {
+        question: "Puis-je mesurer les réservations avec Google Analytics ou Google Ads ?",
+        answer:
+          "Oui. Sur votre page de réservation, vous pouvez activer le suivi via Google Tag Manager, avec en option GA4 et les conversions Google Ads. Sont mesurés : l’affichage de la page, la prestation choisie, les réservations commencées et terminées. Les balises ne se chargent qu’après le consentement aux cookies et ne contiennent ni nom de client, ni adresse e-mail, ni donnée de questionnaire.",
+      },
+      {
+        question: "Puis-je demander un acompte uniquement aux nouveaux clients ?",
+        answer:
+          "Oui. Pour chaque prestation, vous pouvez exiger que les nouveaux clients versent un acompte ou la totalité lors de la réservation en ligne, même si vos clients habituels réservent sans paiement en ligne. Est considéré comme nouveau client toute personne qui n’a encore jamais eu de rendez-vous chez vous.",
         feature: "pay",
       },
     ],

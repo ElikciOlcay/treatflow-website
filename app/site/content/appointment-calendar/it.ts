@@ -18,7 +18,7 @@ export const appointmentCalendarIt: AppointmentCalendarContent = {
       "agenda appuntamenti drag & drop",
     ],
   },
-  dates: { modified: "2026-11-09", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "terminkalender",
     webPage: {
@@ -109,6 +109,9 @@ export const appointmentCalendarIt: AppointmentCalendarContent = {
       { icon: "bell", title: "Promemoria automatici", text: "Promemoria via email prima di ogni appuntamento. Meno no-show, meno telefonate di conferma.", points: ["Promemoria via email", "Orari personalizzabili", "Link per disdire"] },
       { icon: "calendar", title: "Prenotazioni online", text: "Le prenotazioni arrivano direttamente in agenda. Nessuna doppia prenotazione, conferma automatica.", points: ["Link di prenotazione personale", "Subito in agenda", "Nessuna commissione"] },
       { icon: "clock", title: "Meno lavoro amministrativo", text: "Meno telefonate, processi più chiari: più tempo per i trattamenti, meno per l'agenda.", points: ["Meno telefonate", "Fasce orarie chiare", "Panoramica immediata"] },
+      { icon: "refresh", title: "Appuntamenti ricorrenti e blocchi", text: "Crea appuntamenti ricorrenti in un solo passaggio e blocca gli orari per pause o assenze.", points: ["Serie con intervallo e numero", "Anteprima prima di salvare", "Blocchi per collaboratore"] },
+      { icon: "clock", title: "Griglia oraria fine", text: "Pianifica a intervalli di 5 o 10 minuti e vedi dove finisce il trattamento e inizia il tempo cuscinetto.", points: ["Intervalli di 5 o 10 minuti", "Tempo cuscinetto visibile", "Nascondi i giorni di chiusura"] },
+      { icon: "calendar-clock", title: "Trattamenti per giorno di lavoro", text: "Stabilisci per ogni giorno quali trattamenti offre ciascuno: la prenotazione online si adegua.", points: ["Tutti o solo alcuni", "Categorie o singoli trattamenti", "Vale anche per la prenotazione online"] },
     ],
   },
   faq: {

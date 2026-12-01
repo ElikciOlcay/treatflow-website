@@ -14,7 +14,7 @@ export const formsEn: FormsContent = {
       "consent form templates salon",
     ],
   },
-  dates: { modified: "2026-11-11", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "formulare",
     webPage: {
@@ -113,6 +113,11 @@ export const formsEn: FormsContent = {
         question: "Are digital consent forms legally valid?",
         answer:
           "In most countries, consent forms signed electronically are legally recognised. Treatflow stores every form with a timestamp and signature, GDPR-compliantly in the EU.",
+      },
+      {
+        question: "Can I hand the tablet to a client to fill in a form?",
+        answer:
+          "Yes. When you open a form for a client, the screen locks and the rest of Treatflow stays protected. There is also a personal PIN for each staff member and an automatic lock when the device is inactive.",
       },
     ],
   },

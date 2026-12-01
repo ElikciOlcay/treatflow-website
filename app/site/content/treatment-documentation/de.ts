@@ -26,7 +26,7 @@ export const treatmentDocumentationDe: TreatmentDocumentationContent = {
       image: { url: "/images/mockups/ai-doc.png", alt: "Treatflow Behandlungsdokumentation" },
     },
   },
-  dates: { modified: "2026-08-18", published: "2024-06-01" },
+  dates: { modified: "2026-12-01", published: "2024-06-01" },
   schema: {
     id: "behandlungsdokumentation",
     webPage: {
@@ -157,6 +157,11 @@ export const treatmentDocumentationDe: TreatmentDocumentationContent = {
         question: "Kann ich Behandlungszonen auf Fotos oder Skizzen markieren?",
         answer:
           "Vorher-Nachher-Fotos speicherst du direkt zur Behandlung. Zonen markierst du auf den Fotos; in Formularen gibt es Skizzenfelder mit Gesicht- oder Körpervorlage. Es gibt kein separates Bodychart-Modul.",
+      },
+      {
+        question: "Kann ich Vorlagen für wiederkehrende Behandlungen anlegen?",
+        answer:
+          "Ja. In einer Behandlungsvorlage legst du fest, welche Angaben eine Behandlung braucht: Auswahl-, Text- und Zahlenfelder, dazu Standardpreis und Standarddauer. Zonenpakete fassen Angaben zu Behandlungszonen zusammen, zum Beispiel für die Laser-Haarentfernung.",
       },
     ],
   },
