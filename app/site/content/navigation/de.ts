@@ -21,6 +21,7 @@ export const navigationDe: NavigationContent = {
         { href: { page: "forms" }, label: "Formulare", desc: "Digitale Anamnese und Einwilligungen", icon: "clipboard-check", color: "text-orange-600 bg-orange-100" },
         { href: { page: "treatment-documentation" }, label: "Dokumentation", desc: "Behandlungen digital festhalten", icon: "file-text", color: "text-blue-600 bg-blue-100" },
         { href: { page: "nisv-documentation" }, label: "NiSV-Dokumentation", desc: "Konform dokumentieren", icon: "shield", color: "text-teal-600 bg-teal-100", feature: "nisv" },
+        { href: { page: "newsletter" }, label: "Newsletter", desc: "Vorlagen, Gruppen, Auswertung", icon: "mail", color: "text-fuchsia-600 bg-fuchsia-100" },
       ],
     },
     {

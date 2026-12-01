@@ -169,6 +169,17 @@ export const featuresDe: FeaturesOverviewContent = {
         highlights: ["Visueller Builder", "E-Mail & WhatsApp", "Stoppt bei neuer Buchung"],
       },
       {
+        href: { page: "newsletter" },
+        icon: "mail",
+        title: "Newsletter",
+        description:
+          "Newsletter aus über 30 Vorlagen an Kundengruppen senden – sofort, geplant oder automatisch. Mit Öffnungen, Klicks, Buchungen und Umsatz je Newsletter.",
+        color: "text-fuchsia-600",
+        bg: "bg-fuchsia-50",
+        border: "border-fuchsia-200 hover:border-fuchsia-400",
+        highlights: ["Über 30 Vorlagen", "Geplant & automatisch", "Auswertung bis zur Buchung"],
+      },
+      {
         href: { page: "nisv-documentation" },
         icon: "shield",
         title: "NiSV-Dokumentation",

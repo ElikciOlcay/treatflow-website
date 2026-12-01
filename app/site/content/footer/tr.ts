@@ -22,6 +22,7 @@ export const footerTr: FooterContent = {
             { href: { page: "treatment-documentation" }, label: "İşlem kayıtları" },
             { href: { page: "messaging" }, label: "Hatırlatmalar" },
             { href: { page: "customer-workflows" }, label: "Müşteri otomasyonları" },
+            { href: { page: "newsletter" }, label: "E-bülten" },
             { href: { page: "integrations" }, label: "Entegrasyonlar" },
           ],
         },

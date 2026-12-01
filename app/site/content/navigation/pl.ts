@@ -24,6 +24,7 @@ export const navigationPl: NavigationContent = {
         { href: { page: "client-records" }, label: "Kartoteka klientów", desc: "Profile klientów i historia zabiegów", icon: "users", color: "text-emerald-600 bg-emerald-100" },
         { href: { page: "forms" }, label: "Formularze", desc: "Karta wywiadu i zgody online", icon: "clipboard-check", color: "text-orange-600 bg-orange-100" },
         { href: { page: "treatment-documentation" }, label: "Dokumentacja", desc: "Zdjęcia, parametry i notatki", icon: "file-text", color: "text-blue-600 bg-blue-100" },
+        { href: { page: "newsletter" }, label: "Newsletter", desc: "Szablony, grupy, wyniki", icon: "mail", color: "text-fuchsia-600 bg-fuchsia-100" },
       ],
     },
     {

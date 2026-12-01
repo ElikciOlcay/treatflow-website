@@ -137,7 +137,7 @@ export default function FeaturePage({
         steps={filterByFeature(content.howItWorks.steps, market)}
       />
 
-      {Demo && (
+      {Demo && hero.image && (
         <FeatureScreenshot
           eyebrow={screenshotEyebrow[market] ?? screenshotEyebrow.en}
           image={hero.image}

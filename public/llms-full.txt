@@ -38,6 +38,7 @@ Beauty salons and beauty institutes, aesthetic clinics and aesthetic medicine pr
 - Treatment records: parameters, products, before-and-after photos, voice dictation with optional AI refinement
 - Email reminders and confirmations
 - Client workflows: multi-step automations (aftercare, rebooking, win-back)
+- Newsletter (app, from €9/month for 1,000 emails): 30+ templates, recipient groups, send now/scheduled/automatic, results by opens, clicks, bookings and revenue
 - Shop: retail products and stock
 - Team: staff and roles, team notes and tasks, statistics
 - Integrations: Google Calendar, Zapier, AI assistants (e.g. Claude, ChatGPT via MCP)
@@ -92,6 +93,7 @@ Beauty salons and beauty institutes, aesthetic clinics and aesthetic medicine pr
 - [NiSV-Dokumentation](https://www.treatflow.io/nisv-dokumentation): NiSV-konform dokumentieren
 - [Treatflow Pay](https://www.treatflow.io/treatflow-pay): Anzahlung bei Online-Buchung
 - [Kunden-Workflows](https://www.treatflow.io/kunden-workflows): mehrstufige Automationen
+- [Newsletter](https://www.treatflow.io/newsletter): Vorlagen, Empfängergruppen, Auswertung
 - [Funktionen live testen](https://www.treatflow.io/funktionen-live-testen): Live-Demo ohne Anmeldung
 - [Software-Vergleich](https://www.treatflow.io/kosmetikstudio-software-vergleich): Anbieter im Vergleich
 
@@ -101,6 +103,7 @@ Beauty salons and beauty institutes, aesthetic clinics and aesthetic medicine pr
 - [Features](https://www.treatflow.io/en/features): all features
 - [Treatflow Pay](https://www.treatflow.io/en/treatflow-pay): deposits at online booking
 - [Client workflows](https://www.treatflow.io/en/client-workflows): multi-step automations
+- [Newsletter](https://www.treatflow.io/en/newsletter): templates, recipient groups, results
 - [Try features live](https://www.treatflow.io/en/try-features): live demo, no sign-up
 - [Software comparison](https://www.treatflow.io/en/software-comparison): options compared
 
@@ -110,6 +113,7 @@ Beauty salons and beauty institutes, aesthetic clinics and aesthetic medicine pr
 - [Functies](https://www.treatflow.io/nl/functies): alle functies
 - [Treatflow Pay](https://www.treatflow.io/nl/treatflow-pay): aanbetaling bij online boeken
 - [Klantworkflows](https://www.treatflow.io/nl/klantworkflows): automatische nazorg
+- [Nieuwsbrief](https://www.treatflow.io/nl/nieuwsbrief): sjablonen, ontvangersgroepen, resultaten
 - [Functies live uitproberen](https://www.treatflow.io/nl/functies-live-testen): live demo zonder account
 - [Salonsoftware vergelijken](https://www.treatflow.io/nl/salonsoftware-vergelijken): vergelijking
 
@@ -119,6 +123,7 @@ Beauty salons and beauty institutes, aesthetic clinics and aesthetic medicine pr
 - [Funzioni](https://www.treatflow.io/it/funzioni): tutte le funzioni
 - [Treatflow Pay](https://www.treatflow.io/it/treatflow-pay): acconto alla prenotazione online
 - [Flussi clienti](https://www.treatflow.io/it/flussi-clienti): automazioni in più passaggi
+- [Newsletter](https://www.treatflow.io/it/newsletter): modelli, gruppi di destinatari, risultati
 - [Prova le funzioni dal vivo](https://www.treatflow.io/it/prova-funzioni-dal-vivo): demo dal vivo senza registrazione
 - [Confronto gestionali](https://www.treatflow.io/it/confronto-software): confronto
 
@@ -128,6 +133,7 @@ Beauty salons and beauty institutes, aesthetic clinics and aesthetic medicine pr
 - [Funkcje](https://www.treatflow.io/pl/funkcje): wszystkie funkcje
 - [Treatflow Pay](https://www.treatflow.io/pl/treatflow-pay): zaliczka przy rezerwacji online
 - [Automatyzacje dla klientów](https://www.treatflow.io/pl/automatyzacje-dla-klientow): automatyzacje wieloetapowe
+- [Newsletter](https://www.treatflow.io/pl/newsletter): szablony, grupy odbiorców, wyniki
 - [Wypróbuj funkcje na żywo](https://www.treatflow.io/pl/wyprobuj-funkcje): demo bez rejestracji
 - [Porównanie programów](https://www.treatflow.io/pl/porownanie-programow): porównanie
 
@@ -137,6 +143,7 @@ Beauty salons and beauty institutes, aesthetic clinics and aesthetic medicine pr
 - [Funciones](https://www.treatflow.io/es/funciones): todas las funciones
 - [Treatflow Pay](https://www.treatflow.io/es/treatflow-pay): señal al reservar online
 - [Flujos de clientes](https://www.treatflow.io/es/flujos-clientes): automatizaciones paso a paso
+- [Newsletter](https://www.treatflow.io/es/newsletter): plantillas, grupos de destinatarios, resultados
 - [Prueba las funciones en directo](https://www.treatflow.io/es/probar-funciones): demo sin registro
 - [Comparativa de software](https://www.treatflow.io/es/comparativa-software): comparativa
 
@@ -146,6 +153,7 @@ Beauty salons and beauty institutes, aesthetic clinics and aesthetic medicine pr
 - [Fonctionnalités](https://www.treatflow.io/fr/fonctionnalites): toutes les fonctionnalités
 - [Treatflow Pay](https://www.treatflow.io/fr/treatflow-pay): acompte à la réservation en ligne
 - [Parcours clients](https://www.treatflow.io/fr/parcours-clients): automatisations en plusieurs étapes
+- [Newsletter](https://www.treatflow.io/fr/newsletter): modèles, groupes de destinataires, résultats
 - [Tester les fonctionnalités en direct](https://www.treatflow.io/fr/tester-les-fonctionnalites): démo sans inscription
 - [Comparatif de logiciels](https://www.treatflow.io/fr/comparatif-logiciels): comparatif
 
@@ -156,6 +164,7 @@ Beauty salons and beauty institutes, aesthetic clinics and aesthetic medicine pr
 - [Online randevu sistemi](https://www.treatflow.io/tr/online-randevu-sistemi): komisyonsuz online randevu
 - [Müşteri takip programı](https://www.treatflow.io/tr/musteri-takip-programi): müşteri kartı ve işlem geçmişi
 - [Müşteri otomasyonları](https://www.treatflow.io/tr/musteri-otomasyonlari): çok adımlı otomasyonlar
+- [E-bülten](https://www.treatflow.io/tr/newsletter): şablonlar, alıcı grupları, raporlar
 - [Özellikleri canlı deneyin](https://www.treatflow.io/tr/canli-demo): kayıt olmadan canlı demo
 - [Güzellik merkezi programı](https://www.treatflow.io/tr/guzellik-merkezi-programi): güzellik merkezleri için
 

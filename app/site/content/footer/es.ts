@@ -24,6 +24,7 @@ export const footerEs: FooterContent = {
             { href: { page: "treatment-documentation" }, label: "Documentación" },
             { href: { page: "messaging" }, label: "Recordatorios" },
             { href: { page: "customer-workflows" }, label: "Flujos de clientes" },
+            { href: { page: "newsletter" }, label: "Newsletter" },
             { href: { page: "integrations" }, label: "Integraciones" },
           ],
         },
