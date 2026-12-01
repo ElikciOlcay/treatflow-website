@@ -221,6 +221,12 @@ export function GET(request: Request) {
                 url: "https://www.treatflow.io/kunden-workflows",
             },
             {
+                key: "newsletter",
+                name: "Newsletter",
+                description: "Newsletter an Kunden aus über 30 Vorlagen mit eigenem Logo und eigenen Farben: Empfängergruppen, Versand sofort, geplant oder automatisch (Geburtstag, Willkommen, lange nicht da), Betreff-Test und Auswertung nach Öffnungen, Klicks, Buchungen und Umsatz. App zu Basic und Booking, ab 9 €/Monat für 1.000 E-Mails, 14 Tage kostenlos.",
+                url: "https://www.treatflow.io/newsletter",
+            },
+            {
                 key: "kasse",
                 name: "Kassensystem",
                 description: "TSE-konforme Kasse (KassenSichV, DE) und RKSV-Registrierkasse (AT) über Fiskaly. Kassieren aus dem Termin, Bar/Karte/Gutschein/Überweisung, fiskalkonforme Belege mit Signatur-QR, Gutscheinverwaltung, Storno, Tagesabschluss/Kassensturz und DSFinV-K-/DEP7-Export. Add-on zum Booking-Plan.",

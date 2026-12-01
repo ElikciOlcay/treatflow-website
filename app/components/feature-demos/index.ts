@@ -10,6 +10,7 @@ import OnlineBookingDemo from './OnlineBookingDemo';
 import ClientRecordsDemo from './ClientRecordsDemo';
 import TreatmentDocumentationDemo from './TreatmentDocumentationDemo';
 import ShiftPlannerDemo from './ShiftPlannerDemo';
+import NewsletterDemo from './NewsletterDemo';
 
 /**
  * Animierte Hero-Szene je Funktionsseite (alle Sprachen). Seiten ohne Eintrag zeigen weiter das Hero-Bild.
@@ -25,6 +26,7 @@ export const featureDemos: Partial<Record<SitePageKey, ComponentType<FeatureDemo
     'client-records': ClientRecordsDemo,
     'treatment-documentation': TreatmentDocumentationDemo,
     'shift-planner': ShiftPlannerDemo,
+    newsletter: NewsletterDemo,
 };
 
 /** Überschrift über dem Screenshot, wenn der Hero eine Szene zeigt. */

@@ -47,6 +47,7 @@ const SITE_PAGES = {
   "treatment-documentation": { seo: "treatment-documentation" },
   messaging: { seo: "messaging" },
   "customer-workflows": { seo: "customer-workflows" },
+  newsletter: { seo: "newsletter" },
   integrations: { seo: "integrations" },
   shop: { seo: "shop" },
   "studio-website": { seo: "studio-website" },

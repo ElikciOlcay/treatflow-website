@@ -22,6 +22,7 @@ Son güncelleme: 2026-11-05. Dil: Türkçe. Bu dosya Türkçe web sitesini (http
 - [İşlem kayıtları](https://www.treatflow.io/tr/treatment-documentation): her işlem için notlar, parametreler ve öncesi-sonrası fotoğraflar, sesli not dahil
 - [Hatırlatmalar](https://www.treatflow.io/tr/messaging): randevuya gelmeyen müşteri sayısını azaltan otomatik e-posta hatırlatmaları
 - [Müşteri otomasyonları](https://www.treatflow.io/tr/musteri-otomasyonlari): bakım takibi, tekrar randevu ve kayıp müşterileri geri kazanmak için çok adımlı otomatik akışlar
+- [E-bülten](https://www.treatflow.io/tr/newsletter): 30'dan fazla şablonla müşteri gruplarına e-bülten; hemen, planlı veya otomatik gönderim; açılma, tıklama, randevu ve ciro raporları; Basic ve Booking için uygulama, 1.000 e-posta için ayda 9 €, 14 gün ücretsiz
 - [Mağaza](https://www.treatflow.io/tr/shop): ürün satışı ve stok yönetimi
 - [Entegrasyonlar](https://www.treatflow.io/tr/integrations): Google Takvim, Zapier ve yapay zekâ asistanları
 - [Salon web sitesi](https://www.treatflow.io/tr/studio-website): işletmenize özel, mobil uyumlu ve randevuya odaklı web sitesi

@@ -134,6 +134,17 @@ export const featuresPl: FeaturesOverviewContent = {
         highlights: ["Edytor wizualny", "Automatyczne e-maile", "Zatrzymuje się po nowej rezerwacji"],
       },
       {
+        href: { page: "newsletter" },
+        icon: "mail",
+        title: "Newsletter",
+        description:
+          "Wysyłaj newslettery z ponad 30 szablonów do grup klientów – od razu, w zaplanowanym terminie lub automatycznie. Z otwarciami, kliknięciami, rezerwacjami i przychodem.",
+        color: "text-fuchsia-600",
+        bg: "bg-fuchsia-50",
+        border: "border-fuchsia-200 hover:border-fuchsia-400",
+        highlights: ["Ponad 30 szablonów", "Zaplanowane i automatyczne", "Wyniki aż do rezerwacji"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Sprzedaż produktów i magazyn",

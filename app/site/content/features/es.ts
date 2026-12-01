@@ -134,6 +134,17 @@ export const featuresEs: FeaturesOverviewContent = {
         highlights: ["Editor visual", "Emails automáticos", "Se detiene si hay nueva reserva"],
       },
       {
+        href: { page: "newsletter" },
+        icon: "mail",
+        title: "Newsletter",
+        description:
+          "Envía newsletters con más de 30 plantillas a grupos de clientes: al momento, programadas o automáticas. Con aperturas, clics, reservas e ingresos de cada una.",
+        color: "text-fuchsia-600",
+        bg: "bg-fuchsia-50",
+        border: "border-fuchsia-200 hover:border-fuchsia-400",
+        highlights: ["Más de 30 plantillas", "Programada y automática", "Resultados hasta la reserva"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Venta de productos e inventario",

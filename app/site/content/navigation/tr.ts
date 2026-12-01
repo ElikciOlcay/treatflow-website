@@ -24,6 +24,7 @@ export const navigationTr: NavigationContent = {
         { href: { page: "client-records" }, label: "Müşteri takibi", desc: "Müşteri kartı ve işlem geçmişi", icon: "users", color: "text-emerald-600 bg-emerald-100" },
         { href: { page: "forms" }, label: "Onam formları", desc: "Dijital anamnez ve onam formları", icon: "clipboard-check", color: "text-orange-600 bg-orange-100" },
         { href: { page: "treatment-documentation" }, label: "İşlem kayıtları", desc: "Her işlemi dijital kayıt altına alın", icon: "file-text", color: "text-blue-600 bg-blue-100" },
+        { href: { page: "newsletter" }, label: "E-bülten", desc: "Şablonlar, gruplar, raporlar", icon: "mail", color: "text-fuchsia-600 bg-fuchsia-100" },
       ],
     },
     {

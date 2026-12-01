@@ -104,7 +104,8 @@ export type FeaturePageContent = {
     /** Fehlt die Zielseite in der Sprache, entfällt der Button. */
     secondaryCta?: { label: string; href: Href };
     capsules: { question: string; answer: string; feature?: Feature }[];
-    image: { src: string; alt: string };
+    /** Ohne Bild: nur möglich, wenn die Seite eine Hero-Szene hat (feature-demos). */
+    image?: { src: string; alt: string };
   };
   /** Nur mit Video in dieser Sprache. */
   video?: ProductVideoContent;

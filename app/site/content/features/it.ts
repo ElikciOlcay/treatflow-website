@@ -134,6 +134,17 @@ export const featuresIt: FeaturesOverviewContent = {
         highlights: ["Editor visivo", "Email automatiche", "Si ferma se il cliente riprenota"],
       },
       {
+        href: { page: "newsletter" },
+        icon: "mail",
+        title: "Newsletter",
+        description:
+          "Invia newsletter da oltre 30 modelli a gruppi di clienti: subito, programmate o automatiche. Con aperture, clic, prenotazioni e incasso per ogni newsletter.",
+        color: "text-fuchsia-600",
+        bg: "bg-fuchsia-50",
+        border: "border-fuchsia-200 hover:border-fuchsia-400",
+        highlights: ["Oltre 30 modelli", "Programmata e automatica", "Risultati fino alla prenotazione"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Vendita prodotti e magazzino",

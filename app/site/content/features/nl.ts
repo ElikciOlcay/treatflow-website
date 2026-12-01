@@ -134,6 +134,17 @@ export const featuresNl: FeaturesOverviewContent = {
         highlights: ["Visuele editor", "Automatische e-mails", "Stopt bij een nieuwe boeking"],
       },
       {
+        href: { page: "newsletter" },
+        icon: "mail",
+        title: "Nieuwsbrief",
+        description:
+          "Verstuur nieuwsbrieven met meer dan 30 sjablonen naar klantgroepen – direct, gepland of automatisch. Met opens, klikken, boekingen en omzet per nieuwsbrief.",
+        color: "text-fuchsia-600",
+        bg: "bg-fuchsia-50",
+        border: "border-fuchsia-200 hover:border-fuchsia-400",
+        highlights: ["Meer dan 30 sjablonen", "Gepland & automatisch", "Inzicht tot en met de boeking"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Productverkoop en voorraad",

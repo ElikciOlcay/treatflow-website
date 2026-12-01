@@ -24,6 +24,7 @@ export const navigationNl: NavigationContent = {
         { href: { page: "client-records" }, label: "Klantdossiers", desc: "Klantgegevens en behandelhistorie", icon: "users", color: "text-emerald-600 bg-emerald-100" },
         { href: { page: "forms" }, label: "Formulieren", desc: "Digitale intake- en toestemmingsformulieren", icon: "clipboard-check", color: "text-orange-600 bg-orange-100" },
         { href: { page: "treatment-documentation" }, label: "Behandelverslagen", desc: "Behandelingen digitaal vastleggen", icon: "file-text", color: "text-blue-600 bg-blue-100" },
+        { href: { page: "newsletter" }, label: "Nieuwsbrief", desc: "Sjablonen, groepen, resultaten", icon: "mail", color: "text-fuchsia-600 bg-fuchsia-100" },
       ],
     },
     {

@@ -125,6 +125,17 @@ export const featuresTr: FeaturesOverviewContent = {
         highlights: ["Görsel akış editörü", "Otomatik e-postalar", "Yeni randevu alınınca durur"],
       },
       {
+        href: { page: "newsletter" },
+        icon: "mail",
+        title: "E-bülten",
+        description:
+          "30'dan fazla şablonla müşteri gruplarına e-bülten gönderin: hemen, planlı veya otomatik. Her e-bülten için açılma, tıklama, randevu ve ciro.",
+        color: "text-fuchsia-600",
+        bg: "bg-fuchsia-50",
+        border: "border-fuchsia-200 hover:border-fuchsia-400",
+        highlights: ["30'dan fazla şablon", "Planlı ve otomatik", "Randevuya kadar ölçüm"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Ürün satışı ve stok",

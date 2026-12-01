@@ -22,6 +22,7 @@ export const footerDe: FooterContent = {
             { href: { page: "treatment-documentation" }, label: "Dokumentation" },
             { href: { page: "messaging" }, label: "Nachrichten" },
             { href: { page: "customer-workflows" }, label: "Kunden-Workflows" },
+            { href: { page: "newsletter" }, label: "Newsletter" },
             { href: { page: "nisv-documentation" }, label: "NiSV-Dokumentation", feature: "nisv" },
             { href: { page: "integrations" }, label: "Integrationen" },
           ],

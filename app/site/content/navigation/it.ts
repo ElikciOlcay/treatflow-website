@@ -23,6 +23,7 @@ export const navigationIt: NavigationContent = {
         { href: { page: "client-records" }, label: "Schede clienti", desc: "Anagrafica e storico dei trattamenti", icon: "users", color: "text-emerald-600 bg-emerald-100" },
         { href: { page: "forms" }, label: "Moduli", desc: "Scheda anamnestica e consenso informato", icon: "clipboard-check", color: "text-orange-600 bg-orange-100" },
         { href: { page: "treatment-documentation" }, label: "Documentazione", desc: "Schede trattamento digitali con foto", icon: "file-text", color: "text-blue-600 bg-blue-100" },
+        { href: { page: "newsletter" }, label: "Newsletter", desc: "Modelli, gruppi, risultati", icon: "mail", color: "text-fuchsia-600 bg-fuchsia-100" },
       ],
     },
     {

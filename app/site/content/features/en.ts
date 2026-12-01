@@ -135,6 +135,17 @@ export const featuresEn: FeaturesOverviewContent = {
         highlights: ["Visual builder", "Automatic emails", "Stops on a new booking"],
       },
       {
+        href: { page: "newsletter" },
+        icon: "mail",
+        title: "Newsletter",
+        description:
+          "Send newsletters from 30+ templates to client groups – now, scheduled or automatically. With opens, clicks, bookings and revenue per newsletter.",
+        color: "text-fuchsia-600",
+        bg: "bg-fuchsia-50",
+        border: "border-fuchsia-200 hover:border-fuchsia-400",
+        highlights: ["30+ templates", "Scheduled & automatic", "Tracked through to booking"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Retail & stock",

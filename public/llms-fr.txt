@@ -22,6 +22,7 @@ Dernière mise à jour : 2026-11-05. Langue : français. Ce fichier décrit le s
 - [Suivi des soins](https://www.treatflow.io/fr/documentation-soins) : notes, paramètres et photos avant/après pour chaque soin, y compris par dictée vocale
 - [Rappels](https://www.treatflow.io/fr/messagerie) : rappels automatiques par e-mail pour limiter les rendez-vous non honorés
 - [Parcours clients](https://www.treatflow.io/fr/parcours-clients) : suivi après soin et relance des clients, automatisés en plusieurs étapes
+- [Newsletter](https://www.treatflow.io/fr/newsletter) : newsletters à partir de plus de 30 modèles pour des groupes de clients, envoi immédiat, programmé ou automatique ; ouvertures, clics, réservations et chiffre d’affaires ; application pour Basic et Booking dès 9 €/mois pour 1 000 e-mails, 14 jours gratuits
 - [Treatflow Pay](https://www.treatflow.io/fr/treatflow-pay) : vos clients règlent un acompte ou le prix total dès la réservation en ligne ; réglable par prestation ; 2,69 % par transaction
 - [Boutique](https://www.treatflow.io/fr/boutique) : vente de produits et gestion du stock
 - [Intégrations](https://www.treatflow.io/fr/integrations) : Google Agenda, Zapier et assistants IA
