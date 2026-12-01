@@ -125,7 +125,7 @@ export function buildMarketFacts(market: PrefixedMarket) {
     features: gatedTexts(p.included, market),
   });
 
-  const features = nav.featureGroups.flatMap((group) =>
+  const features = [{ title: nav.featuredTitle, items: nav.featured }, ...nav.featureGroups].flatMap((group) =>
     filterByFeature(group.items, market).flatMap((item) => {
       const path = resolveHref(market, item.href);
       if (!path) return [];

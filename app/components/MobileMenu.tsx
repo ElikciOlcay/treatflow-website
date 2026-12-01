@@ -22,6 +22,7 @@ export default function MobileMenu({
 }) {
     const [isOpen, setIsOpen] = useState(false);
     const [funktionenOpen, setFunktionenOpen] = useState(false);
+    const [moreOpen, setMoreOpen] = useState(false);
     const [branchenOpen, setBranchenOpen] = useState(false);
 
     return (
@@ -48,29 +49,59 @@ export default function MobileMenu({
                         </button>
                         {funktionenOpen && (
                             <div className="pb-3 space-y-3">
-                                {nav.featureGroups.map((group) => (
-                                    <div key={group.title}>
-                                        <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400 px-2 mb-1">
-                                            {group.title}
-                                        </p>
-                                        {group.items.map((item) => {
-                                            const Icon = siteIcons[item.icon];
-                                            return (
-                                                <Link
-                                                    key={item.href}
-                                                    href={item.href}
-                                                    className="flex items-center gap-3 py-2.5 px-2 rounded-lg hover:bg-gray-50 transition-colors"
-                                                    onClick={() => setIsOpen(false)}
-                                                >
-                                                    <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${item.color}`}>
-                                                        <Icon className="h-4 w-4" />
+                                {/* Kernfunktionen mit Icon */}
+                                <div>
+                                    {nav.featured.map((item) => {
+                                        const Icon = siteIcons[item.icon];
+                                        return (
+                                            <Link
+                                                key={item.href}
+                                                href={item.href}
+                                                className="flex items-center gap-3 py-2.5 px-2 rounded-lg hover:bg-gray-50 transition-colors"
+                                                onClick={() => setIsOpen(false)}
+                                            >
+                                                <div className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${item.color}`}>
+                                                    <Icon className="h-4 w-4" />
+                                                </div>
+                                                <span className="text-sm text-gray-700">{item.label}</span>
+                                            </Link>
+                                        );
+                                    })}
+                                </div>
+                                {/* Übrige Funktionen eingeklappt */}
+                                {nav.featureGroups.length > 0 && (
+                                    <div className="rounded-lg bg-gray-50">
+                                        <button
+                                            onClick={() => setMoreOpen(!moreOpen)}
+                                            aria-expanded={moreOpen}
+                                            className="flex w-full items-center justify-between px-3 py-2.5 text-sm font-medium text-gray-700"
+                                        >
+                                            <span>{nav.moreLabel}</span>
+                                            <ChevronDown className={`h-4 w-4 text-gray-400 transition-transform duration-200 ${moreOpen ? 'rotate-180' : ''}`} />
+                                        </button>
+                                        {moreOpen && (
+                                            <div className="space-y-3 px-3 pb-3">
+                                                {nav.featureGroups.map((group) => (
+                                                    <div key={group.title}>
+                                                        <p className="mb-0.5 text-[11px] font-semibold uppercase tracking-wider text-gray-400">
+                                                            {group.title}
+                                                        </p>
+                                                        {group.items.map((item) => (
+                                                            <Link
+                                                                key={item.href}
+                                                                href={item.href}
+                                                                className="block py-2 text-sm text-gray-700 hover:text-indigo-600"
+                                                                onClick={() => setIsOpen(false)}
+                                                            >
+                                                                {item.label}
+                                                            </Link>
+                                                        ))}
                                                     </div>
-                                                    <span className="text-sm text-gray-700">{item.label}</span>
-                                                </Link>
-                                            );
-                                        })}
+                                                ))}
+                                            </div>
+                                        )}
                                     </div>
-                                ))}
+                                )}
                                 {nav.allFeatures && (
                                     <div className="border-t border-gray-100 pt-2">
                                         <Link

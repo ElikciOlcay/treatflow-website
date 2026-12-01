@@ -64,20 +64,36 @@ export default function Navigation({
                             </button>
                             <div className="absolute top-full -left-4 pt-2 w-[760px] max-w-[calc(100vw-2rem)] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
                                 <div className="bg-white rounded-xl shadow-xl border border-gray-100 p-4">
-                                    <div className="grid grid-cols-3 gap-2">
-                                        {nav.featureGroups.map((group) => (
-                                            <div key={group.title}>
-                                                <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400 px-2.5 mb-1">
-                                                    {group.title}
-                                                </p>
-                                                <div className="space-y-0.5">
-                                                    {group.items.map((item) => (
-                                                        <FunktionenLink key={item.href} item={item} />
-                                                    ))}
-                                                </div>
-                                            </div>
+                                    {/* Kernfunktionen: groß mit Icon und Unterzeile */}
+                                    <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400 px-2.5 mb-1">
+                                        {nav.featuredTitle}
+                                    </p>
+                                    <div className="grid grid-cols-3 gap-x-2 gap-y-0.5">
+                                        {nav.featured.map((item) => (
+                                            <FunktionenLink key={item.href} item={item} />
                                         ))}
                                     </div>
+                                    {/* Übrige Funktionen: schlanke Namensliste nach Aufgabe */}
+                                    {nav.featureGroups.length > 0 && (
+                                        <div className="mt-3 grid grid-cols-3 gap-2 rounded-lg bg-gray-50 px-2.5 py-3">
+                                            {nav.featureGroups.map((group) => (
+                                                <div key={group.title}>
+                                                    <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400 px-2.5 mb-1">
+                                                        {group.title}
+                                                    </p>
+                                                    {group.items.map((item) => (
+                                                        <Link
+                                                            key={item.href}
+                                                            href={item.href}
+                                                            className="block rounded-md px-2.5 py-1.5 text-sm text-gray-700 transition-colors hover:bg-white hover:text-indigo-600"
+                                                        >
+                                                            {item.label}
+                                                        </Link>
+                                                    ))}
+                                                </div>
+                                            ))}
+                                        </div>
+                                    )}
                                     {nav.allFeatures && (
                                         <div className="border-t border-gray-100 mt-3 pt-3">
                                             <Link
