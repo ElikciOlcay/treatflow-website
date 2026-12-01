@@ -7,32 +7,36 @@ import type { NavigationContent } from "./types";
  */
 export const navigationTr: NavigationContent = {
   featuresLabel: "Özellikler",
+  featuredTitle: "Temel özellikler",
+  featured: [
+    { href: { page: "appointment-calendar" }, label: "Randevu takvimi", desc: "Günlük, haftalık ve aylık görünüm", icon: "calendar", color: "text-indigo-600 bg-indigo-100" },
+    { href: { page: "online-booking" }, label: "Online randevu", desc: "Size özel bağlantıyla 7/24 randevu", icon: "link", color: "text-rose-600 bg-rose-100" },
+    { href: { page: "client-records" }, label: "Müşteri takibi", desc: "Müşteri kartı ve işlem geçmişi", icon: "users", color: "text-emerald-600 bg-emerald-100" },
+    { href: { page: "forms" }, label: "Onam formları", desc: "Dijital anamnez ve onam formları", icon: "clipboard-check", color: "text-orange-600 bg-orange-100" },
+    { href: { page: "treatment-documentation" }, label: "İşlem kayıtları", desc: "Her işlemi dijital kayıt altına alın", icon: "file-text", color: "text-blue-600 bg-blue-100" },
+    { href: { page: "messaging" }, label: "Hatırlatmalar", desc: "Otomatik e-posta hatırlatmaları", icon: "bell", color: "text-purple-600 bg-purple-100" },
+  ],
+  moreLabel: "Diğer özellikler",
   featureGroups: [
     {
-      title: "Randevular",
+      title: "Müşteri bağlılığı",
       items: [
-        { href: { page: "appointment-calendar" }, label: "Randevu takvimi", desc: "Günlük, haftalık ve aylık görünüm", icon: "calendar", color: "text-indigo-600 bg-indigo-100" },
-        { href: { page: "shift-planner" }, label: "Vardiya planlayıcı", desc: "Vardiyalar, izinler ve devamsızlıklar", icon: "calendar-clock", color: "text-teal-600 bg-teal-100" },
-        { href: { page: "online-booking" }, label: "Online randevu", desc: "Size özel bağlantıyla 7/24 randevu", icon: "link", color: "text-rose-600 bg-rose-100" },
-        { href: { page: "messaging" }, label: "Hatırlatmalar", desc: "Otomatik e-posta hatırlatmaları", icon: "bell", color: "text-purple-600 bg-purple-100" },
         { href: { page: "customer-workflows" }, label: "Müşteri otomasyonları", desc: "Çok adımlı otomatik akışlar", icon: "workflow", color: "text-indigo-600 bg-indigo-100" },
-      ],
-    },
-    {
-      title: "Müşteriler",
-      items: [
-        { href: { page: "client-records" }, label: "Müşteri takibi", desc: "Müşteri kartı ve işlem geçmişi", icon: "users", color: "text-emerald-600 bg-emerald-100" },
-        { href: { page: "forms" }, label: "Onam formları", desc: "Dijital anamnez ve onam formları", icon: "clipboard-check", color: "text-orange-600 bg-orange-100" },
-        { href: { page: "treatment-documentation" }, label: "İşlem kayıtları", desc: "Her işlemi dijital kayıt altına alın", icon: "file-text", color: "text-blue-600 bg-blue-100" },
         { href: { page: "newsletter" }, label: "E-bülten", desc: "Şablonlar, gruplar, raporlar", icon: "mail", color: "text-fuchsia-600 bg-fuchsia-100" },
       ],
     },
     {
-      title: "Satış",
+      title: "Satış ve ödeme",
       items: [
         { href: { page: "shop" }, label: "Mağaza", desc: "Ürün satışı ve stok yönetimi", icon: "shopping-bag", color: "text-amber-600 bg-amber-100" },
-        { href: { page: "integrations" }, label: "Entegrasyonlar", desc: "Google Takvim, Zapier, yapay zekâ asistanları ve daha fazlası", icon: "plug", color: "text-indigo-600 bg-indigo-100" },
+      ],
+    },
+    {
+      title: "İşletme yönetimi",
+      items: [
+        { href: { page: "shift-planner" }, label: "Vardiya planlayıcı", desc: "Vardiyalar, izinler ve devamsızlıklar", icon: "calendar-clock", color: "text-teal-600 bg-teal-100" },
         { href: { page: "statistics" }, label: "İstatistikler", desc: "Ciro, doluluk, müşteriler", icon: "bar-chart", color: "text-blue-600 bg-blue-100" },
+        { href: { page: "integrations" }, label: "Entegrasyonlar", desc: "Google Takvim, Zapier, yapay zekâ asistanları ve daha fazlası", icon: "plug", color: "text-indigo-600 bg-indigo-100" },
       ],
     },
   ],

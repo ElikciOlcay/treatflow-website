@@ -16,6 +16,9 @@ export type ResolvedNavLink = { href: string; label: string };
 /** Navigation mit aufgelösten Pfaden – serialisierbar (für MobileMenu). */
 export type ResolvedNavigation = {
   featuresLabel: string;
+  featuredTitle: string;
+  featured: ResolvedNavItem[];
+  moreLabel: string;
   featureGroups: { title: string; items: ResolvedNavItem[] }[];
   allFeatures: ResolvedNavLink | null;
   industriesLabel: string;
@@ -44,6 +47,9 @@ function resolveLink(link: NavTextLink, market: SiteMarket): ResolvedNavLink | n
 export function resolveNavigation(content: NavigationContent, market: SiteMarket): ResolvedNavigation {
   return {
     featuresLabel: content.featuresLabel,
+    featuredTitle: content.featuredTitle,
+    featured: resolveItems(content.featured, market),
+    moreLabel: content.moreLabel,
     featureGroups: content.featureGroups
       .map((group) => ({ title: group.title, items: resolveItems(group.items, market) }))
       .filter((group) => group.items.length > 0),

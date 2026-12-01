@@ -7,33 +7,37 @@ import type { NavigationContent } from "./types";
  */
 export const navigationPl: NavigationContent = {
   featuresLabel: "Funkcje",
+  featuredTitle: "Główne funkcje",
+  featured: [
+    { href: { page: "appointment-calendar" }, label: "Kalendarz wizyt", desc: "Widok dnia, tygodnia i miesiąca", icon: "calendar", color: "text-indigo-600 bg-indigo-100" },
+    { href: { page: "online-booking" }, label: "Rezerwacje online", desc: "Własny link do rezerwacji 24/7", icon: "link", color: "text-rose-600 bg-rose-100" },
+    { href: { page: "client-records" }, label: "Kartoteka klientów", desc: "Profile klientów i historia zabiegów", icon: "users", color: "text-emerald-600 bg-emerald-100" },
+    { href: { page: "forms" }, label: "Formularze", desc: "Karta wywiadu i zgody online", icon: "clipboard-check", color: "text-orange-600 bg-orange-100" },
+    { href: { page: "treatment-documentation" }, label: "Dokumentacja", desc: "Zdjęcia, parametry i notatki", icon: "file-text", color: "text-blue-600 bg-blue-100" },
+    { href: { page: "messaging" }, label: "Przypomnienia", desc: "Automatyczne przypomnienia e-mail", icon: "bell", color: "text-purple-600 bg-purple-100" },
+  ],
+  moreLabel: "Więcej funkcji",
   featureGroups: [
     {
-      title: "Wizyty",
+      title: "Utrzymaj klientów",
       items: [
-        { href: { page: "appointment-calendar" }, label: "Kalendarz wizyt", desc: "Widok dnia, tygodnia i miesiąca", icon: "calendar", color: "text-indigo-600 bg-indigo-100" },
-        { href: { page: "shift-planner" }, label: "Planer grafiku", desc: "Zmiany, urlopy i nieobecności", icon: "calendar-clock", color: "text-teal-600 bg-teal-100" },
-        { href: { page: "online-booking" }, label: "Rezerwacje online", desc: "Własny link do rezerwacji 24/7", icon: "link", color: "text-rose-600 bg-rose-100" },
-        { href: { page: "messaging" }, label: "Przypomnienia", desc: "Automatyczne przypomnienia e-mail", icon: "bell", color: "text-purple-600 bg-purple-100" },
         { href: { page: "customer-workflows" }, label: "Automatyzacje dla klientów", desc: "Opieka po wizycie na autopilocie", icon: "workflow", color: "text-indigo-600 bg-indigo-100" },
-      ],
-    },
-    {
-      title: "Klienci",
-      items: [
-        { href: { page: "client-records" }, label: "Kartoteka klientów", desc: "Profile klientów i historia zabiegów", icon: "users", color: "text-emerald-600 bg-emerald-100" },
-        { href: { page: "forms" }, label: "Formularze", desc: "Karta wywiadu i zgody online", icon: "clipboard-check", color: "text-orange-600 bg-orange-100" },
-        { href: { page: "treatment-documentation" }, label: "Dokumentacja", desc: "Zdjęcia, parametry i notatki", icon: "file-text", color: "text-blue-600 bg-blue-100" },
         { href: { page: "newsletter" }, label: "Newsletter", desc: "Szablony, grupy, wyniki", icon: "mail", color: "text-fuchsia-600 bg-fuchsia-100" },
       ],
     },
     {
-      title: "Płatności i sprzedaż",
+      title: "Sprzedaż i płatności",
       items: [
         { href: { page: "treatflow-pay" }, label: "Treatflow Pay", desc: "Zaliczka lub pełna płatność przy rezerwacji", icon: "wallet", color: "text-violet-600 bg-violet-100", feature: "pay" },
         { href: { page: "shop" }, label: "Sklep", desc: "Sprzedaż produktów i magazyn", icon: "shopping-bag", color: "text-amber-600 bg-amber-100" },
-        { href: { page: "integrations" }, label: "Integracje", desc: "Kalendarz Google, Zapier, asystenci AI i więcej", icon: "plug", color: "text-indigo-600 bg-indigo-100" },
+      ],
+    },
+    {
+      title: "Zarządzanie",
+      items: [
+        { href: { page: "shift-planner" }, label: "Planer grafiku", desc: "Zmiany, urlopy i nieobecności", icon: "calendar-clock", color: "text-teal-600 bg-teal-100" },
         { href: { page: "statistics" }, label: "Statystyki", desc: "Przychód, obłożenie, klienci", icon: "bar-chart", color: "text-blue-600 bg-blue-100" },
+        { href: { page: "integrations" }, label: "Integracje", desc: "Kalendarz Google, Zapier, asystenci AI i więcej", icon: "plug", color: "text-indigo-600 bg-indigo-100" },
       ],
     },
   ],

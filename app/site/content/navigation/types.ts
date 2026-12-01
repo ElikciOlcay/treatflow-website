@@ -27,6 +27,13 @@ export type NavTextLink = {
 export type NavigationContent = {
   /** Button „Funktionen“ */
   featuresLabel: string;
+  /** Überschrift über den groß gezeigten Kernfunktionen */
+  featuredTitle: string;
+  /** Kernfunktionen: groß mit Icon und Unterzeile */
+  featured: NavMenuItem[];
+  /** Mobil: Schalter für die übrigen Funktionen („Weitere Funktionen“) */
+  moreLabel: string;
+  /** Übrige Funktionen nach Aufgabe gruppiert: schlanke Namensliste */
   featureGroups: NavMenuGroup[];
   /** Link unter dem Mega-Menü („Alle Funktionen ansehen“) */
   allFeatures: NavTextLink;
