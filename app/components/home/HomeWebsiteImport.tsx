@@ -5,6 +5,7 @@ import { ArrowRight, Check, FileText, Globe, ListChecks, Sparkles } from "lucide
 import { APP_REGISTER_BY_MARKET } from "@/app/i18n/market-access";
 import type { HomeWebsiteImportContent } from "@/app/site/content/home/types";
 import type { SiteMarket } from "@/app/site/content/shared";
+import { hasCookiebotMarketingConsent, onCookiebotVisibilityChange } from "@/lib/cookiebot";
 
 const STEP_ICONS = [Globe, Sparkles, ListChecks];
 
@@ -73,6 +74,26 @@ export default function HomeWebsiteImport({ content, market }: { content: HomeWe
   const [state, setState] = useState<State>({ phase: "idle" });
   const loadingStep = useLoadingStep(state.phase === "scanning");
   const scan = content.scan;
+
+  // Nach einem erfolgreichen Scan: Besucher wiedererkennbar machen (Lead-Revisit-Tracking).
+  // Nur mit Marketing-Einwilligung im Cookie-Banner, auch wenn sie erst später kommt.
+  const doneScanId = state.phase === "done" ? state.scanId : null;
+  useEffect(() => {
+    if (!doneScanId) return;
+    let sent = false;
+    const send = () => {
+      if (sent || !hasCookiebotMarketingConsent()) return;
+      sent = true;
+      fetch("/api/identify", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ scanId: doneScanId }),
+        keepalive: true,
+      }).catch(() => undefined);
+    };
+    send();
+    return onCookiebotVisibilityChange(send);
+  }, [doneScanId]);
 
   function registerUrl(params: Record<string, string>) {
     const target = new URL(APP_REGISTER_BY_MARKET[market]);
