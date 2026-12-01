@@ -81,6 +81,7 @@ export const footerDe: FooterContent = {
             { href: "/kundenkartei-vorlage-kosmetikstudio-pdf", label: "Kundenkartei-Vorlage" },
             { href: "/no-show-playbook-kosmetikstudio-pdf", label: "No-Show-Playbook" },
             { href: "/preisliste-vorlage-kosmetikstudio-pdf", label: "Preislisten-Vorlage" },
+            { href: "/preisrechner-kosmetikstudio", label: "Preisrechner" },
             { href: { page: "try-forms" }, label: "Formulare live testen" },
             { href: { page: "contact" }, label: "Kontakt" },
           ],

@@ -100,6 +100,7 @@ Stand: 2026-11-09. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website
 - [Kundenkartei-Vorlage PDF](https://www.treatflow.io/kundenkartei-vorlage-kosmetikstudio-pdf): Vorlage zum Download
 - [No-Show-Playbook PDF](https://www.treatflow.io/no-show-playbook-kosmetikstudio-pdf): Vorlage zum Download
 - [Preislisten-Vorlage PDF](https://www.treatflow.io/preisliste-vorlage-kosmetikstudio-pdf): Vorlage zum Download
+- [Preisrechner für Kosmetikstudios](https://www.treatflow.io/preisrechner-kosmetikstudio): Mindestpreis je Behandlung aus Fixkosten, Einkommen und Auslastung berechnen
 - [Kosmetikstudio-Software Deutschland](https://www.treatflow.io/kosmetikstudio-software-deutschland): Studios in Deutschland
 - [Kosmetikstudio-Software Österreich](https://www.treatflow.io/kosmetikstudio-software-oesterreich): Studios in Österreich
 

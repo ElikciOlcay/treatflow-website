@@ -493,6 +493,12 @@ export default function BlogPost() {
 
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <LeadMagnetEmbed
+                    href="/preisrechner-kosmetikstudio"
+                    title="Preisrechner für dein Studio"
+                    cta="Preis berechnen"
+                    description="Prüfe mit deinen Zahlen, ob dein heutiger Preis die Kosten deckt."
+                />
+                <LeadMagnetEmbed
                     href="/preisliste-vorlage-kosmetikstudio-pdf"
                     title="Neue Preisliste als Vorlage"
                     description="Aktualisiere Kategorien und Ab-Preise, bevor du die Erhöhung kommunizierst."
