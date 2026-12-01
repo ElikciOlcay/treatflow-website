@@ -48,7 +48,9 @@ export type PriceResult = {
 };
 
 function num(value: unknown, min: number, max: number, fallback: number): number {
-  const n = typeof value === "number" ? value : Number(String(value ?? "").replace(",", "."));
+  // Leeres Feld (z. B. beim Tippen) = Standardwert, nicht 0
+  if (value === null || value === undefined || String(value).trim() === "") return fallback;
+  const n = typeof value === "number" ? value : Number(String(value).replace(",", "."));
   if (!Number.isFinite(n)) return fallback;
   return Math.min(max, Math.max(min, n));
 }

@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import Link from 'next/link';
-import { ArrowRight, CheckCircle, Loader2, Lock, Printer } from 'lucide-react';
+import { ArrowRight, CheckCircle, Download, Loader2, Lock } from 'lucide-react';
 import { normalizePhone, PHONE_COUNTRIES, type PhoneCountryCode } from '@/lib/phone';
 import {
     PREISRECHNER_LEAD_SOURCE,
@@ -13,6 +13,7 @@ import {
 } from '@/lib/preisrechner';
 
 const UNLOCK_KEY = 'tf_preisrechner_unlocked';
+const STUDIO_KEY = 'tf_preisrechner_studio';
 
 type FormValues = {
     fixedCosts: string;
@@ -110,10 +111,38 @@ export default function PriceCalculator() {
     const [contactConsent, setContactConsent] = useState(false);
     const [status, setStatus] = useState<'idle' | 'loading' | 'error'>('idle');
     const [errorMsg, setErrorMsg] = useState('');
+    const [pdfStatus, setPdfStatus] = useState<'idle' | 'loading' | 'error'>('idle');
+
+    /** Lädt das Preisblatt mit den aktuellen Eingaben und dem Studio-Namen als PDF herunter. */
+    const downloadPdf = async (name: string) => {
+        setPdfStatus('loading');
+        try {
+            const res = await fetch('/api/preisrechner/pdf', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({ values, studioName: name }),
+            });
+            if (!res.ok) throw new Error(String(res.status));
+            const url = URL.createObjectURL(await res.blob());
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'preisblatt-treatflow.pdf';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            setTimeout(() => URL.revokeObjectURL(url), 10_000);
+            setPdfStatus('idle');
+        } catch {
+            setPdfStatus('error');
+        }
+    };
 
     useEffect(() => {
         try {
-            if (window.sessionStorage.getItem(UNLOCK_KEY) === '1') setUnlocked(true);
+            if (window.sessionStorage.getItem(UNLOCK_KEY) === '1') {
+                setUnlocked(true);
+                setStudioName(window.sessionStorage.getItem(STUDIO_KEY) || '');
+            }
         } catch {
             // Speicher nicht verfügbar: Formular bleibt sichtbar
         }
@@ -158,9 +187,12 @@ export default function PriceCalculator() {
             setStatus('idle');
             try {
                 window.sessionStorage.setItem(UNLOCK_KEY, '1');
+                window.sessionStorage.setItem(STUDIO_KEY, studioName.trim());
             } catch {
                 // ohne Speicher gilt die Freischaltung bis zum Neuladen
             }
+            // Wie bei den anderen Downloads startet das PDF direkt nach dem Absenden.
+            void downloadPdf(studioName.trim());
         } catch {
             setErrorMsg('Verbindungsfehler. Bitte versuche es erneut.');
             setStatus('error');
@@ -307,13 +339,17 @@ export default function PriceCalculator() {
                             <h2 className="text-xl font-bold text-gray-900">Dein Preisblatt</h2>
                             <button
                                 type="button"
-                                onClick={() => window.print()}
-                                className="inline-flex items-center gap-2 rounded-xl border border-gray-300 px-4 py-2 text-sm font-semibold text-gray-700 hover:border-indigo-300 hover:text-indigo-600 transition-colors print:hidden"
+                                onClick={() => downloadPdf(studioName.trim())}
+                                disabled={pdfStatus === 'loading'}
+                                className="inline-flex items-center gap-2 rounded-xl bg-indigo-600 px-4 py-2 text-sm font-semibold text-white hover:bg-indigo-700 transition-colors disabled:opacity-60 print:hidden"
                             >
-                                <Printer className="h-4 w-4" />
-                                Drucken oder als PDF speichern
+                                {pdfStatus === 'loading' ? <Loader2 className="h-4 w-4 animate-spin" /> : <Download className="h-4 w-4" />}
+                                Als PDF herunterladen
                             </button>
                         </div>
+                        {pdfStatus === 'error' && (
+                            <p className="mb-3 text-sm text-red-600">Das PDF konnte nicht erzeugt werden. Bitte versuche es erneut.</p>
+                        )}
 
                         <h3 className="text-sm font-semibold text-gray-900 mb-1">So setzt sich der Preis zusammen</h3>
                         <Row label="Arbeitsstunden pro Monat" value={`${result.workHoursPerMonth.toLocaleString('de-DE', { maximumFractionDigits: 1 })} Std.`} />
@@ -390,7 +426,7 @@ export default function PriceCalculator() {
                 ) : (
                     <div className="bg-white border border-gray-200 rounded-2xl p-6 sm:p-8 print:hidden">
                         <h2 className="text-xl font-bold text-gray-900 mb-1">Preisblatt freischalten</h2>
-                        <p className="text-gray-500 text-sm mb-4">Kostenlos, mit deinen Zahlen und zum Ausdrucken.</p>
+                        <p className="text-gray-500 text-sm mb-4">Kostenlos, mit deinen Zahlen und als PDF zum Herunterladen.</p>
                         <ul className="space-y-2 mb-5">
                             {[
                                 'Aufschlüsselung: Zeit, Material, Steuer',
@@ -488,7 +524,7 @@ export default function PriceCalculator() {
                                         Wird verarbeitet...
                                     </>
                                 ) : (
-                                    'Preisblatt anzeigen'
+                                    'Preisblatt als PDF erhalten'
                                 )}
                             </button>
                         </form>

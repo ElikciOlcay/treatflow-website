@@ -33,3 +33,10 @@ test("Eingaben werden begrenzt", () => {
   assert.ok(Number.isFinite(r.rate));
   near(r.lossPerYear, 0);
 });
+
+test("Leere Felder nehmen den Standardwert statt 0", () => {
+  const s = sanitizeNoShowInput({ appointmentsPerWeek: "", weeksOff: "", reduction: "" });
+  assert.equal(s.appointmentsPerWeek, 40);
+  assert.equal(s.weeksOff, 6);
+  assert.equal(s.reduction, 50);
+});
