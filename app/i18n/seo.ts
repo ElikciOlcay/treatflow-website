@@ -29,6 +29,8 @@ export type SeoPageKey =
   | "messaging"
   | "customer-workflows"
   | "newsletter"
+  | "statistics"
+  | "invoices"
   | "treatflow-pay"
   | "integrations"
   | "features"
@@ -76,6 +78,8 @@ const DE_SLUGS: Partial<Record<SeoPageKey, string>> = {
   messaging: "nachrichtenautomatisierung",
   "customer-workflows": "kunden-workflows",
   newsletter: "newsletter",
+  statistics: "statistiken",
+  invoices: "rechnungen",
   "treatflow-pay": "treatflow-pay",
   integrations: "integrationen",
   features: "funktionen",
@@ -162,6 +166,11 @@ export const seoPageSlugs: Record<SeoPageKey, PageSlugMap> = {
   messaging: buildSlugMap("messaging"),
   "customer-workflows": buildSlugMap("customer-workflows"),
   newsletter: buildSlugMap("newsletter"),
+  statistics: buildSlugMap("statistics"),
+  // Rechnungen-App gibt es nur für Deutschland und Österreich → nur DE.
+  invoices: {
+    de: "rechnungen",
+  },
   // Treatflow Pay (Stripe Connect) gibt es nicht in der Türkei (siehe feature-availability.ts).
   "treatflow-pay": (() => {
     const map = buildSlugMap("treatflow-pay");

@@ -145,6 +145,17 @@ export const featuresPl: FeaturesOverviewContent = {
         highlights: ["Ponad 30 szablonów", "Zaplanowane i automatyczne", "Wyniki aż do rezerwacji"],
       },
       {
+        href: { page: "statistics" },
+        icon: "bar-chart",
+        title: "Statystyki",
+        description:
+          "Analizuj przychód, wizyty, klientów i usługi w dowolnym okresie – w porównaniu z poprzednim, z najlepszymi dniami i odsetkiem nieobecności.",
+        color: "text-blue-600",
+        bg: "bg-blue-50",
+        border: "border-blue-200 hover:border-blue-400",
+        highlights: ["Dowolny zakres dat", "Porównanie z poprzednim okresem", "W każdym pakiecie"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Sprzedaż produktów i magazyn",

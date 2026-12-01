@@ -15,6 +15,7 @@ import { getOnlineBookingContent } from "@/app/site/content/online-booking";
 import { getShopContent } from "@/app/site/content/shop";
 import { getShiftPlannerContent } from "@/app/site/content/shift-planner";
 import { gatedTexts, richTextToPlain, type SiteMarket } from "@/app/site/content/shared";
+import { getStatisticsContent } from "@/app/site/content/statistics";
 import { getStudioWebsiteContent } from "@/app/site/content/studio-website";
 import { getTreatflowPayContent } from "@/app/site/content/treatflow-pay";
 import { getTreatmentDocumentationContent } from "@/app/site/content/treatment-documentation";
@@ -43,6 +44,7 @@ const PAGE_SUMMARY: Partial<Record<SitePageKey, (m: SiteMarket) => string | unde
   messaging: (m) => getMessagingContent(m).meta.description,
   "customer-workflows": (m) => getClientWorkflowsContent(m).meta.description,
   newsletter: (m) => getNewsletterContent(m).meta.description,
+  statistics: (m) => getStatisticsContent(m).meta.description,
   integrations: (m) => getIntegrationsContent(m).meta.description,
   shop: (m) => getShopContent(m).meta.description,
   "treatflow-pay": (m) => getTreatflowPayContent(m)?.meta.description,

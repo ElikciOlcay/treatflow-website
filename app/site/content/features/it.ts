@@ -145,6 +145,17 @@ export const featuresIt: FeaturesOverviewContent = {
         highlights: ["Oltre 30 modelli", "Programmata e automatica", "Risultati fino alla prenotazione"],
       },
       {
+        href: { page: "statistics" },
+        icon: "bar-chart",
+        title: "Statistiche",
+        description:
+          "Analizza incasso, appuntamenti, clienti e trattamenti per qualsiasi periodo, a confronto con quello precedente, con giorni di punta e no-show.",
+        color: "text-blue-600",
+        bg: "bg-blue-50",
+        border: "border-blue-200 hover:border-blue-400",
+        highlights: ["Periodo a scelta", "Confronto con il periodo precedente", "Incluse in ogni piano"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Vendita prodotti e magazzino",

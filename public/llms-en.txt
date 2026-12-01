@@ -23,6 +23,7 @@ Last updated: 2026-11-05. Language: English. This file describes the English web
 - [Reminders](https://www.treatflow.io/en/messaging): automated email appointment reminders to reduce no-shows
 - [Client workflows](https://www.treatflow.io/en/client-workflows): multi-step automations for aftercare, rebooking and win-back with wait times and conditions
 - [Newsletter](https://www.treatflow.io/en/newsletter): newsletters from 30+ templates to client groups, sent now, scheduled or automatically; opens, clicks, bookings and revenue per newsletter; app for Basic and Booking from €9/month for 1,000 emails, 14-day free trial
+- [Statistics](https://www.treatflow.io/en/statistics): revenue, appointments, clients and services for any period, compared with the previous one, with no-show and cancellation rates; included in Basic and Booking
 - [Treatflow Pay](https://www.treatflow.io/en/treatflow-pay): clients pay a deposit or the full price when they book online; set per service; card, Apple Pay and Google Pay; 2.69% per transaction
 - [Shop](https://www.treatflow.io/en/shop): sell aftercare and retail products with stock levels and sales history
 - [Integrations](https://www.treatflow.io/en/integrations): Google Calendar, Zapier and AI assistants such as Claude or ChatGPT

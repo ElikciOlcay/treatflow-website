@@ -23,6 +23,7 @@ export const footerTr: FooterContent = {
             { href: { page: "messaging" }, label: "Hatırlatmalar" },
             { href: { page: "customer-workflows" }, label: "Müşteri otomasyonları" },
             { href: { page: "newsletter" }, label: "E-bülten" },
+            { href: { page: "statistics" }, label: "İstatistikler" },
             { href: { page: "integrations" }, label: "Entegrasyonlar" },
           ],
         },

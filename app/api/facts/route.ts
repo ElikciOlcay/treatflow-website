@@ -227,6 +227,18 @@ export function GET(request: Request) {
                 url: "https://www.treatflow.io/newsletter",
             },
             {
+                key: "statistiken",
+                name: "Statistiken",
+                description: "Auswertungen zu Umsatz, Terminen, Kunden und Leistungen für jeden Zeitraum, mit Vergleich zum Vorzeitraum: stärkste Wochentage und Uhrzeiten, No-Show- und Storno-Rate, Umsatz je Mitarbeiter und Leistung, Dokumentationsquote. In Basic und Booking enthalten.",
+                url: "https://www.treatflow.io/statistiken",
+            },
+            {
+                key: "rechnungen",
+                name: "Rechnungen",
+                description: "Rechnungen für Überweisung und Online-Zahlung direkt aus dem Termin: Pflichtangaben geprüft, fortlaufende Nummer, PDF mit Logo und QR-Code für die Überweisung, Versand per E-Mail, Storno, Kleinunternehmerregelung, CSV-Export. Für Deutschland und Österreich, im Booking-Paket kostenlos enthalten.",
+                url: "https://www.treatflow.io/rechnungen",
+            },
+            {
                 key: "kasse",
                 name: "Kassensystem",
                 description: "TSE-konforme Kasse (KassenSichV, DE) und RKSV-Registrierkasse (AT) über Fiskaly. Kassieren aus dem Termin, Bar/Karte/Gutschein/Überweisung, fiskalkonforme Belege mit Signatur-QR, Gutscheinverwaltung, Storno, Tagesabschluss/Kassensturz und DSFinV-K-/DEP7-Export. Add-on zum Booking-Plan.",

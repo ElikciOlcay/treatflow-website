@@ -23,6 +23,7 @@ Ultimo aggiornamento: 2026-11-05. Lingua: italiano. Questo file descrive il sito
 - [Promemoria](https://www.treatflow.io/it/messaggistica): promemoria automatici via email che riducono i no-show
 - [Flussi clienti](https://www.treatflow.io/it/flussi-clienti): post-trattamento e richiamo dei clienti inattivi, automatizzati in più passaggi
 - [Newsletter](https://www.treatflow.io/it/newsletter): newsletter da oltre 30 modelli a gruppi di clienti, invio immediato, programmato o automatico; aperture, clic, prenotazioni e incasso per newsletter; app per Basic e Booking da 9 €/mese per 1.000 email, 14 giorni gratis
+- [Statistiche](https://www.treatflow.io/it/statistiche): incasso, appuntamenti, clienti e trattamenti per qualsiasi periodo, a confronto con il precedente, con mancate presentazioni e cancellazioni; incluse in Basic e Booking
 - [Treatflow Pay](https://www.treatflow.io/it/treatflow-pay): i clienti pagano un acconto o l'intero importo già alla prenotazione online; impostabile per servizio; 2,69% per transazione
 - [Shop](https://www.treatflow.io/it/negozio): vendita prodotti e magazzino
 - [Integrazioni](https://www.treatflow.io/it/integrazioni): Google Calendar, Zapier e assistenti IA

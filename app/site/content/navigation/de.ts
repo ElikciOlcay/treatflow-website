@@ -22,6 +22,7 @@ export const navigationDe: NavigationContent = {
         { href: { page: "treatment-documentation" }, label: "Dokumentation", desc: "Behandlungen digital festhalten", icon: "file-text", color: "text-blue-600 bg-blue-100" },
         { href: { page: "nisv-documentation" }, label: "NiSV-Dokumentation", desc: "Konform dokumentieren", icon: "shield", color: "text-teal-600 bg-teal-100", feature: "nisv" },
         { href: { page: "newsletter" }, label: "Newsletter", desc: "Vorlagen, Gruppen, Auswertung", icon: "mail", color: "text-fuchsia-600 bg-fuchsia-100" },
+        { href: { page: "statistics" }, label: "Statistiken", desc: "Umsatz, Auslastung, Kunden", icon: "bar-chart", color: "text-blue-600 bg-blue-100" },
       ],
     },
     {
@@ -30,6 +31,7 @@ export const navigationDe: NavigationContent = {
         { href: { page: "point-of-sale" }, label: "Kassensystem", desc: "TSE- & RKSV-konform kassieren", icon: "receipt", color: "text-green-600 bg-green-100", feature: "pos" },
         { href: { page: "treatflow-pay" }, label: "Treatflow Pay", desc: "Anzahlung oder Vollzahlung online", icon: "wallet", color: "text-violet-600 bg-violet-100", feature: "pay" },
         { href: { page: "vouchers" }, label: "Gutscheine", desc: "Verkaufen, einlösen, Restwert", icon: "gift", color: "text-purple-600 bg-purple-100", feature: "vouchers" },
+        { href: { page: "invoices" }, label: "Rechnungen", desc: "Aus dem Termin, als PDF per E-Mail", icon: "file-text", color: "text-emerald-600 bg-emerald-100" },
         { href: { page: "shop" }, label: "Shop", desc: "Produktverkauf und Lagerverwaltung", icon: "shopping-bag", color: "text-amber-600 bg-amber-100" },
         { href: { page: "integrations" }, label: "Integrationen", desc: "Lexware, Google Kalender, Zapier, KI-Assistenten u. m.", icon: "plug", color: "text-indigo-600 bg-indigo-100" },
       ],

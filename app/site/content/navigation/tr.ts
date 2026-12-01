@@ -32,6 +32,7 @@ export const navigationTr: NavigationContent = {
       items: [
         { href: { page: "shop" }, label: "Mağaza", desc: "Ürün satışı ve stok yönetimi", icon: "shopping-bag", color: "text-amber-600 bg-amber-100" },
         { href: { page: "integrations" }, label: "Entegrasyonlar", desc: "Google Takvim, Zapier, yapay zekâ asistanları ve daha fazlası", icon: "plug", color: "text-indigo-600 bg-indigo-100" },
+        { href: { page: "statistics" }, label: "İstatistikler", desc: "Ciro, doluluk, müşteriler", icon: "bar-chart", color: "text-blue-600 bg-blue-100" },
       ],
     },
   ],

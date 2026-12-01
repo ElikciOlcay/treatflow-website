@@ -23,6 +23,7 @@
 - [Recordatorios](https://www.treatflow.io/es/mensajeria): recordatorios automáticos por email que reducen los plantones
 - [Flujos de clientes](https://www.treatflow.io/es/flujos-clientes): seguimientos automáticos paso a paso y recuperación de clientes inactivos
 - [Newsletter](https://www.treatflow.io/es/newsletter): newsletters con más de 30 plantillas a grupos de clientes, envío inmediato, programado o automático; aperturas, clics, reservas e ingresos; app para Basic y Booking desde 9 €/mes por 1.000 emails, 14 días gratis
+- [Estadísticas](https://www.treatflow.io/es/estadisticas): ingresos, citas, clientes y servicios de cualquier periodo, en comparación con el anterior, con ausencias y cancelaciones; incluidas en Basic y Booking
 - [Treatflow Pay](https://www.treatflow.io/es/treatflow-pay): tus clientes pagan una señal o el precio completo al reservar online; configurable por servicio; 2,69 % por transacción
 - [Tienda](https://www.treatflow.io/es/tienda): venta de productos e inventario
 - [Integraciones](https://www.treatflow.io/es/integraciones): Google Calendar, Zapier y asistentes de IA

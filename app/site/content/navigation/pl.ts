@@ -33,6 +33,7 @@ export const navigationPl: NavigationContent = {
         { href: { page: "treatflow-pay" }, label: "Treatflow Pay", desc: "Zaliczka lub pełna płatność przy rezerwacji", icon: "wallet", color: "text-violet-600 bg-violet-100", feature: "pay" },
         { href: { page: "shop" }, label: "Sklep", desc: "Sprzedaż produktów i magazyn", icon: "shopping-bag", color: "text-amber-600 bg-amber-100" },
         { href: { page: "integrations" }, label: "Integracje", desc: "Kalendarz Google, Zapier, asystenci AI i więcej", icon: "plug", color: "text-indigo-600 bg-indigo-100" },
+        { href: { page: "statistics" }, label: "Statystyki", desc: "Przychód, obłożenie, klienci", icon: "bar-chart", color: "text-blue-600 bg-blue-100" },
       ],
     },
   ],

@@ -180,6 +180,28 @@ export const featuresDe: FeaturesOverviewContent = {
         highlights: ["Über 30 Vorlagen", "Geplant & automatisch", "Auswertung bis zur Buchung"],
       },
       {
+        href: { page: "statistics" },
+        icon: "bar-chart",
+        title: "Statistiken",
+        description:
+          "Umsatz, Termine, Kunden und Leistungen für jeden Zeitraum auswerten – mit Vergleich zum Vorzeitraum, stärksten Tagen und No-Show-Rate.",
+        color: "text-blue-600",
+        bg: "bg-blue-50",
+        border: "border-blue-200 hover:border-blue-400",
+        highlights: ["Frei wählbarer Zeitraum", "Vergleich zum Vorzeitraum", "In jedem Paket enthalten"],
+      },
+      {
+        href: { page: "invoices" },
+        icon: "file-text",
+        title: "Rechnungen",
+        description:
+          "Rechnungen direkt aus dem Termin: Pflichtangaben geprüft, PDF mit QR-Code für die Überweisung, Versand per E-Mail. Für Deutschland und Österreich.",
+        color: "text-emerald-600",
+        bg: "bg-emerald-50",
+        border: "border-emerald-200 hover:border-emerald-400",
+        highlights: ["Im Booking-Paket enthalten", "PDF per E-Mail", "Storno & Kleinunternehmer"],
+      },
+      {
         href: { page: "nisv-documentation" },
         icon: "shield",
         title: "NiSV-Dokumentation",
