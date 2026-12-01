@@ -4,8 +4,6 @@ import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  // pdfkit lädt seine Schriftdaten zur Laufzeit von der Platte (Preisblatt des Preisrechners).
-  serverExternalPackages: ['pdfkit'],
   compress: true,
 
   images: {

@@ -69,3 +69,13 @@ test("Szenarien: höhere Auslastung senkt den Mindestpreis", () => {
   assert.ok(rows[0].minPriceGross > rows[1].minPriceGross && rows[1].minPriceGross > rows[2].minPriceGross);
   near(rows[0].minPriceGross, 66);
 });
+
+test("Leere Felder nehmen den Standardwert statt 0", () => {
+  const s = sanitizePriceInput({ hoursPerDay: "", workDaysPerWeek: undefined, utilization: " ", fixedCosts: "" });
+  assert.equal(s.hoursPerDay, 7);
+  assert.equal(s.workDaysPerWeek, 5);
+  assert.equal(s.utilization, 65);
+  assert.equal(s.fixedCosts, 0);
+  // Nur ein Teil der Werte übergeben: Ergebnis bleibt plausibel
+  assert.ok(calculatePrice({ fixedCosts: 1800, income: 3000 }).minPriceGross < 200);
+});

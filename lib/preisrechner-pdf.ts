@@ -1,4 +1,6 @@
-import PDFDocument from "pdfkit";
+// Die Standalone-Fassung trägt ihre Schriftdaten in sich und liest nichts von der Platte.
+// So läuft die Route auf Vercel ohne mitgelieferte Schriftdateien.
+import PDFDocument from "pdfkit/js/pdfkit.standalone.js";
 import { calculatePrice, formatEuro, sanitizePriceInput, utilizationScenarios, type PriceInput } from "@/lib/preisrechner";
 
 /**
