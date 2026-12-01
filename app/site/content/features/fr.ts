@@ -144,6 +144,17 @@ export const featuresFr: FeaturesOverviewContent = {
         highlights: ["Plus de 30 modèles", "Programmée et automatique", "Suivi jusqu’à la réservation"],
       },
       {
+        href: { page: "statistics" },
+        icon: "bar-chart",
+        title: "Statistiques",
+        description:
+          "Analysez chiffre d’affaires, rendez-vous, clients et prestations sur n’importe quelle période, par rapport à la précédente, avec jours de pointe et taux d’absence.",
+        color: "text-blue-600",
+        bg: "bg-blue-50",
+        border: "border-blue-200 hover:border-blue-400",
+        highlights: ["Période au choix", "Comparaison avec la période précédente", "Incluses dans chaque formule"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Vente de produits et stock",

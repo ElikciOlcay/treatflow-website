@@ -23,6 +23,7 @@ Laatst bijgewerkt: 2026-11-05. Taal: Nederlands. Dit bestand beschrijft de Neder
 - [Herinneringen](https://www.treatflow.io/nl/berichten): automatische afspraakherinneringen per e-mail, minder no-shows
 - [Klantworkflows](https://www.treatflow.io/nl/klantworkflows): automatische nazorg, opvolging en klanten terughalen in meerdere stappen
 - [Nieuwsbrief](https://www.treatflow.io/nl/nieuwsbrief): nieuwsbrieven met meer dan 30 sjablonen naar klantgroepen, direct, gepland of automatisch; opens, klikken, boekingen en omzet per nieuwsbrief; app bij Basic en Booking vanaf € 9/maand voor 1.000 e-mails, 14 dagen gratis
+- [Statistieken](https://www.treatflow.io/nl/statistieken): omzet, afspraken, klanten en behandelingen voor elke periode, vergeleken met de vorige, met no-shows en annuleringen; inbegrepen in Basic en Booking
 - [Treatflow Pay](https://www.treatflow.io/nl/treatflow-pay): klanten betalen bij het online boeken een aanbetaling of het hele bedrag; per behandeling in te stellen; 2,69% per transactie
 - [Shop](https://www.treatflow.io/nl/shop): producten verkopen en voorraad beheren
 - [Integraties](https://www.treatflow.io/nl/integraties): Google Agenda, Zapier en AI-assistenten

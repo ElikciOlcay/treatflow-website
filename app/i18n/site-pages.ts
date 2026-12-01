@@ -48,6 +48,8 @@ const SITE_PAGES = {
   messaging: { seo: "messaging" },
   "customer-workflows": { seo: "customer-workflows" },
   newsletter: { seo: "newsletter" },
+  statistics: { seo: "statistics" },
+  invoices: { seo: "invoices" },
   integrations: { seo: "integrations" },
   shop: { seo: "shop" },
   "studio-website": { seo: "studio-website" },

@@ -145,6 +145,17 @@ export const featuresNl: FeaturesOverviewContent = {
         highlights: ["Meer dan 30 sjablonen", "Gepland & automatisch", "Inzicht tot en met de boeking"],
       },
       {
+        href: { page: "statistics" },
+        icon: "bar-chart",
+        title: "Statistieken",
+        description:
+          "Analyseer omzet, afspraken, klanten en behandelingen voor elke periode – vergeleken met de vorige, met drukste dagen en no-shows.",
+        color: "text-blue-600",
+        bg: "bg-blue-50",
+        border: "border-blue-200 hover:border-blue-400",
+        highlights: ["Vrij te kiezen periode", "Vergelijking met vorige periode", "In elk pakket inbegrepen"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Productverkoop en voorraad",

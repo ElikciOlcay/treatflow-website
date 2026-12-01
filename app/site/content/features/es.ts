@@ -145,6 +145,17 @@ export const featuresEs: FeaturesOverviewContent = {
         highlights: ["Más de 30 plantillas", "Programada y automática", "Resultados hasta la reserva"],
       },
       {
+        href: { page: "statistics" },
+        icon: "bar-chart",
+        title: "Estadísticas",
+        description:
+          "Analiza ingresos, citas, clientes y servicios de cualquier periodo, en comparación con el anterior, con los días de más demanda y la tasa de ausencias.",
+        color: "text-blue-600",
+        bg: "bg-blue-50",
+        border: "border-blue-200 hover:border-blue-400",
+        highlights: ["Periodo a elegir", "Comparación con el periodo anterior", "Incluidas en todos los planes"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Venta de productos e inventario",

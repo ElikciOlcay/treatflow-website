@@ -120,6 +120,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
         internationalEntry('/nachrichtenautomatisierung', 'messaging', 0.8, 'de'),
         internationalEntry('/kunden-workflows', 'customer-workflows', 0.8, 'de'),
         internationalEntry('/newsletter', 'newsletter', 0.8, 'de'),
+        internationalEntry('/statistiken', 'statistics', 0.8, 'de'),
+        internationalEntry('/rechnungen', 'invoices', 0.8, 'de'),
         internationalEntry('/schichtplaner', 'shift-planner', 0.8, 'de'),
         // Neue Branchen-Seiten
         {
@@ -281,6 +283,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
         { key: 'messaging', priority: 0.8 },
         { key: 'customer-workflows', priority: 0.8 },
         { key: 'newsletter', priority: 0.8 },
+        { key: 'statistics', priority: 0.8 },
         { key: 'treatflow-pay', priority: 0.8 },
         { key: 'integrations', priority: 0.8 },
         { key: 'features', priority: 0.8 },

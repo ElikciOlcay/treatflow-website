@@ -10,6 +10,7 @@ import { getNewsletterContent } from "@/app/site/content/newsletter";
 import { getOnlineBookingContent } from "@/app/site/content/online-booking";
 import { getPricingPageContent } from "@/app/site/content/pricing";
 import type { SiteMarket } from "@/app/site/content/shared";
+import { getStatisticsContent } from "@/app/site/content/statistics";
 import { getShiftPlannerContent } from "@/app/site/content/shift-planner";
 import { getTreatflowPayContent } from "@/app/site/content/treatflow-pay";
 import { getTreatmentDocumentationContent } from "@/app/site/content/treatment-documentation";
@@ -32,6 +33,7 @@ const DATED: Partial<Record<SeoPageKey, (market: SiteMarket) => string | undefin
   messaging: (m) => getMessagingContent(m).dates.modified,
   "customer-workflows": (m) => getClientWorkflowsContent(m).dates.modified,
   newsletter: (m) => getNewsletterContent(m).dates.modified,
+  statistics: (m) => getStatisticsContent(m).dates.modified,
   "treatflow-pay": (m) => getTreatflowPayContent(m)?.dates.modified,
 };
 

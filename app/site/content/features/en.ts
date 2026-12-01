@@ -146,6 +146,17 @@ export const featuresEn: FeaturesOverviewContent = {
         highlights: ["30+ templates", "Scheduled & automatic", "Tracked through to booking"],
       },
       {
+        href: { page: "statistics" },
+        icon: "bar-chart",
+        title: "Statistics",
+        description:
+          "Analyse revenue, appointments, clients and services for any period – compared with the previous one, with busiest days and no-show rate.",
+        color: "text-blue-600",
+        bg: "bg-blue-50",
+        border: "border-blue-200 hover:border-blue-400",
+        highlights: ["Any date range", "Compared with previous period", "Included in every plan"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Retail & stock",

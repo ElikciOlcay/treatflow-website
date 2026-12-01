@@ -136,6 +136,17 @@ export const featuresTr: FeaturesOverviewContent = {
         highlights: ["30'dan fazla şablon", "Planlı ve otomatik", "Randevuya kadar ölçüm"],
       },
       {
+        href: { page: "statistics" },
+        icon: "bar-chart",
+        title: "İstatistikler",
+        description:
+          "Ciro, randevu, müşteri ve hizmetleri istediğiniz dönem için analiz edin: önceki dönemle karşılaştırma, en yoğun günler ve gelmeme oranı.",
+        color: "text-blue-600",
+        bg: "bg-blue-50",
+        border: "border-blue-200 hover:border-blue-400",
+        highlights: ["Serbest tarih aralığı", "Önceki dönemle karşılaştırma", "Her pakete dahil"],
+      },
+      {
         href: { page: "shop" },
         icon: "shopping-bag",
         title: "Ürün satışı ve stok",
