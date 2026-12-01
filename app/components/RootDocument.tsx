@@ -4,6 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 import StickyMobileCTA from "./StickyMobileCTA";
 import AiSearchTrafficCapture from "./AiSearchTrafficCapture";
 import AdsAttributionCapture from "./AdsAttributionCapture";
+import LeadRevisitPing from "./LeadRevisitPing";
 import { GTM_CONTAINER_ID } from "@/lib/cookiebot";
 import "../globals.css";
 
@@ -115,6 +116,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         </noscript>
         {children}
         <AdsAttributionCapture />
+        <LeadRevisitPing />
         <AiSearchTrafficCapture />
         <StickyMobileCTA />
         {/* Vercel Web Analytics: cookielos, zählt Seitenaufrufe je Pfad und Quelle. */}
