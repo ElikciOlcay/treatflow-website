@@ -266,7 +266,7 @@ const manualBlogPosts: BlogPost[] = [
     {
         slug: 'kosmetikstudio-buchhaltung-steuern',
         title: 'Kosmetikstudio Buchhaltung: Was du steuerlich absetzen kannst',
-        excerpt: 'Spare bis zu 40% Steuern mit der richtigen Buchhaltung. Alle Ausgaben, die du als Kosmetikstudio-Betreiberin absetzen kannst - plus praktische Tipps für den Alltag.',
+        excerpt: 'Mit der richtigen Buchhaltung behältst du deine Steuern im Blick. Alle Ausgaben, die du als Kosmetikstudio-Betreiberin absetzen kannst - plus praktische Tipps für den Alltag.',
         category: 'Business',
         readTime: '13 min',
         publishDate: '18. Dezember 2024',

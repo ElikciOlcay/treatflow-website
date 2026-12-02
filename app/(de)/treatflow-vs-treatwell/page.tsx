@@ -10,9 +10,9 @@ import Footer from '@/app/components/Footer';
 import SocialProofBar from '@/app/components/SocialProofBar';
 
 export const metadata = {
-  title: 'Treatwell Kosten & Alternative: Vergleich mit Treatflow',
+  title: 'Treatwell Kosten & Preise 2026: Alternative im Vergleich',
   description:
-    'Was kostet Treatwell 2026? Abo-Preise, 35 % Provision auf Neukunden und 2 % Vorauszahlungsgebühr – im Vergleich zur provisionsfreien Alternative Treatflow für Kosmetikstudios.',
+    'Was kostet Treatwell 2026? Abo-Preise, 35 % Provision auf Neukunden und 2 % Vorauszahlungsgebühr – im Vergleich zur provisionsfreien Alternative Treatflow.',
   keywords: [
     'Treatflow vs Treatwell',
     'Treatwell Alternative',
