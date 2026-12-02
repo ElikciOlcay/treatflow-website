@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { twitterCard } from "@/app/i18n/seo";
 import { notFound } from "next/navigation";
 import TrSeoShell from "@/app/components/tr-seo/TrSeoShell";
 import TrGuideArticle from "@/app/components/tr-seo/TrGuideArticle";
@@ -28,6 +29,7 @@ export async function generateMetadata({
       locale: "tr_TR",
       type: "article",
     },
+    twitter: twitterCard(guide.title, guide.description),
   };
 }
 

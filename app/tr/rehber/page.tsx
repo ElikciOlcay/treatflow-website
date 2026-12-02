@@ -3,6 +3,7 @@ import Link from "next/link";
 import TrSeoShell from "@/app/components/tr-seo/TrSeoShell";
 import Breadcrumbs from "@/app/components/Breadcrumbs";
 import { BASE_URL } from "@/app/i18n/config";
+import { twitterCard } from "@/app/i18n/seo";
 import { TR_PATHS } from "@/app/i18n/tr-seo/paths";
 import { trGuides } from "@/app/i18n/tr-seo/guides";
 
@@ -18,6 +19,10 @@ export const metadata: Metadata = {
     url: `${BASE_URL}${TR_PATHS.guidesHub}`,
     locale: "tr_TR",
   },
+  twitter: twitterCard(
+    "Güzellik merkezi yazılımı rehberi",
+    "Treatflow rehberleri: seçim kriterleri, lazer, müşteri takibi, onam, karşılaştırma."
+  ),
 };
 
 export default function RehberHubPage() {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { twitterCard } from "@/app/i18n/seo";
 import Link from "next/link";
 import Image from "next/image";
 import { notFound } from "next/navigation";
@@ -46,6 +47,7 @@ export async function generateMetadata({
       locale: ogLocaleTags[raw],
       images: [{ url: `${BASE_URL}/images/og-blog.jpg`, width: 1200, height: 630, alt: "Treatflow Blog" }],
     },
+    twitter: twitterCard(ui.indexTitle, ui.indexDescription, `${BASE_URL}/images/og-blog.jpg`),
   };
 }
 

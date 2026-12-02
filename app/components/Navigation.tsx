@@ -2,7 +2,6 @@ import { ChevronDown } from "lucide-react";
 import Link from 'next/link';
 import MobileMenu from "./MobileMenu";
 import ChristmasHat from "./ChristmasHat";
-import LanguageSwitcher from "./LanguageSwitcher";
 import { APP_LOGIN_BY_MARKET, APP_REGISTER_BY_MARKET } from "../i18n/market-access";
 import { marketHomePath } from "../i18n/config";
 import { siteIcons } from "../site/icons";
@@ -174,7 +173,6 @@ export default function Navigation({
                         >
                             {nav.login}
                         </a>
-                        <LanguageSwitcher current={market} />
                         <a
                             href={registerUrl}
                             target="_blank"
