@@ -150,7 +150,6 @@ const priceRows = [
 
 const priceNotes = [
     'Kassen-Aktivierung (RKSV): einmalig 149 €',
-    'Setup-Service mit Einrichtung und Datenübernahme: einmalig 299 €',
     'WhatsApp-Erinnerungen optional: 0,09 € pro Nachricht',
     'Keine Provision pro Buchung, keine Transaktionsgebühr von Treatflow',
 ];
