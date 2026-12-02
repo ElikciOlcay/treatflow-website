@@ -308,8 +308,8 @@ export const homeDe: HomeContent = {
     monthly: "Monatlich",
     yearly: "Jährlich",
     saveBadge: "Spare 10%",
-    perMonth: "/Monat",
-    perYear: "/Jahr",
+    perMonth: "Monat",
+    perYear: "Jahr",
     vatNote: "zuzüglich MwSt.",
     basic: {
       name: "Basic",

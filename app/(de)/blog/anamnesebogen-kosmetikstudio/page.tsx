@@ -437,9 +437,13 @@ export default function BlogPost() {
                         <p className="text-gray-700 leading-relaxed mt-4">
                             Die digitale Unterschrift muss zur Person und zum Formular gehören, und du musst den Stand
                             später noch zeigen können. Behandlungseinwilligung und Datenschutz trennst du besser, damit
-                            klar ist, wozu zugestimmt wurde. Vorlagen und den Ablauf findest du beim{' '}
+                            klar ist, wozu zugestimmt wurde. Den digitalen Ablauf findest du beim{' '}
                             <Link href="/anamnesebogen-kosmetikstudio" className="text-indigo-600 hover:text-indigo-800">
                                 Anamnesebogen fürs Kosmetikstudio
+                            </Link>
+                            , ein Muster für den Start auf Papier in der{' '}
+                            <Link href="/anamnesebogen-kosmetik-vorlage-pdf" className="text-indigo-600 hover:text-indigo-800">
+                                Anamnesebogen-Vorlage als PDF
                             </Link>
                             .
                         </p>

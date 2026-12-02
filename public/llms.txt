@@ -95,6 +95,7 @@ Stand: 2026-11-09. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website
 - [Kosmetikstudio Kasse](https://www.treatflow.io/kosmetikstudio-kasse): Kasse für Kosmetikstudios
 - [Kassensystem Deutschland](https://www.treatflow.io/kassensystem-kosmetikstudio-deutschland): TSE und KassenSichV
 - [Registrierkasse Österreich](https://www.treatflow.io/registrierkasse-kosmetikstudio-oesterreich): RKSV
+- [Anamnesebogen-Vorlage PDF](https://www.treatflow.io/anamnesebogen-kosmetik-vorlage-pdf): Vorlage mit Einwilligungserklärung zum Download
 - [Hygieneplan PDF](https://www.treatflow.io/hygieneplan-kosmetikstudio-pdf): Vorlage zum Download
 - [NiSV-Checkliste PDF](https://www.treatflow.io/nisv-checkliste-kosmetikstudio-pdf): Vorlage zum Download
 - [Kundenkartei-Vorlage PDF](https://www.treatflow.io/kundenkartei-vorlage-kosmetikstudio-pdf): Vorlage zum Download
