@@ -138,7 +138,7 @@ const priceRows = [
         name: 'Treatflow Booking',
         detail: 'Kalender, Online-Buchung, Kundenkartei, Formulare, Dokumentation',
         monthly: '59 € pro Monat',
-        yearly: '636 € pro Jahr',
+        yearly: '637 € pro Jahr',
     },
     {
         name: 'Treatflow Kasse (RKSV), zusätzlich',
