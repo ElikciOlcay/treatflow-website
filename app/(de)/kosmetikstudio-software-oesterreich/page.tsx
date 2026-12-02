@@ -422,7 +422,7 @@ export default function KosmetikstudioSoftwareOesterreichPage() {
             <section id="demo" className="scroll-mt-24 py-16 bg-gradient-to-r from-emerald-600 to-teal-600">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-8">
-                        <h2 className="text-3xl font-bold text-white mb-4">Schau dir Treatflow in 20 Minuten an</h2>
+                        <h2 className="text-3xl font-bold text-white mb-4">Schau dir Treatflow in 30 Minuten an</h2>
                         <p className="text-emerald-50 text-lg max-w-2xl mx-auto leading-relaxed">
                             In einer kurzen Online-Demo zeige ich dir, wie Termine, Formulare und Kasse in deinem Studio zusammenspielen – unverbindlich und auf deine Behandlungen zugeschnitten.
                         </p>
