@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import { ArrowRight, CheckCircle, Loader2 } from "lucide-react";
+import { trackConversion } from "@/lib/analytics/conversions";
 
 export type AccessFormCopy = {
   nameLabel: string;
@@ -78,6 +79,7 @@ export default function InternationalAccessForm({
       if (!response.ok) throw new Error("request failed");
       formEl.reset();
       setStatus("success");
+      trackConversion("demo_request", { source: leadSource });
       const { trackGenerateLead } = await import("@/lib/analytics/googleAds");
       trackGenerateLead({
         source: leadSource,

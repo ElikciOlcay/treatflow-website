@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useState, type FormEvent } from 'react';
 import Link from 'next/link';
 import { ArrowRight, CheckCircle, Download, Loader2, Lock } from 'lucide-react';
+import { trackConversion } from '@/lib/analytics/conversions';
 import { normalizePhone, PHONE_COUNTRIES, type PhoneCountryCode } from '@/lib/phone';
 import {
     PREISRECHNER_LEAD_SOURCE,
@@ -185,6 +186,7 @@ export default function PriceCalculator() {
             }
             setUnlocked(true);
             setStatus('idle');
+            trackConversion('lead_magnet_download', { source: PREISRECHNER_LEAD_SOURCE });
             try {
                 window.sessionStorage.setItem(UNLOCK_KEY, '1');
                 window.sessionStorage.setItem(STUDIO_KEY, studioName.trim());

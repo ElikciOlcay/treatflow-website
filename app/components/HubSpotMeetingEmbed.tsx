@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { withAiSearchUtm } from '@/app/components/AiSearchTrafficCapture';
 import { applyStoredAttributionToUrl } from '@/lib/analytics/adsAttribution';
 import { DEMO_BOOKING_URL } from '@/app/i18n/market-access';
+import { trackConversion } from '@/lib/analytics/conversions';
 
 const HUBSPOT_ORIGIN = 'https://meetings-eu1.hubspot.com';
 
@@ -65,6 +66,7 @@ export default function HubSpotMeetingEmbed({
                 const w = window as Window & { dataLayer?: Record<string, unknown>[] };
                 w.dataLayer = w.dataLayer || [];
                 w.dataLayer.push({ event: 'demo_meeting_booked', landing_page: landingPage });
+                trackConversion('demo_booked', { source: landingPage });
             }
         };
 
