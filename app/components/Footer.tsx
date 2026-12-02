@@ -2,7 +2,7 @@ import { Fragment } from 'react';
 import Link from 'next/link';
 import SiteSchema from './SiteSchema';
 import CookieSettingsLink from './CookieSettingsLink';
-import { marketHomePath, marketLabels, switchableMarkets } from '../i18n/config';
+import CountrySwitcher from './CountrySwitcher';
 import type { SiteMarket } from '../site/content/shared';
 import { getFooterContent, type FooterContent } from '../site/content/footer';
 import { resolveFooter, type ResolvedFooterLink } from '../site/content/footer/resolve';
@@ -101,22 +101,9 @@ export default function Footer({
           <div className="text-center text-gray-400 text-sm">
             <p>&copy; {new Date().getFullYear()} Treatflow. {footer.rights}</p>
           </div>
-          {market !== 'de' && (
-            // Crawlbare Sprachlinks (wie im alten FooterEn) – auf DE bewusst nicht, damit DE unverändert bleibt
-            <div className="mt-4 flex flex-wrap justify-center gap-4 text-sm text-gray-500">
-              {switchableMarkets.map((m) => (
-                <Link
-                  key={m}
-                  href={marketHomePath(m)}
-                  hrefLang={m}
-                  lang={m}
-                  className="hover:text-white transition-colors"
-                >
-                  {marketLabels[m]}
-                </Link>
-              ))}
-            </div>
-          )}
+          <div className="mt-4">
+            <CountrySwitcher current={market} />
+          </div>
         </div>
       </div>
     </footer>

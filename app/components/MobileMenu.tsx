@@ -3,7 +3,6 @@
 import { useState } from 'react';
 import { Menu, X, ChevronDown } from 'lucide-react';
 import Link from 'next/link';
-import LanguageSwitcher from './LanguageSwitcher';
 import { siteIcons } from '../site/icons';
 import type { SiteMarket } from '../site/content/shared';
 import type { ResolvedNavigation } from '../site/content/navigation/resolve';
@@ -173,9 +172,6 @@ export default function MobileMenu({
                         )}
 
                         <div className="border-t border-gray-100 pt-4 mt-2 space-y-3">
-                            <div className="pb-2">
-                                <LanguageSwitcher current={market} />
-                            </div>
                             <a
                                 href={loginUrl}
                                 target="_blank"
