@@ -150,7 +150,6 @@ const priceRows = [
 
 const priceNotes = [
     'Kassen-Aktivierung (RKSV): einmalig 149 €',
-    'WhatsApp-Erinnerungen optional: 0,09 € pro Nachricht',
     'Keine Provision pro Buchung, keine Transaktionsgebühr von Treatflow',
 ];
 
@@ -328,7 +327,7 @@ export default function KosmetikstudioSoftwareOesterreichPage() {
             <section className="py-16 bg-gray-50">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-8">
-                        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Preise für Österreich</h2>
+                        <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-3">Preise</h2>
                         <p className="text-gray-600">Alle Preise netto, zuzüglich USt.</p>
                     </div>
                     <div className="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
