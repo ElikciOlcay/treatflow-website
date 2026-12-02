@@ -7,8 +7,8 @@ import Breadcrumbs, { generateBreadcrumbSchema } from '@/app/components/Breadcru
 import AiAnswerCapsule from '@/app/components/AiAnswerCapsule';
 
 export const metadata: Metadata = {
-    title: 'Kosmetikstudio Buchhaltung: Steuertipps',
-    description: 'Spare bis zu 40% Steuern mit der richtigen Buchhaltung. Alle Ausgaben, die du als Kosmetikstudio-Betreiberin absetzen kannst.',
+    title: 'Kosmetikstudio Buchhaltung: Steuertipps & Ausgaben absetzen',
+    description: 'Buchhaltung im Kosmetikstudio einfach erklärt: welche Ausgaben du absetzen kannst, welche Belege du sammeln solltest und wie du typische Fehler vermeidest.',
     keywords: ['Kosmetikstudio Buchhaltung', 'Steuerliche Absetzbarkeit', 'Beauty Business Steuern', 'Kosmetik Betriebsausgaben', 'Steuerberatung Kosmetik', 'Buchhaltung Beauty Salon'],
     authors: [{ name: 'Olcay Elikci' }],
     alternates: {
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     },
     openGraph: {
         title: 'Kosmetikstudio Buchhaltung: Was du absetzen kannst',
-        description: 'Spare bis zu 40% Steuern mit der richtigen Buchhaltung. Alle Ausgaben, die du als Kosmetikstudio-Betreiberin absetzen kannst.',
+        description: 'Mit der richtigen Buchhaltung behältst du deine Steuern im Blick. Alle Ausgaben, die du als Kosmetikstudio-Betreiberin absetzen kannst.',
         url: 'https://www.treatflow.io/blog/kosmetikstudio-buchhaltung-steuern',
         siteName: 'Treatflow Blog',
         images: [
@@ -37,7 +37,7 @@ export const metadata: Metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Kosmetikstudio Buchhaltung: Was du absetzen kannst',
-        description: 'Spare bis zu 40% Steuern mit der richtigen Buchhaltung. Alle Ausgaben für dein Kosmetikstudio.',
+        description: 'Mit der richtigen Buchhaltung behältst du deine Steuern im Blick. Alle Ausgaben für dein Kosmetikstudio.',
         images: ['/images/blog/kosmetikstudio-buchhaltung.jpg'],
     },
 };
@@ -47,7 +47,7 @@ export default function BlogPost() {
         "@context": "https://schema.org",
         "@type": "BlogPosting",
         "headline": "Kosmetikstudio Buchhaltung: Was du steuerlich absetzen kannst",
-        "description": "Spare bis zu 40% Steuern mit der richtigen Buchhaltung. Alle Ausgaben, die du als Kosmetikstudio-Betreiberin absetzen kannst - plus praktische Tipps für den Alltag.",
+        "description": "Mit der richtigen Buchhaltung behältst du deine Steuern im Blick. Alle Ausgaben, die du als Kosmetikstudio-Betreiberin absetzen kannst - plus praktische Tipps für den Alltag.",
         "image": "https://www.treatflow.io/images/blog/kosmetikstudio-buchhaltung.jpg",
         "author": {
             "@type": "Person",
@@ -127,7 +127,7 @@ export default function BlogPost() {
                         />
 
                         <p className="text-xl text-gray-600 leading-relaxed">
-                            Spare bis zu 40% Steuern mit der richtigen Buchhaltung. Alle Ausgaben, die du als Kosmetikstudio-Betreiberin
+                            Mit der richtigen Buchhaltung behältst du deine Steuern im Blick. Alle Ausgaben, die du als Kosmetikstudio-Betreiberin
                             absetzen kannst - plus praktische Tipps für den Alltag.
                         </p>
                     </div>

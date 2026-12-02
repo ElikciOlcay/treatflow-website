@@ -71,6 +71,11 @@ const faqData = [
             "Ja, ein Hygieneplan ist in allen Bundesländern für Kosmetikstudios und Nagelstudios verpflichtend. Die genauen Anforderungen richten sich nach der jeweiligen Hygieneverordnung des Bundeslandes. Das zuständige Gesundheitsamt kann bei Kontrollen die Vorlage des Hygieneplans verlangen.",
     },
     {
+        question: "Was enthält die Hygieneplan-Vorlage für Kosmetikstudios?",
+        answer:
+            "Die Vorlage ist ein Muster-Hygieneplan als PDF mit Checkliste. Sie deckt den Reinigungs- und Desinfektionsplan für Flächen und Geräte, die Instrumentenaufbereitung, die Händedesinfektion, die Abfallentsorgung, die persönliche Schutzausrüstung, die Dokumentation der Hygieneschritte und die Zuständigkeiten im Team ab. Du passt sie an die Behandlungen, Geräte und Abläufe deines Studios an.",
+    },
+    {
         question: "Für welche Studios ist die Vorlage geeignet?",
         answer:
             "Die Vorlage ist für Kosmetikstudios, Nagelstudios, Beauty-Salons, Lash Studios, Permanent-Makeup-Studios und ähnliche Betriebe geeignet. Sie deckt die wichtigsten Hygienebereiche ab und kann an die spezifischen Anforderungen deines Studios angepasst werden.",
