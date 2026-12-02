@@ -77,7 +77,7 @@ export default function StickyMobileCTA() {
     'flex items-center justify-center gap-2 w-full bg-indigo-600 text-white py-3.5 rounded-xl text-base font-semibold hover:bg-indigo-700 transition-colors';
 
   return (
-    <div className="fixed bottom-0 left-0 right-0 z-40 lg:hidden animate-slide-up">
+    <div data-cta="sticky_mobile" className="fixed bottom-0 left-0 right-0 z-40 lg:hidden animate-slide-up">
       <div className="bg-white/95 backdrop-blur-md border-t border-gray-200 shadow-[0_-4px_20px_rgba(0,0,0,0.1)] px-4 py-3">
         {external ? (
           <a href={ctaPath} target="_blank" rel="noopener noreferrer" className={className}>
