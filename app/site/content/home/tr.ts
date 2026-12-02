@@ -270,8 +270,8 @@ export const homeTr: HomeContent = {
     monthly: "Aylık",
     yearly: "Yıllık",
     saveBadge: "%10 indirim",
-    perMonth: "/ay",
-    perYear: "/yıl",
+    perMonth: "ay",
+    perYear: "yıl",
     vatNote: "KDV hariç",
     basic: {
       name: "Basic",

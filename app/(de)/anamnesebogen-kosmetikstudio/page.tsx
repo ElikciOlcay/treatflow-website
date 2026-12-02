@@ -8,17 +8,14 @@ import LeadDownloadForm from '@/app/components/LeadDownloadForm';
 import AiAnswerCapsule, { AiAnswerCapsuleGroup } from '@/app/components/AiAnswerCapsule';
 
 export const metadata = {
-    title: 'Anamnesebogen Kosmetik: Formulare & Vorlagen',
-    description: 'Digitale Anamnesebögen für Kosmetikstudios: Anamnese, Einwilligungen und Formulare papierlos ausfüllen. Vorlagen inklusive. DSGVO-konform.',
+    title: 'Anamnesebogen Kosmetik: digital ausfüllen & unterschreiben',
+    description: 'Anamnesebögen im Kosmetikstudio digital: Kundinnen füllen Anamnese und Einwilligung vorab oder am Tablet aus und unterschreiben. DSGVO-konform, 14 Tage gratis.',
     keywords: [
         'Anamnesebogen Kosmetik',
-        'Anamnesebogen Kosmetik Vorlage',
-        'Anamnesebogen Kosmetik Download',
         'Anamnese Fragebogen Kosmetik',
         'Kosmetik Anamnese Formular',
         'digitale Anamnesebögen Kosmetik',
         'Einwilligungserklärung Kosmetik',
-        'Einwilligungserklärung Kosmetik Vorlage',
         'Formulare Kosmetikstudio',
         'Anamnese Kosmetik digital',
         'Anamnesebogen Gesichtsbehandlung',
@@ -28,8 +25,8 @@ export const metadata = {
     },
     openGraph: {
         locale: 'de_DE',
-        title: 'Anamnesebogen Kosmetik: Digitale Formulare & Vorlagen',
-        description: 'Digitale Anamnesebögen für Kosmetikstudios: Anamnese, Einwilligungen und Formulare papierlos ausfüllen. Vorlagen inklusive. DSGVO-konform.',
+        title: 'Anamnesebogen Kosmetik: digitale Formulare',
+        description: 'Anamnesebögen im Kosmetikstudio digital: Kundinnen füllen Anamnese und Einwilligung vorab oder am Tablet aus und unterschreiben. DSGVO-konform, 14 Tage gratis.',
         url: 'https://www.treatflow.io/anamnesebogen-kosmetikstudio',
         images: [
             {
@@ -169,6 +166,11 @@ const internalLinks = [
         href: '/hygieneplan-kosmetikstudio-pdf',
         title: 'Hygieneplan-Vorlage (PDF)',
         description: 'Kostenlose Muster-Vorlage zum Download',
+    },
+    {
+        href: '/anamnesebogen-kosmetik-vorlage-pdf',
+        title: 'Anamnesebogen-Vorlage (PDF)',
+        description: 'Kostenlose Muster-Vorlage mit Einwilligung',
     },
 ];
 
@@ -525,6 +527,12 @@ export default function AnamnesebogenKosmetikstudioPage() {
                             successTitle="Dein Anamnesebogen ist bereit!"
                             compact
                         />
+                        <p className="text-sm text-gray-600 mt-4">
+                            Was die Vorlage enthält und für welche Behandlungen sie passt:{' '}
+                            <Link href="/anamnesebogen-kosmetik-vorlage-pdf" className="text-indigo-600 underline underline-offset-4 hover:text-indigo-700">
+                                Anamnesebogen-Vorlage als PDF
+                            </Link>
+                        </p>
                     </div>
                 </div>
             </section>

@@ -12,7 +12,7 @@ import LeadDownloadForm from "@/app/components/LeadDownloadForm";
 export const metadata: Metadata = {
     title: "Anamnesebogen Kosmetik Vorlage PDF: Kostenlos herunterladen",
     description:
-        "Anamnesebogen Kosmetik als PDF-Vorlage kostenlos herunterladen. Inkl. Einwilligungserklärung und Datenschutz. Für Kosmetikstudios, Lash-Studios und Beauty-Salons. Sofort einsetzbar.",
+        "Anamnesebogen Kosmetik als PDF-Vorlage kostenlos herunterladen – inklusive Einwilligungserklärung und Datenschutzhinweis. Für Kosmetik-, Lash- und PMU-Studios.",
     keywords: [
         "anamnesebogen kosmetik vorlage",
         "anamnesebogen kosmetik pdf",

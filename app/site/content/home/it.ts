@@ -267,8 +267,8 @@ export const homeIt: HomeContent = {
     monthly: "Mensile",
     yearly: "Annuale",
     saveBadge: "Risparmi il 10%",
-    perMonth: "/mese",
-    perYear: "/anno",
+    perMonth: "mese",
+    perYear: "anno",
     vatNote: "IVA esclusa",
     basic: {
       name: "Basic",

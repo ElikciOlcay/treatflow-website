@@ -12,7 +12,8 @@ import { generateFaqSchema } from '@/lib/schema';
 
 const clusterLinks = [
     { href: '/kosmetikstudio-software', title: 'Kosmetikstudio Software', description: 'Die All-in-One Lösung für dein Studio' },
-    { href: '/anamnesebogen-kosmetikstudio', title: 'Anamnesebogen-Vorlagen', description: 'Professionelle Vorlagen für alle Behandlungen' },
+    { href: '/anamnesebogen-kosmetikstudio', title: 'Anamnesebogen digital', description: 'Anamnese und Einwilligung papierlos ausfüllen' },
+    { href: '/anamnesebogen-kosmetik-vorlage-pdf', title: 'Anamnesebogen-Vorlage (PDF)', description: 'Kostenlose Muster-Vorlage zum Download' },
     { href: '/kundenverwaltung', title: 'Digitale Kundenkartei', description: 'Alle Kundendaten immer griffbereit' },
     { href: '/nisv-dokumentation-kosmetikstudio', title: 'NiSV-Dokumentation', description: 'Rechtssichere Dokumentation nach NiSV' },
 ];

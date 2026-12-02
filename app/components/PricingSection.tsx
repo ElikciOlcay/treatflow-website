@@ -10,6 +10,14 @@ import { homeDe } from "@/app/site/content/home/de";
 import type { PricingContent } from "@/app/site/content/home/types";
 import { gatedTexts, type SiteMarket } from "@/app/site/content/shared";
 
+/**
+ * Einheit hinter dem Preis ("/Monat"). Der Schrägstrich steht bewusst nicht in den Textdaten:
+ * als Wert wie "/Monat" landet er im ausgelieferten Seiten-Payload und Google liest ihn als Link (404).
+ */
+function perUnit(unit: string): string {
+  return `/${unit.replace(/^\//, "")}`;
+}
+
 /** Preisblock (Basic/Booking + DACH-Kassen-Add-on). Ohne Props = deutsche Seite. */
 export default function PricingSection({
   content = homeDe.pricing,
@@ -79,9 +87,9 @@ export default function PricingSection({
               <h3 className="text-2xl font-bold text-gray-900 mb-2">{basic.name}</h3>
               <div className="text-4xl font-bold text-gray-900 mb-1">
                 {isYearly ? (
-                  <>{basic.yearlyPrice}<span className="text-lg text-gray-600">{content.perYear}</span></>
+                  <>{basic.yearlyPrice}<span className="text-lg text-gray-600">{perUnit(content.perYear)}</span></>
                 ) : (
-                  <>{basic.monthlyPrice}<span className="text-lg text-gray-600">{content.perMonth}</span></>
+                  <>{basic.monthlyPrice}<span className="text-lg text-gray-600">{perUnit(content.perMonth)}</span></>
                 )}
               </div>
               {isYearly && (
@@ -129,9 +137,9 @@ export default function PricingSection({
               <h3 className="text-2xl font-bold mb-2">{booking.name}</h3>
               <div className="text-4xl font-bold mb-1">
                 {isYearly ? (
-                  <>{booking.yearlyPrice}<span className="text-lg text-indigo-200">{content.perYear}</span></>
+                  <>{booking.yearlyPrice}<span className="text-lg text-indigo-200">{perUnit(content.perYear)}</span></>
                 ) : (
-                  <>{booking.monthlyPrice}<span className="text-lg text-indigo-200">{content.perMonth}</span></>
+                  <>{booking.monthlyPrice}<span className="text-lg text-indigo-200">{perUnit(content.perMonth)}</span></>
                 )}
               </div>
               {isYearly && (
@@ -193,9 +201,9 @@ export default function PricingSection({
                   <div className="md:text-right flex-shrink-0">
                     <div className="text-4xl font-bold text-gray-900">
                       {isYearly ? (
-                        <>{addon.yearlyPrice}<span className="text-base text-gray-600">{content.perMonth}</span></>
+                        <>{addon.yearlyPrice}<span className="text-base text-gray-600">{perUnit(content.perMonth)}</span></>
                       ) : (
-                        <>{addon.monthlyPrice}<span className="text-base text-gray-600">{content.perMonth}</span></>
+                        <>{addon.monthlyPrice}<span className="text-base text-gray-600">{perUnit(content.perMonth)}</span></>
                       )}
                     </div>
                     <p className="text-xs text-gray-500">{addon.note}</p>
