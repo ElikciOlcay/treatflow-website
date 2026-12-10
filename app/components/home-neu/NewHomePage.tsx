@@ -145,19 +145,35 @@ function Toast({
   );
 }
 
+/** Stimmungsfoto (Studio-Serie). Rein dekorativ, die Aussage tragen die App-Bilder darüber. */
+function Photo({ src, className = "", sizes = "(max-width: 1024px) 100vw, 50vw" }: { src: string; className?: string; sizes?: string }) {
+  return (
+    <div className={`relative overflow-hidden rounded-3xl bg-gray-100 ${className}`}>
+      <Image src={src} alt="" fill sizes={sizes} className="object-cover" />
+    </div>
+  );
+}
+
 function FeatureVisual({ feature, market, img }: { feature: HomeNeuFeature; market: SiteMarket; img: (name: string) => string }) {
   const isDe = market === "de";
   if (feature.visual === "booking") {
     return (
-      <Reveal className={`relative ${isDe ? "pb-10 pr-6 sm:pr-10" : ""}`}>
-        <BrowserFrame src={img("buchungsseite.jpg")} alt={feature.alts[0]} />
-        {isDe && feature.alts[1] && (
+      <Reveal className="relative pb-10 pr-4 sm:pr-8">
+        <Photo src="/images/startseite/fotos/buchung.jpg" className="aspect-[4/3.4] sm:aspect-[4/3]" />
+        {isDe && feature.alts[1] ? (
           <PhoneFrame
             src="/images/startseite/de/handy-buchung.jpg"
             alt={feature.alts[1]}
             width={361}
             height={788}
-            className="absolute -bottom-4 right-0 w-[30%] max-w-[190px]"
+            className="absolute -bottom-2 right-0 w-[34%] max-w-[200px]"
+          />
+        ) : (
+          <BrowserFrame
+            src={img("buchungsseite.jpg")}
+            alt={feature.alts[0]}
+            className="absolute -bottom-2 right-0 w-[62%]"
+            sizes="(max-width: 1024px) 60vw, 30vw"
           />
         )}
       </Reveal>
@@ -165,26 +181,31 @@ function FeatureVisual({ feature, market, img }: { feature: HomeNeuFeature; mark
   }
   if (feature.visual === "records") {
     return (
-      <Reveal className="relative pb-14 pl-6 sm:pl-12">
-        <BrowserFrame src={img("kunden.jpg")} alt={feature.alts[0]} />
+      <Reveal className="relative pb-12 pl-4 sm:pl-8">
+        <Photo src="/images/startseite/fotos/dokumentation.jpg" className="aspect-[4/3.4] sm:aspect-[4/3]" />
         <BrowserFrame
-          src={img("dokumentation.jpg")}
-          alt={feature.alts[1] ?? ""}
-          className="absolute -bottom-2 left-0 w-[62%] sm:-left-2"
-          sizes="(max-width: 1024px) 60vw, 35vw"
+          src={img("kunden.jpg")}
+          alt={feature.alts[0]}
+          className="absolute -bottom-2 left-0 w-[64%]"
+          sizes="(max-width: 1024px) 60vw, 30vw"
         />
       </Reveal>
     );
   }
   if (feature.visual === "forms") {
     return (
-      <Reveal className="relative">
-        <div className="absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-br from-indigo-100 via-violet-50 to-fuchsia-100" aria-hidden="true" />
-        <BrowserFrame src={img("formulare.jpg")} alt={feature.alts[0]} />
+      <Reveal className="relative pb-10 pr-4 sm:pr-8">
+        <Photo src="/images/startseite/fotos/formulare.jpg" className="aspect-[4/3.4] sm:aspect-[4/3]" />
+        <BrowserFrame
+          src={img("formulare.jpg")}
+          alt={feature.alts[0]}
+          className="absolute -bottom-2 right-0 w-[64%]"
+          sizes="(max-width: 1024px) 60vw, 30vw"
+        />
       </Reveal>
     );
   }
-  // Kasse (nur DE)
+  // Kasse (nur DE). Foto folgt, sobald das Motiv „Bezahlen am Empfang“ generiert ist.
   return (
     <Reveal className="relative pb-10">
       <div className="absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-br from-indigo-100 via-violet-50 to-fuchsia-100" aria-hidden="true" />
@@ -357,9 +378,16 @@ export default function NewHomePage({
       {/* 3. Drei Säulen */}
       <section className="bg-indigo-50/70 py-20 lg:py-24">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <h2 className="max-w-2xl text-4xl font-bold tracking-[-0.03em] text-gray-950 sm:text-5xl">{content.pillars.title}</h2>
-          <p className="mt-4 max-w-2xl text-lg text-gray-600">{content.pillars.subtitle}</p>
-          <div className="mt-12 grid gap-10 md:grid-cols-3">
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <h2 className="max-w-2xl text-4xl font-bold tracking-[-0.03em] text-gray-950 sm:text-5xl">{content.pillars.title}</h2>
+              <p className="mt-4 max-w-2xl text-lg text-gray-600">{content.pillars.subtitle}</p>
+            </div>
+            <Reveal>
+              <Photo src="/images/startseite/fotos/empfang.jpg" className="aspect-[16/10]" />
+            </Reveal>
+          </div>
+          <div className="mt-14 grid gap-10 md:grid-cols-3">
             {content.pillars.items.map((p, i) => (
               <div key={p.title} className="border-t border-indigo-200 pt-6">
                 <div className="mb-3 text-sm font-semibold text-indigo-600">0{i + 1}</div>
@@ -424,9 +452,16 @@ export default function NewHomePage({
       {/* 6. Betreuung */}
       <section className="bg-gray-50 py-20 lg:py-28">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <h2 className="max-w-2xl text-4xl font-bold tracking-[-0.03em] text-gray-950 sm:text-5xl">{content.support.title}</h2>
-          <p className="mt-4 max-w-2xl text-lg text-gray-600">{content.support.subtitle}</p>
-          <div className="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <h2 className="max-w-2xl text-4xl font-bold tracking-[-0.03em] text-gray-950 sm:text-5xl">{content.support.title}</h2>
+              <p className="mt-4 max-w-2xl text-lg text-gray-600">{content.support.subtitle}</p>
+            </div>
+            <Reveal>
+              <Photo src="/images/startseite/fotos/betreuung.jpg" className="aspect-[16/10]" />
+            </Reveal>
+          </div>
+          <div className="mt-14 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
             {support.map(({ icon, title, text }) => {
               const Icon = supportIcons[icon];
               return (
@@ -467,7 +502,9 @@ export default function NewHomePage({
 
       {/* 8. Abschluss */}
       <section className="px-4 pb-24 sm:px-6">
-        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] bg-gray-950 px-6 py-20 text-center sm:px-12 lg:py-24">
+        <div className="relative mx-auto max-w-6xl overflow-hidden rounded-[2rem] bg-gray-950 px-6 py-20 text-center sm:px-12 lg:py-28">
+          <Image src="/images/startseite/fotos/studio.jpg" alt="" fill sizes="(max-width: 1200px) 100vw, 1150px" className="object-cover opacity-30" />
+          <div className="pointer-events-none absolute inset-0 bg-gray-950/55" aria-hidden="true" />
           <div
             className="pointer-events-none absolute inset-0 bg-[radial-gradient(50%_70%_at_20%_110%,rgba(99,102,241,0.55),transparent_60%),radial-gradient(45%_60%_at_85%_-10%,rgba(217,70,239,0.45),transparent_60%)]"
             aria-hidden="true"
