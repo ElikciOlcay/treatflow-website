@@ -18,7 +18,6 @@ import {
   Truck,
   UserRoundCheck,
 } from "lucide-react";
-import PricingSection from "@/app/components/PricingSection";
 import FAQSection from "@/app/components/FAQSection";
 import HomeSeoLinks from "@/app/components/home/HomeSeoLinks";
 import { APP_REGISTER_BY_MARKET, demoBookingUrl } from "@/app/i18n/market-access";
@@ -27,6 +26,7 @@ import { homeDe } from "@/app/site/content/home/de";
 import { BrowserFrame, PhoneFrame } from "./devices";
 import { CountUp, Reveal } from "./motion";
 import ReviewsAndFilm, { type Review } from "./ReviewsAndFilm";
+import PricingNeu from "./PricingNeu";
 
 /**
  * ENTWURF neue Startseite (Stil: große Produktbilder, ruhige Flächen, gezielte Bewegung).
@@ -544,8 +544,8 @@ export default function NewHomePage() {
         </div>
       </section>
 
-      {/* ───────────── 7. Preise & FAQ (bestehende Bausteine) ───────────── */}
-      <PricingSection content={homeDe.pricing} market={market} />
+      {/* ───────────── 7. Preise (neu) & FAQ (bestehend) ───────────── */}
+      <PricingNeu registerUrl={APP_REGISTER_BY_MARKET[market]} />
       <FAQSection content={homeDe.faq} market={market} />
 
       {/* ───────────── 8. Abschluss ───────────── */}
