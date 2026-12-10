@@ -42,7 +42,7 @@ import PricingNeu from "./PricingNeu";
 const industries: { key: IndustryKey; img: string; page: Parameters<typeof resolveHref>[1] }[] = [
   { key: "beauty", img: "/images/branchen/hero-kosmetikstudio.jpg", page: { page: "beauty-salon-software" } },
   { key: "aesthetic", img: "/images/branchen/hero-aesthetik.jpg", page: { page: "aesthetic-clinic-software" } },
-  { key: "laser", img: "/images/branchen/hero-laser.jpg", page: { page: "laser-hair-removal-software" } },
+  { key: "laser", img: "/images/startseite/fotos/laser-raum.jpg", page: { page: "laser-hair-removal-software" } },
   { key: "nails", img: "/images/branchen/hero-nagelstudio.jpg", page: { page: "nail-salon-software" } },
   { key: "lashes", img: "/images/branchen/hero-lash.jpg", page: { page: "lash-studio-software" } },
   { key: "pmu", img: "/images/branchen/hero-pmu.jpg", page: { page: "permanent-makeup-software" } },
@@ -159,7 +159,7 @@ function FeatureVisual({ feature, market, img }: { feature: HomeNeuFeature; mark
   if (feature.visual === "booking") {
     return (
       <Reveal className="relative pb-10 pr-4 sm:pr-8">
-        <Photo src="/images/startseite/fotos/buchung.jpg" className="aspect-[4/3.4] sm:aspect-[4/3]" />
+        <Photo src="/images/startseite/fotos/erinnerung-cafe.jpg" className="aspect-[4/3.4] sm:aspect-[4/3]" />
         {isDe && feature.alts[1] ? (
           <PhoneFrame
             src="/images/startseite/de/handy-buchung.jpg"
@@ -205,13 +205,21 @@ function FeatureVisual({ feature, market, img }: { feature: HomeNeuFeature; mark
       </Reveal>
     );
   }
-  // Kasse (nur DE). Foto folgt, sobald das Motiv „Bezahlen am Empfang“ generiert ist.
+  // Kasse (nur DE): Foto „Bezahlen am Empfang“, Kasse als Fenster davor
   return (
-    <Reveal className="relative pb-10">
-      <div className="absolute -inset-6 -z-10 rounded-[2.5rem] bg-gradient-to-br from-indigo-100 via-violet-50 to-fuchsia-100" aria-hidden="true" />
-      <BrowserFrame src="/images/startseite/de/kasse.jpg" alt={feature.alts[0]} url="kasse.treatflow.io" width={1164} height={728} />
+    <Reveal className="relative pb-12 pr-4 sm:pr-8">
+      <Photo src="/images/startseite/fotos/bezahlen-empfang.jpg" className="aspect-[4/3.4] sm:aspect-[4/3]" />
+      <BrowserFrame
+        src="/images/startseite/de/kasse.jpg"
+        alt={feature.alts[0]}
+        url="kasse.treatflow.io"
+        width={1164}
+        height={728}
+        className="absolute -bottom-2 right-0 w-[50%]"
+        sizes="(max-width: 1024px) 50vw, 25vw"
+      />
       {feature.badge && (
-        <div className="absolute -bottom-1 left-6 flex items-center gap-3 rounded-2xl bg-white py-3 pl-3 pr-5 shadow-[0_20px_50px_-20px_rgba(30,27,75,0.45)] ring-1 ring-gray-900/5">
+        <div className="absolute left-4 top-4 hidden sm:flex items-center gap-3 rounded-2xl bg-white py-3 pl-3 pr-5 shadow-[0_20px_50px_-20px_rgba(30,27,75,0.45)] ring-1 ring-gray-900/5">
           <span className="flex h-9 w-9 items-center justify-center rounded-xl bg-emerald-50 text-emerald-600">
             <Receipt className="h-4 w-4" />
           </span>
