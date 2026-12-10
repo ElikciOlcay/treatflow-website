@@ -88,6 +88,24 @@ export type HomeNeuPricing = {
   vatAll: string;
 };
 
+/** Kundenvideo („Meet the Studio“). Nur setzen, wo es ein Video in der Sprache gibt (bisher DE). */
+export type HomeNeuCustomerStory = {
+  kicker: string;
+  title: string;
+  text: string;
+  points: string[];
+  person: string;
+  cta: string;
+  video: {
+    src: string;
+    poster: string;
+    posterAlt: string;
+    playLabel: string;
+    /** Für das VideoObject-Schema (JSON-LD) */
+    schema: { name: string; description: string; uploadDate: string; duration: string };
+  };
+};
+
 export type HomeNeuContent = {
   hero: {
     rating: string;
@@ -113,6 +131,7 @@ export type HomeNeuContent = {
     items: HomeNeuReview[];
     film?: { caption: string; sub: string; label: string };
   };
+  customerStory?: HomeNeuCustomerStory;
   support: {
     title: string;
     subtitle: string;
