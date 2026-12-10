@@ -215,7 +215,7 @@ export default function NewHomePage() {
               ))}
             </span>
             <span>
-              <strong className="font-semibold text-gray-950">4,6</strong> auf Google<span className="hidden sm:inline"> · von 500+ Studios getestet</span>
+              <strong className="font-semibold text-gray-950">4,6</strong> auf Google<span className="hidden sm:inline"> · 500+ Studios vertrauen Treatflow</span>
             </span>
           </span>
           <h1 className="text-[2.6rem] font-bold leading-[1.04] tracking-[-0.035em] text-gray-950 sm:text-6xl lg:text-7xl">
@@ -296,7 +296,7 @@ export default function NewHomePage() {
               <div className="text-4xl font-bold tracking-tight sm:text-5xl">
                 <CountUp to={500} suffix="+" />
               </div>
-              <div className="mt-1 text-sm text-white/80">Studios haben getestet</div>
+              <div className="mt-1 text-sm text-white/80">Studios vertrauen Treatflow</div>
             </div>
             <div>
               <div className="text-4xl font-bold tracking-tight sm:text-5xl">
