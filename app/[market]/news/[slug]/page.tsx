@@ -120,7 +120,7 @@ export default async function NewsDetailPage({ params }: PageProps) {
               href={appLink}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-indigo-700 transition-colors"
+              className="inline-flex items-center bg-gray-950 text-white px-6 py-3 rounded-full font-semibold hover:bg-gray-800 transition-colors"
             >
               {update.link_label || "Open in Treatflow"}
               <ArrowRight className="ml-2 h-4 w-4" />

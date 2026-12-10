@@ -64,7 +64,7 @@ export default function BlogPost() {
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="mb-8">
                         <div className="flex items-center gap-4 mb-6">
-                            <span className="bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium">Organisation</span>
+                            <span className="px-4 py-2 rounded-full text-sm font-medium bg-white text-gray-700 ring-1 ring-gray-200 font-medium">Organisation</span>
                             <div className="flex items-center text-gray-500"><Calendar className="h-4 w-4 mr-2" />20. Dezember 2024</div>
                             <div className="flex items-center text-gray-500"><Clock className="h-4 w-4 mr-2" />4 min Lesezeit</div>
                         </div>
@@ -97,7 +97,7 @@ export default function BlogPost() {
                                 Treatflow bringt Tages-, Wochen- und Monatsansicht. Buchungslink für Kunden, Erinnerungen inklusive.
                             </p>
                             <div className="flex flex-col sm:flex-row gap-4">
-                                <Link href="https://app.treatflow.io/auth/register?lang=de" target="_blank" className="inline-flex items-center bg-white text-indigo-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-50 transition-colors">
+                                <Link href="https://app.treatflow.io/auth/register?lang=de" target="_blank" className="inline-flex items-center bg-white text-gray-950 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">
                                     Kostenlos testen <ArrowRight className="ml-2 h-4 w-4" />
                                 </Link>
                                 <Link href="/terminkalender" className="inline-flex items-center border border-white text-white px-6 py-3 rounded-lg font-semibold hover:bg-white hover:text-indigo-600 transition-colors">Mehr erfahren</Link>

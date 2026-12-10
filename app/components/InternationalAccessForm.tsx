@@ -185,7 +185,7 @@ export default function InternationalAccessForm({
       <button
         type="submit"
         disabled={status === "loading"}
-        className="inline-flex w-full items-center justify-center rounded-xl bg-indigo-600 px-6 py-3.5 font-semibold text-white transition-colors hover:bg-indigo-700 disabled:opacity-70 sm:w-auto"
+        className="inline-flex w-full items-center justify-center rounded-full bg-gray-950 px-6 py-3.5 font-semibold text-white transition-colors hover:bg-gray-800 disabled:opacity-70 sm:w-auto"
       >
         {status === "loading" ? (
           <Loader2 className="mr-2 h-5 w-5 animate-spin" />

@@ -41,7 +41,7 @@ export default function PermanentMakeupSoftwareDeutschlandPage() {
         <div className="min-h-screen bg-white">
             <Navigation />
 
-            <section className="pt-32 pb-16 bg-gradient-to-br from-rose-50 via-white to-pink-50">
+            <section className="pt-32 pb-16 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
                 <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center">
                         <div className="inline-flex items-center bg-rose-100 text-rose-700 px-4 py-2 rounded-full text-sm font-medium mb-6">

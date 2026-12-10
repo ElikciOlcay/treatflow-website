@@ -107,11 +107,11 @@ export default function BlogPost() {
                 { label: 'Gutscheine Kosmetikstudio verkaufen: Umsatz-Booster' },
             ]} />
             {/* Hero */}
-            <section className="pt-6 pb-16 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+            <section className="pt-6 pb-16 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
                     <div className="mb-6">
-                        <span className="inline-block bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium">
+                        <span className="inline-block px-3 py-1 rounded-full text-sm font-medium bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                             Business
                         </span>
                     </div>
@@ -370,7 +370,7 @@ export default function BlogPost() {
                                 href="https://app.treatflow.io/auth/register?lang=de"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors"
+                                className="inline-flex items-center bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors"
                             >
                                 Jetzt kostenlos starten
                                 <ArrowRight className="ml-2 h-5 w-5" />

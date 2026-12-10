@@ -158,14 +158,14 @@ export default function KosmetikstudioKassePage() {
             />
 
             {/* Hero */}
-            <section className="pb-20 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+            <section className="pb-20 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
                 <Breadcrumbs items={[
                     { label: 'Funktionen', href: '/funktionen' },
                     { label: 'Kosmetikstudio Kasse' },
                 ]} />
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center max-w-4xl mx-auto">
-                        <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                        <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                             <Receipt className="h-4 w-4 mr-2" />
                             Kasse für Kosmetikstudios
                         </div>
@@ -187,7 +187,7 @@ export default function KosmetikstudioKassePage() {
                                 href="https://app.treatflow.io/auth/register?lang=de"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="bg-indigo-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-indigo-700 transition-colors duration-200 flex items-center justify-center"
+                                className="bg-gray-950 text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 transition-colors duration-200 flex items-center justify-center"
                             >
                                 14 Tage kostenlos testen
                                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -299,7 +299,7 @@ export default function KosmetikstudioKassePage() {
                         <p className="text-indigo-200 text-sm mb-6">einmalig 149 € Einrichtung · keine Provision pro Verkauf</p>
                         <Link
                             href="/preise"
-                            className="inline-flex items-center bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors"
+                            className="inline-flex items-center bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors"
                         >
                             Alle Preise ansehen
                             <ArrowRight className="ml-2 h-5 w-5" />
@@ -370,7 +370,7 @@ export default function KosmetikstudioKassePage() {
                             href="https://app.treatflow.io/auth/register?lang=de"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors duration-200 flex items-center justify-center"
+                            className="bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-200 flex items-center justify-center"
                         >
                             14 Tage gratis testen
                             <ArrowRight className="ml-2 h-5 w-5" />

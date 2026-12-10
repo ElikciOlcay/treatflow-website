@@ -96,7 +96,7 @@ export default function DokumentationFormulareLandingPage() {
             </nav>
 
             {/* Hero Section */}
-            <section className="relative bg-gradient-to-br from-blue-50 via-white to-purple-50 pt-20 pb-16 overflow-hidden">
+            <section className="relative pt-20 pb-16 overflow-hidden bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
                 <div className="absolute inset-0 bg-[url('/images/grid-pattern.svg')] opacity-5"></div>
                 <div className="container mx-auto px-4 relative z-10">
                     <div className="grid lg:grid-cols-2 gap-12 items-center">

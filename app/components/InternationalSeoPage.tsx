@@ -150,9 +150,9 @@ export default function InternationalSeoPage({
       />
 
       {/* Hero */}
-      <section className="pt-8 pb-16 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+      <section className="pt-8 pb-16 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+          <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
             {content.hero.eyebrow}
           </div>
           <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-4">{content.hero.h1}</h1>
@@ -162,7 +162,7 @@ export default function InternationalSeoPage({
           <div className="flex justify-center">
             <CtaTag
               {...ctaProps}
-              className="bg-indigo-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-indigo-700 transition-colors flex items-center justify-center"
+              className="bg-gray-950 text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 transition-colors flex items-center justify-center"
             >
               {primaryLabel}
               <ArrowRight className="ml-2 h-5 w-5" />
@@ -426,14 +426,14 @@ export default function InternationalSeoPage({
       )}
 
       {/* CTA */}
-      <section className="py-20 bg-indigo-600">
+      <section className="py-20 bg-gray-950">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4">{bottomTitle}</h2>
           <p className="text-indigo-100 text-lg mb-8">{bottomText}</p>
           <div className="flex justify-center">
             <CtaTag
               {...ctaProps}
-              className="bg-white text-indigo-600 px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-gray-50 transition-all duration-300 inline-flex items-center justify-center"
+              className="bg-white text-gray-950 px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-100 transition-all duration-300 inline-flex items-center justify-center"
             >
               {primaryLabel}
               <ArrowRight className="ml-2 h-5 w-5" />

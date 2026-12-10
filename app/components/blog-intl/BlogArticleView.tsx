@@ -115,14 +115,14 @@ export default function BlogArticleView({
     <article className="bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <header className="pt-28 pb-10 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+      <header className="pt-28 pb-10 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
         <div className="max-w-3xl mx-auto px-4 sm:px-6">
           <nav aria-label="Breadcrumb" className="text-sm text-gray-500 mb-6 flex flex-wrap gap-2">
             <Link href={homeHref} className="hover:text-indigo-600">{ui.home}</Link>
             <span>/</span>
             <Link href={blogHref} className="hover:text-indigo-600">Blog</Link>
           </nav>
-          <span className="inline-block bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium mb-4">
+          <span className="inline-block px-3 py-1 rounded-full text-sm font-medium mb-4 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
             {post.category}
           </span>
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-gray-900 leading-tight mb-6">{post.title}</h1>

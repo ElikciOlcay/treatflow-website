@@ -73,7 +73,7 @@ export default function KosmetikstudioSoftwareVergleichPage() {
             <Navigation />
             <Breadcrumbs items={breadcrumbItems} />
 
-            <section className="pt-32 pb-20 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+            <section className="pt-32 pb-20 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
                         Kosmetikstudio Software im <span className="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">Vergleich</span>
@@ -136,7 +136,7 @@ export default function KosmetikstudioSoftwareVergleichPage() {
                             href="https://app.treatflow.io/auth/register?lang=de"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors duration-200 flex items-center justify-center"
+                            className="bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-200 flex items-center justify-center"
                         >
                             14 Tage gratis testen
                             <ArrowRight className="ml-2 h-5 w-5" />

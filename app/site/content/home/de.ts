@@ -113,7 +113,7 @@ export const homeDe: HomeContent = {
     demoCta: "Demo buchen",
     checks: ["Ohne Kreditkarte", "In 2 Minuten startklar", "Jederzeit kündbar"],
     rating: "4,6/5 auf Google",
-    tested: { before: "Bereits von ", highlight: "500+ Studios", after: " getestet" },
+    tested: { before: "", highlight: "500+ Studios", after: " vertrauen Treatflow" },
     calendarLocale: "de-DE",
     newBookingLabel: "Neue Buchung",
     image: {
@@ -126,7 +126,7 @@ export const homeDe: HomeContent = {
   socialProof: {
     rating: "4,6/5 auf Google",
     allReviews: "Alle Reviews ansehen",
-    tested: { before: "Bereits von ", highlight: "500+ Studios", after: " getestet" },
+    tested: { before: "", highlight: "500+ Studios", after: " vertrauen Treatflow" },
     reviews: [
       {
         text: "Support ist herausragend – immer nett, freundlich und lösungsorientiert. Klare Empfehlung!",

@@ -71,7 +71,7 @@ export default function NewsletterForm() {
                 <button
                     type="submit"
                     disabled={status === 'loading' || !consent}
-                    className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors duration-200 flex items-center justify-center disabled:opacity-60 disabled:cursor-not-allowed"
+                    className="bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-200 flex items-center justify-center disabled:opacity-60 disabled:cursor-not-allowed"
                 >
                     {status === 'loading' ? (
                         <Loader2 className="h-4 w-4 animate-spin" />

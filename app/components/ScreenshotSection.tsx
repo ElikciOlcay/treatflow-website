@@ -101,7 +101,7 @@ export default function ScreenshotSection() {
             href="https://app.treatflow.io/auth/register?lang=de"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-block bg-indigo-600 text-white px-8 py-4 rounded-lg text-lg font-semibold hover:bg-indigo-700 transition-colors"
+            className="inline-block bg-gray-950 text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-800 transition-colors"
           >
             Jetzt kostenlos testen
           </a>
