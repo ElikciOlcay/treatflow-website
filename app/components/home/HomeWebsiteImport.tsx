@@ -250,7 +250,7 @@ export default function HomeWebsiteImport({ content, market }: { content: HomeWe
 
   return (
     <section className="bg-white px-4 py-16 sm:px-6 lg:px-8 lg:py-20" aria-labelledby="website-import-title">
-      <div className="mx-auto max-w-5xl overflow-hidden rounded-3xl border border-indigo-100 bg-gradient-to-br from-indigo-50 via-white to-sky-50 p-6 shadow-[0_30px_70px_-45px_rgba(79,70,229,0.55)] sm:p-10">
+      <div className="mx-auto max-w-5xl overflow-hidden rounded-3xl border border-indigo-100 p-6 shadow-[0_30px_70px_-45px_rgba(79,70,229,0.55)] sm:p-10 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
         {done ? (
           <ScanResultView
             content={content}

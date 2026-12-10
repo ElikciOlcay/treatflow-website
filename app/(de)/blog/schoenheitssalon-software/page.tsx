@@ -64,7 +64,7 @@ export default function BlogPost() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
           <div className="flex items-center gap-4 mb-6">
-            <span className="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium">Software</span>
+            <span className="px-3 py-1 rounded-full text-sm font-medium bg-white text-gray-700 ring-1 ring-gray-200 font-medium">Software</span>
             <div className="flex items-center text-gray-500 text-sm">
               <Calendar className="h-4 w-4 mr-1" />
               24. März 2026

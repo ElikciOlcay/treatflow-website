@@ -17,6 +17,11 @@
   box-sizing: border-box;
 }
 
+/* Überschriften im neuen Stil: enger gesetzt (Tailwind-Klassen überschreiben das) */
+h1, h2 {
+  letter-spacing: -0.03em;
+}
+
 html {
   scroll-behavior: smooth;
 }

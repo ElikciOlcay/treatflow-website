@@ -120,7 +120,7 @@ export default function BlogPost() {
                     {/* Article Meta */}
                     <div className="mb-8">
                         <div className="flex items-center gap-4 mb-6">
-                            <span className="bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium">
+                            <span className="px-4 py-2 rounded-full text-sm font-medium bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                                 Kundenbindung
                             </span>
                             <div className="flex items-center text-gray-500">

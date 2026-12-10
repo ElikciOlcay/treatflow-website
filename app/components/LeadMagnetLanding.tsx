@@ -49,7 +49,7 @@ export default function LeadMagnetLanding({ magnet }: { magnet: LeadMagnet }) {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid lg:grid-cols-2 gap-12 items-start">
                         <div>
-                            <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                            <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                                 <FileText className="h-4 w-4 mr-2" />
                                 {magnet.badge}
                             </div>

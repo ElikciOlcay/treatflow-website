@@ -25,7 +25,7 @@ export default function KasseHero({ breadcrumbs }: { breadcrumbs: { label: strin
             <div className="relative mx-auto max-w-7xl px-4 pt-2 sm:px-6 sm:pt-6 lg:px-8">
                 <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.02fr_0.98fr] lg:gap-14">
                     <div className="text-center lg:text-left">
-                        <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-indigo-100 px-4 py-1.5 text-sm font-semibold text-indigo-700">
+                        <div className="mb-6 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                             <Receipt className="h-4 w-4" />
                             Treatflow Kasse · TSE &amp; RKSV
                         </div>

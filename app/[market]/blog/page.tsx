@@ -85,9 +85,9 @@ export default async function BlogIndexPage({
   return (
     <div className="bg-white">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <section className="pt-32 pb-16 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+      <section className="pt-32 pb-16 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 text-center">
-          <span className="inline-block bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+          <span className="inline-block px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
             {ui.indexEyebrow}
           </span>
           <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6">{ui.indexTitle}</h1>

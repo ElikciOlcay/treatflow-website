@@ -34,7 +34,7 @@ export default function UeberUnsPage() {
             <Navigation />
 
             {/* Hero Section */}
-            <section className="pt-32 pb-20 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+            <section className="pt-32 pb-20 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-16">
                         <div className="inline-flex items-center gap-2 bg-green-100 text-green-700 px-4 py-2 rounded-full text-sm font-semibold mb-6">

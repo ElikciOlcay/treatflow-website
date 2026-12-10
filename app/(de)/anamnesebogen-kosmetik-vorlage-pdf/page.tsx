@@ -135,11 +135,11 @@ export default function AnamnesebogenKosmetikVorlagePdfPage() {
             <Navigation />
 
             {/* Hero Section */}
-            <section className="pt-32 pb-20 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+            <section className="pt-32 pb-20 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid lg:grid-cols-2 gap-12 items-start">
                         <div>
-                            <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                            <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                                 <FileText className="h-4 w-4 mr-2" />
                                 Kostenlose PDF-Vorlage
                             </div>
@@ -385,7 +385,7 @@ export default function AnamnesebogenKosmetikVorlagePdfPage() {
                         <div className="bg-white rounded-2xl border-2 border-indigo-200 p-6">
                             <div className="flex items-center gap-2 mb-4">
                                 <h3 className="text-xl font-semibold text-gray-900">Digitale Anamnesebogen</h3>
-                                <span className="bg-indigo-100 text-indigo-700 text-xs font-medium px-2 py-1 rounded-full flex items-center gap-1">
+                                <span className="text-xs font-medium px-2 py-1 rounded-full flex items-center gap-1 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                                     <Sparkles className="h-3 w-3" /> Empfohlen
                                 </span>
                             </div>

@@ -203,7 +203,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
       <section className="pt-28 pb-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
           <div className="order-1 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
               {content.hero.eyebrow}
             </div>
             <h1 className="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-900 leading-tight mb-4">
@@ -310,7 +310,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
                   key={item.step}
                   className="bg-white rounded-xl border border-gray-100 p-5 text-center"
                 >
-                  <div className="w-10 h-10 mx-auto mb-3 rounded-full bg-indigo-100 text-indigo-700 font-bold flex items-center justify-center">
+                  <div className="w-10 h-10 mx-auto mb-3 rounded-full flex items-center justify-center bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                     {item.step}
                   </div>
                   <h3 className="font-semibold text-gray-900 mb-2">{item.title}</h3>
@@ -667,7 +667,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
       <section id="pricing" className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <div className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-4 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
               <Star className="h-4 w-4 fill-current" />
               {content.pricing.badge}
             </div>
@@ -753,7 +753,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
       <section className="py-20 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <div className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-4 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
               <HelpCircle className="h-4 w-4" />
               {content.faq.badge}
             </div>

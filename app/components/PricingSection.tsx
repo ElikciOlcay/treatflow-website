@@ -40,7 +40,7 @@ export default function PricingSection({
     <section id="pricing" className="py-20 bg-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-4 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
             <Star className="h-4 w-4 fill-current" />
             {content.eyebrow}
           </div>
@@ -189,7 +189,7 @@ export default function PricingSection({
                     <div>
                       <div className="flex items-center gap-2 mb-1">
                         <h3 className="text-2xl font-bold text-gray-900">{addon.name}</h3>
-                        <span className="text-[11px] font-semibold text-indigo-700 bg-indigo-100 px-2 py-0.5 rounded-full">
+                        <span className="text-[11px] px-2 py-0.5 rounded-full bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                           {addon.tag}
                         </span>
                       </div>

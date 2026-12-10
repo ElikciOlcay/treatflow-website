@@ -125,7 +125,7 @@ export default function KassensystemDeutschlandPage() {
             />
 
             {/* Hero */}
-            <section className="pb-20 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+            <section className="pb-20 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
                 <Breadcrumbs items={[
                     { label: 'Funktionen', href: '/funktionen' },
                     { label: 'Kassensystem', href: '/kassensystem-kosmetikstudio' },
@@ -133,7 +133,7 @@ export default function KassensystemDeutschlandPage() {
                 ]} />
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center max-w-4xl mx-auto">
-                        <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                        <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                             <span className="mr-2">🇩🇪</span>
                             Kassensystem für Deutschland
                         </div>

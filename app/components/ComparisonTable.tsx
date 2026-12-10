@@ -148,7 +148,7 @@ export default function ComparisonTable({ locale = 'de' }: { locale?: HomeLocale
                   Feature
                 </th>
                 <th className="text-center px-6 py-4 w-1/3">
-                  <span className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-1.5 rounded-full text-sm font-bold">
+                  <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                     Treatflow
                   </span>
                 </th>

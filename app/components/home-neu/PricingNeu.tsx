@@ -17,6 +17,8 @@ export default function PricingNeu({
   addonHref,
   registerUrl,
   market,
+  headingLevel = "h2",
+  defaultOpen = false,
 }: {
   labels: HomeNeuPricing;
   plans: PricingContent;
@@ -24,9 +26,14 @@ export default function PricingNeu({
   addonHref: string | null;
   registerUrl: string;
   market: SiteMarket;
+  /** Auf der Preisseite ist der Titel die H1 */
+  headingLevel?: "h1" | "h2";
+  /** Preisliste von Anfang an aufgeklappt */
+  defaultOpen?: boolean;
 }) {
   const [yearly, setYearly] = useState(false);
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(defaultOpen);
+  const Heading = headingLevel;
 
   const cards = [
     {
@@ -92,7 +99,7 @@ export default function PricingNeu({
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
         <div className="mx-auto max-w-2xl text-center">
           <p className="text-sm font-semibold text-gray-500">{labels.eyebrow}</p>
-          <h2 className="mt-3 text-4xl font-bold tracking-[-0.03em] text-gray-950 sm:text-5xl">{labels.title}</h2>
+          <Heading className="mt-3 text-4xl font-bold tracking-[-0.03em] text-gray-950 sm:text-5xl">{labels.title}</Heading>
           <p className="mt-5 text-lg text-gray-600">{labels.subtitle}</p>
         </div>
 

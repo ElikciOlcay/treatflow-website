@@ -64,7 +64,7 @@ export default function BlogPost() {
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="mb-8">
                         <div className="flex items-center gap-4 mb-6">
-                            <span className="bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium">Organisation</span>
+                            <span className="px-4 py-2 rounded-full text-sm font-medium bg-white text-gray-700 ring-1 ring-gray-200 font-medium">Organisation</span>
                             <div className="flex items-center text-gray-500"><Calendar className="h-4 w-4 mr-2" />20. Dezember 2024</div>
                             <div className="flex items-center text-gray-500"><Clock className="h-4 w-4 mr-2" />4 min Lesezeit</div>
                         </div>

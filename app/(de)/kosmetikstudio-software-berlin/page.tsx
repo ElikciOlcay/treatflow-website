@@ -41,10 +41,10 @@ export default function KosmetikstudioSoftwareBerlinPage() {
     <div className="min-h-screen bg-white">
       <Navigation />
 
-      <section className="pt-32 pb-16 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+      <section className="pt-32 pb-16 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
         <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
               <MapPin className="h-4 w-4 mr-2" />
               Für Berlin
             </div>

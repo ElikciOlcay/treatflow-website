@@ -90,7 +90,7 @@ export default function Page() {
             <section className="pt-32 pb-16 bg-indigo-50 print:pt-0 print:bg-white">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="max-w-3xl mb-10 print:hidden">
-                        <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                        <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                             <Calculator className="h-4 w-4 mr-2" />
                             Kostenloser Rechner
                         </div>

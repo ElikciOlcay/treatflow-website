@@ -224,10 +224,10 @@ export default function TreatflowVsShore() {
         <Navigation />
 
         {/* Hero */}
-        <section className="pb-20 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+        <section className="pb-20 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
           <Breadcrumbs items={breadcrumbItems} />
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-8">
-            <div className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
               Ehrlicher Vergleich
             </div>
             <h1 className="text-4xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
@@ -335,7 +335,7 @@ export default function TreatflowVsShore() {
                       Feature
                     </th>
                     <th className="text-center px-6 py-4 w-1/3">
-                      <span className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-1.5 rounded-full text-sm font-bold">
+                      <span className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-sm bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                         Treatflow
                       </span>
                     </th>

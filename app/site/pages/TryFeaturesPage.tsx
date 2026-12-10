@@ -69,7 +69,7 @@ export default function TryFeaturesPage({ market }: { market: SiteMarket }) {
           aria-hidden="true"
         />
         <div className="relative mx-auto max-w-3xl text-center">
-          <p className="mb-6 inline-flex items-center gap-2 rounded-full bg-indigo-100 px-4 py-1.5 text-sm font-semibold text-indigo-700">
+          <p className="mb-6 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
             <PlayCircle className="h-4 w-4" />
             {hero.badge}
           </p>
