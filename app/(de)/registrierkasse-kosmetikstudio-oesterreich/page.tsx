@@ -155,7 +155,7 @@ export default function RegistrierkasseOesterreichPage() {
                                 href="https://app.treatflow.io/auth/register?lang=de"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="bg-indigo-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-indigo-700 transition-colors duration-200 flex items-center justify-center"
+                                className="bg-gray-950 text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 transition-colors duration-200 flex items-center justify-center"
                             >
                                 14 Tage kostenlos testen
                                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -269,7 +269,7 @@ export default function RegistrierkasseOesterreichPage() {
                         <div className="text-4xl font-bold mb-1">39 €<span className="text-lg text-indigo-200">/Monat</span></div>
                         <p className="text-indigo-200 text-sm mb-1">jährlich 35 €/Monat · zzgl. USt.</p>
                         <p className="text-indigo-200 text-sm mb-6">einmalig 149 € Einrichtung (RKSV-Provisionierung)</p>
-                        <Link href="/preise" className="inline-flex items-center bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors">
+                        <Link href="/preise" className="inline-flex items-center bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors">
                             Alle Preise ansehen
                             <ArrowRight className="ml-2 h-5 w-5" />
                         </Link>
@@ -337,7 +337,7 @@ export default function RegistrierkasseOesterreichPage() {
                             href="https://app.treatflow.io/auth/register?lang=de"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors duration-200 flex items-center justify-center"
+                            className="bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-200 flex items-center justify-center"
                         >
                             14 Tage gratis testen
                             <ArrowRight className="ml-2 h-5 w-5" />

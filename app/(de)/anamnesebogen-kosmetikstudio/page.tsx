@@ -291,7 +291,7 @@ export default function AnamnesebogenKosmetikstudioPage() {
                                 href="https://app.treatflow.io/auth/register?lang=de"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="bg-indigo-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-indigo-700 transition-colors duration-200 flex items-center justify-center"
+                                className="bg-gray-950 text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 transition-colors duration-200 flex items-center justify-center"
                             >
                                 14 Tage kostenlos testen
                                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -381,7 +381,7 @@ export default function AnamnesebogenKosmetikstudioPage() {
             </section>
 
             {/* Stats Section */}
-            <section className="py-20 bg-indigo-600">
+            <section className="py-20 bg-gray-950">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
                         {stats.map((stat, index) => (
@@ -477,7 +477,7 @@ export default function AnamnesebogenKosmetikstudioPage() {
             <SocialProofBar />
 
             {/* CTA Section */}
-            <section className="py-20 bg-indigo-600">
+            <section className="py-20 bg-gray-950">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <h2 className="text-4xl font-bold text-white mb-6">
                         Papierformulare gehören der Vergangenheit an
@@ -490,7 +490,7 @@ export default function AnamnesebogenKosmetikstudioPage() {
                             href="https://app.treatflow.io/auth/register?lang=de"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors duration-200 flex items-center justify-center"
+                            className="bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-200 flex items-center justify-center"
                         >
                             14 Tage gratis testen
                             <ArrowRight className="ml-2 h-5 w-5" />

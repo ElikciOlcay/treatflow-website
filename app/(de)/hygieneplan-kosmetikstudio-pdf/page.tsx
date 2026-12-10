@@ -722,7 +722,7 @@ export default function HygieneplanKosmetikstudioPdfPage() {
             </section>
 
             {/* Upsell / Nächste Schritte */}
-            <section className="py-20 bg-indigo-600">
+            <section className="py-20 bg-gray-950">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <h2 className="text-3xl font-bold text-white mb-4">
                         Formulare, Dokumentation und Studio-Verwaltung komplett digital?
@@ -736,7 +736,7 @@ export default function HygieneplanKosmetikstudioPdfPage() {
                             href="https://app.treatflow.io/auth/register?lang=de"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors flex items-center justify-center"
+                            className="bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors flex items-center justify-center"
                         >
                             Treatflow 14 Tage kostenlos testen
                             <ArrowRight className="ml-2 h-5 w-5" />

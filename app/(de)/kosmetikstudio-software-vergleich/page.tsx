@@ -136,7 +136,7 @@ export default function KosmetikstudioSoftwareVergleichPage() {
                             href="https://app.treatflow.io/auth/register?lang=de"
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors duration-200 flex items-center justify-center"
+                            className="bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-200 flex items-center justify-center"
                         >
                             14 Tage gratis testen
                             <ArrowRight className="ml-2 h-5 w-5" />

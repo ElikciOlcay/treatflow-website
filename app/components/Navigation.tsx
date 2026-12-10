@@ -43,7 +43,7 @@ export default function Navigation({
     const registerUrl = APP_REGISTER_BY_MARKET[market];
 
     return (
-        <nav className="fixed top-0 w-full bg-white/80 backdrop-blur-md border-b border-gray-100 z-50">
+        <nav className="fixed top-0 w-full bg-white/90 backdrop-blur-md border-b border-gray-100 z-50">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="flex justify-between items-center h-16">
                     <div className="flex items-center">
@@ -58,15 +58,15 @@ export default function Navigation({
                             </span>
                         </Link>
                     </div>
-                    <div className="hidden lg:flex items-center space-x-6">
+                    <div className="hidden lg:flex items-center space-x-7">
                         {/* Funktionen Mega Menu */}
                         <div className="relative group">
-                            <button className="flex items-center text-gray-600 hover:text-indigo-600 transition-colors text-sm font-medium">
+                            <button className="flex items-center text-gray-800 hover:text-gray-950 transition-colors text-[15px] font-medium">
                                 {nav.featuresLabel}
                                 <ChevronDown className="ml-1 h-4 w-4" />
                             </button>
                             <div className="absolute top-full -left-4 pt-2 w-[760px] max-w-[calc(100vw-2rem)] opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200">
-                                <div className="bg-white rounded-xl shadow-xl border border-gray-100 p-4">
+                                <div className="bg-white rounded-2xl shadow-[0_24px_60px_-20px_rgba(15,23,42,0.28)] ring-1 ring-gray-900/5 p-4">
                                     {/* Kernfunktionen: groß mit Icon und Unterzeile */}
                                     <p className="text-[11px] font-semibold uppercase tracking-wider text-gray-400 px-2.5 mb-1">
                                         {nav.featuredTitle}
@@ -88,7 +88,7 @@ export default function Navigation({
                                                         <Link
                                                             key={item.href}
                                                             href={item.href}
-                                                            className="block rounded-md px-2.5 py-1.5 text-sm text-gray-700 transition-colors hover:bg-white hover:text-indigo-600"
+                                                            className="block rounded-md px-2.5 py-1.5 text-sm text-gray-700 transition-colors hover:bg-white hover:text-gray-950"
                                                         >
                                                             {item.label}
                                                         </Link>
@@ -101,7 +101,7 @@ export default function Navigation({
                                         <div className="border-t border-gray-100 mt-3 pt-3">
                                             <Link
                                                 href={nav.allFeatures.href}
-                                                className="block text-center text-sm font-medium text-indigo-600 hover:text-indigo-700 py-2 rounded-lg hover:bg-indigo-50 transition-colors"
+                                                className="block text-center text-sm font-medium text-gray-950 py-2 rounded-lg hover:bg-gray-50 transition-colors"
                                             >
                                                 {nav.allFeatures.label}
                                             </Link>
@@ -113,11 +113,11 @@ export default function Navigation({
 
                         {/* Branchen Dropdown */}
                         <div className="relative group">
-                            <button className="flex items-center text-gray-600 hover:text-indigo-600 transition-colors text-sm font-medium">
+                            <button className="flex items-center text-gray-800 hover:text-gray-950 transition-colors text-[15px] font-medium">
                                 {nav.industriesLabel}
                                 <ChevronDown className="ml-1 h-4 w-4" />
                             </button>
-                            <div className="absolute top-full -left-4 mt-2 w-[540px] bg-white rounded-xl shadow-xl border border-gray-100 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 p-4">
+                            <div className="absolute top-full -left-4 mt-2 w-[540px] bg-white rounded-2xl shadow-[0_24px_60px_-20px_rgba(15,23,42,0.28)] ring-1 ring-gray-900/5 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-200 p-4">
                                 <div className="grid grid-cols-2 gap-1">
                                     {nav.industries.map((item) => {
                                         const Icon = siteIcons[item.icon];
@@ -142,21 +142,21 @@ export default function Navigation({
                         </div>
 
                         {nav.links.map((link) => (
-                            <Link key={link.href} href={link.href} className="text-sm font-medium text-gray-600 hover:text-indigo-600 transition-colors">{link.label}</Link>
+                            <Link key={link.href} href={link.href} className="text-[15px] font-medium text-gray-800 hover:text-gray-950 transition-colors">{link.label}</Link>
                         ))}
                         {nav.moreLinks.length > 0 && (
                             <div className="relative group">
-                                <button className="flex items-center text-gray-600 hover:text-indigo-600 transition-colors text-sm font-medium">
+                                <button className="flex items-center text-gray-800 hover:text-gray-950 transition-colors text-[15px] font-medium">
                                     {nav.moreLinksLabel}
                                     <ChevronDown className="ml-1 h-4 w-4" />
                                 </button>
                                 <div className="absolute top-full -left-4 pt-2 w-48 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200">
-                                    <div className="bg-white rounded-xl shadow-xl border border-gray-100 p-2">
+                                    <div className="bg-white rounded-2xl shadow-[0_24px_60px_-20px_rgba(15,23,42,0.28)] ring-1 ring-gray-900/5 p-2">
                                         {nav.moreLinks.map((link) => (
                                             <Link
                                                 key={link.href}
                                                 href={link.href}
-                                                className="block rounded-lg px-3 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50 hover:text-indigo-600"
+                                                className="block rounded-lg px-3 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-50 hover:text-gray-950"
                                             >
                                                 {link.label}
                                             </Link>
@@ -169,7 +169,7 @@ export default function Navigation({
                             href={loginUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="text-sm font-medium text-gray-600 hover:text-indigo-600 transition-colors"
+                            className="rounded-full px-4 py-2 text-sm font-semibold text-gray-950 ring-1 ring-gray-300 transition-colors hover:ring-gray-950"
                         >
                             {nav.login}
                         </a>
@@ -177,7 +177,7 @@ export default function Navigation({
                             href={registerUrl}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="bg-indigo-600 text-white px-5 py-2 rounded-lg text-sm font-medium hover:bg-indigo-700 transition-colors"
+                            className="rounded-full bg-gray-950 px-5 py-2 text-sm font-semibold text-white transition-colors hover:bg-gray-800"
                         >
                             {nav.cta}
                         </a>

@@ -391,7 +391,7 @@ export default function KosmetikstudioSoftwareAdsLandingPage() {
             </section>
 
             {/* Final CTA */}
-            <section className="py-16 sm:py-20 bg-indigo-600">
+            <section className="py-16 sm:py-20 bg-gray-950">
                 <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <h2 className="text-3xl sm:text-4xl font-bold text-white mb-4">
                         Bereit, dein Kosmetikstudio digitaler zu führen?

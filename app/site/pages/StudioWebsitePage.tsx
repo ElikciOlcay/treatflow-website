@@ -103,7 +103,7 @@ export default function StudioWebsitePage({ market }: { market: SiteMarket }) {
                   href={demoUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="bg-indigo-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-indigo-700 transition-all duration-300 flex items-center justify-center shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
+                  className="bg-gray-950 text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-800 transition-all duration-300 flex items-center justify-center"
                 >
                   {hero.primaryCta}
                   <ArrowRight className="ml-2 h-5 w-5" />
@@ -342,7 +342,7 @@ export default function StudioWebsitePage({ market }: { market: SiteMarket }) {
               <a
                 href={demoUrl ?? content.emailHref}
                 {...(demoUrl ? { target: "_blank", rel: "noopener noreferrer" } : {})}
-                className="block w-full bg-indigo-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-indigo-700 transition-all duration-300 text-center shadow-md hover:shadow-lg"
+                className="block w-full bg-gray-950 text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-800 transition-all duration-300 text-center"
               >
                 {pricing.cta}
                 <ArrowRight className="ml-2 h-5 w-5 inline" />
@@ -390,7 +390,7 @@ export default function StudioWebsitePage({ market }: { market: SiteMarket }) {
       <SocialProofBar content={getHomeContent(market).socialProof} />
 
       {/* Finaler CTA */}
-      <section className="py-20 bg-indigo-600">
+      <section className="py-20 bg-gray-950">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
             {cta.title}
@@ -404,7 +404,7 @@ export default function StudioWebsitePage({ market }: { market: SiteMarket }) {
                 href={demoUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-white text-indigo-600 px-10 py-5 rounded-2xl text-xl font-semibold hover:bg-gray-50 transition-all duration-300 flex items-center justify-center shadow-lg hover:shadow-xl transform hover:-translate-y-1"
+                className="bg-white text-gray-950 px-10 py-5 rounded-full text-xl font-semibold hover:bg-gray-100 transition-all duration-300 flex items-center justify-center hover:shadow-xl transform hover:-translate-y-1"
               >
                 {cta.primary}
                 <ArrowRight className="ml-3 h-6 w-6" />

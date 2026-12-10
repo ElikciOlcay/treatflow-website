@@ -232,7 +232,7 @@ export default function UeberUnsPage() {
                     </p>
                     <a
                         href="mailto:hello@treatflow.io"
-                        className="inline-flex items-center bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:-translate-y-1"
+                        className="inline-flex items-center bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-all duration-300 hover:shadow-xl transform hover:-translate-y-1"
                     >
                         hello@treatflow.io
                         <Heart className="ml-2 h-5 w-5" />

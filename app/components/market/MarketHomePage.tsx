@@ -219,7 +219,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
                 href={content.appRegister}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-indigo-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-indigo-700 transition-all duration-300 flex items-center justify-center shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
+                className="bg-gray-950 text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-800 transition-all duration-300 flex items-center justify-center"
               >
                 {content.hero.primaryCta}
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -323,7 +323,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
                 href={content.appRegister}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center bg-indigo-600 text-white px-7 py-3 rounded-xl font-semibold hover:bg-indigo-700 transition-colors"
+                className="inline-flex items-center bg-gray-950 text-white px-7 py-3 rounded-full font-semibold hover:bg-gray-800 transition-colors"
               >
                 {content.steps.ctaText}
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -382,7 +382,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
               href={content.appRegister}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center bg-indigo-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-indigo-700 transition-colors"
+              className="inline-flex items-center bg-gray-950 text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-800 transition-colors"
             >
               {content.features.ctaText}
               <ArrowRight className="ml-2 h-5 w-5" />
@@ -545,7 +545,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
               href={content.appRegister}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center bg-indigo-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-indigo-700 transition-all duration-300 shadow-md hover:shadow-lg"
+              className="inline-flex items-center bg-gray-950 text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-800 transition-all duration-300"
             >
               {content.stats.ctaText}
               <ArrowRight className="ml-2 h-5 w-5" />
@@ -790,7 +790,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
       </section>
 
       {/* Final CTA */}
-      <section className="py-20 bg-indigo-600" aria-label="Call to action">
+      <section className="py-20 bg-gray-950" aria-label="Call to action">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl lg:text-5xl font-bold text-white mb-4">
             {content.finalCta.title}
@@ -812,7 +812,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
               href={content.appRegister}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-white text-indigo-600 px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-gray-50 transition-all duration-300 flex items-center justify-center shadow-lg hover:shadow-xl transform hover:-translate-y-1 w-full sm:w-auto"
+              className="bg-white text-gray-950 px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-100 transition-all duration-300 flex items-center justify-center hover:shadow-xl transform hover:-translate-y-1 w-full sm:w-auto"
             >
               {content.finalCta.primaryCta}
               <ArrowRight className="ml-3 h-5 w-5" />

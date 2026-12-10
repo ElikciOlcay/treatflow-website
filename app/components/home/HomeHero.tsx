@@ -69,7 +69,7 @@ export default function HomeHero({
               href={registerUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="group flex items-center justify-center rounded-xl bg-gradient-to-r from-indigo-600 to-sky-500 whitespace-nowrap px-6 py-4 text-base font-semibold text-white shadow-[0_14px_34px_-14px_rgba(79,70,229,0.8)] sm:px-8 sm:text-lg transition-all duration-200 hover:brightness-110"
+              className="group flex items-center justify-center rounded-full whitespace-nowrap px-6 py-4 text-base font-semibold text-white sm:px-8 sm:text-lg transition-all duration-200 bg-gray-950 hover:bg-gray-800"
             >
               {content.primaryCta}
               <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-0.5" />

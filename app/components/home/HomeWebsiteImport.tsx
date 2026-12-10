@@ -133,7 +133,7 @@ export default function HomeWebsiteImport({ content, market }: { content: HomeWe
 
   const intro = (
     <div>
-      <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-semibold uppercase tracking-wide text-indigo-600 ring-1 ring-indigo-100">
+      <p className="mb-3 inline-flex items-center gap-2 rounded-full bg-white px-3 py-1 text-xs font-semibold uppercase tracking-wide text-gray-950 ring-1 ring-indigo-100">
         <Sparkles className="h-3.5 w-3.5" />
         {content.eyebrow}
       </p>

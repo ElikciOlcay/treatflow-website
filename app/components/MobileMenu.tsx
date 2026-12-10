@@ -28,7 +28,7 @@ export default function MobileMenu({
         <div className="lg:hidden">
             <button
                 onClick={() => setIsOpen(!isOpen)}
-                className="text-gray-600 hover:text-indigo-600 transition-colors p-1"
+                className="text-gray-600 hover:text-gray-950 transition-colors p-1"
                 aria-label={nav.menuAria}
             >
                 {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -89,7 +89,7 @@ export default function MobileMenu({
                                                             <Link
                                                                 key={item.href}
                                                                 href={item.href}
-                                                                className="block py-2 text-sm text-gray-700 hover:text-indigo-600"
+                                                                className="block py-2 text-sm text-gray-700 hover:text-gray-950"
                                                                 onClick={() => setIsOpen(false)}
                                                             >
                                                                 {item.label}
@@ -105,7 +105,7 @@ export default function MobileMenu({
                                     <div className="border-t border-gray-100 pt-2">
                                         <Link
                                             href={nav.allFeatures.href}
-                                            className="block py-2.5 px-2 text-sm font-medium text-indigo-600 hover:text-indigo-700"
+                                            className="block py-2.5 px-2 text-sm font-medium text-gray-950 hover:text-gray-700"
                                             onClick={() => setIsOpen(false)}
                                         >
                                             {nav.allFeatures.label}
@@ -154,7 +154,7 @@ export default function MobileMenu({
                                 <a
                                     key={link.href}
                                     href={link.href}
-                                    className="block py-3 text-gray-700 font-medium hover:text-indigo-600 transition-colors"
+                                    className="block py-3 text-gray-700 font-medium hover:text-gray-950 transition-colors"
                                     onClick={() => setIsOpen(false)}
                                 >
                                     {link.label}
@@ -163,7 +163,7 @@ export default function MobileMenu({
                                 <Link
                                     key={link.href}
                                     href={link.href}
-                                    className="block py-3 text-gray-700 font-medium hover:text-indigo-600 transition-colors"
+                                    className="block py-3 text-gray-700 font-medium hover:text-gray-950 transition-colors"
                                     onClick={() => setIsOpen(false)}
                                 >
                                     {link.label}
@@ -176,7 +176,7 @@ export default function MobileMenu({
                                 href={loginUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="block text-center py-2.5 text-gray-700 font-medium border border-gray-200 rounded-lg hover:border-indigo-300 hover:text-indigo-600 transition-colors"
+                                className="block text-center py-3 text-gray-950 font-semibold rounded-full ring-1 ring-gray-300 hover:ring-gray-950 transition-colors"
                                 onClick={() => setIsOpen(false)}
                             >
                                 {nav.login}
@@ -185,7 +185,7 @@ export default function MobileMenu({
                                 href={registerUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="block text-center py-2.5 bg-indigo-600 text-white font-medium rounded-lg hover:bg-indigo-700 transition-colors"
+                                className="block text-center py-3 bg-gray-950 text-white font-semibold rounded-full hover:bg-gray-800 transition-colors"
                                 onClick={() => setIsOpen(false)}
                             >
                                 {nav.cta}

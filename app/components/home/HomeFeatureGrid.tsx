@@ -54,7 +54,7 @@ export default function HomeFeatureGrid({
             href={APP_REGISTER_BY_MARKET[market]}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center bg-indigo-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-indigo-700 transition-colors"
+            className="inline-flex items-center bg-gray-950 text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-800 transition-colors"
           >
             {content.cta}
             <ArrowRight className="ml-2 h-5 w-5" />

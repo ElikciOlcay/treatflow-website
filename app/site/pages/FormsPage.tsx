@@ -28,7 +28,7 @@ export default function FormsPage({ market }: { market: SiteMarket }) {
                 </div>
                 <Link
                   href={bannerHref}
-                  className="inline-flex items-center bg-indigo-600 text-white px-6 py-3 rounded-xl text-sm font-semibold hover:bg-indigo-700 transition-colors whitespace-nowrap flex-shrink-0"
+                  className="inline-flex items-center bg-gray-950 text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-gray-800 transition-colors whitespace-nowrap flex-shrink-0"
                 >
                   {banner.button}
                   <ArrowRight className="ml-2 h-4 w-4" />

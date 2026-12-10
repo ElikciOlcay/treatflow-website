@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
 import Navigation from "@/app/components/Navigation";
 import Footer from "@/app/components/Footer";
-import HomePage from "@/app/components/home/HomePage";
+import NewHomePage from "@/app/components/home-neu/NewHomePage";
 import HomeSchemas from "@/app/components/home/HomeSchemas";
 import { buildHreflangAlternates, withDeOpenGraph } from "@/app/i18n/seo";
 import { homeDe } from "@/app/site/content/home/de";
+import { homeNeuDe } from "@/app/site/content/home-neu/de";
 
 export const metadata: Metadata = withDeOpenGraph("home", {
   title: homeDe.meta.title,
@@ -39,7 +40,7 @@ export const metadata: Metadata = withDeOpenGraph("home", {
   },
 });
 
-/** Deutsche Startseite. Sektionen + Texte: HomePage + app/site/content/home/de.ts */
+/** Deutsche Startseite. Sektionen: NewHomePage, Texte: home-neu/de.ts (+ Preise/FAQ/SEO aus home/de.ts) */
 export default function Home() {
   return (
     <>
@@ -47,7 +48,7 @@ export default function Home() {
 
       <div className="min-h-screen bg-white">
         <Navigation />
-        <HomePage content={homeDe} market="de" />
+        <NewHomePage content={homeNeuDe} base={homeDe} market="de" />
         <Footer />
       </div>
     </>

@@ -370,7 +370,7 @@ export default function BlogPost() {
                                 href="https://app.treatflow.io/auth/register?lang=de"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors"
+                                className="inline-flex items-center bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors"
                             >
                                 Jetzt kostenlos starten
                                 <ArrowRight className="ml-2 h-5 w-5" />

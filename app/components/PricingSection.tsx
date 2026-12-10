@@ -210,7 +210,7 @@ export default function PricingSection({
                     {addonHref && (
                       <Link
                         href={addonHref}
-                        className="inline-flex items-center justify-center mt-3 bg-indigo-600 text-white text-sm font-semibold px-5 py-2.5 rounded-xl hover:bg-indigo-700 transition-colors"
+                        className="inline-flex items-center justify-center mt-3 bg-gray-950 text-white text-sm font-semibold px-5 py-2.5 rounded-full hover:bg-gray-800 transition-colors"
                       >
                         {addon.link.label}
                         <ArrowRight className="ml-1.5 h-4 w-4" />

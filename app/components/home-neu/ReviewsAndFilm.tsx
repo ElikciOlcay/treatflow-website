@@ -4,7 +4,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { Play, Star } from "lucide-react";
 
-export type Review = { title: string; text: string; name: string; studio: string };
+import type { HomeNeuReview as Review } from "@/app/site/content/home-neu/types";
 
 /**
  * Links der Produktfilm (lädt erst beim Klick), rechts laufen echte Google-Bewertungen
@@ -13,15 +13,18 @@ export type Review = { title: string; text: string; name: string; studio: string
 export default function ReviewsAndFilm({
   reviews,
   film,
+  starsLabel,
 }: {
   reviews: Review[];
-  film: { src: string; poster: string; alt: string; label: string; caption: string; sub: string };
+  film: { src: string; poster: string; alt: string; label: string; caption: string; sub: string } | null;
+  starsLabel: string;
 }) {
   const [playing, setPlaying] = useState(false);
   const loop = [...reviews, ...reviews];
 
   return (
-    <div className="grid grid-cols-1 gap-6 lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)] lg:items-stretch">
+    <div className={`grid grid-cols-1 gap-6 ${film ? "lg:grid-cols-[minmax(0,1.1fr)_minmax(0,1fr)]" : ""} lg:items-stretch`}>
+      {film && (
       <div className="relative aspect-video overflow-hidden rounded-3xl bg-gray-900 lg:aspect-auto lg:min-h-[22rem]">
         {playing ? (
           <video src={film.src} poster={film.poster} controls autoPlay playsInline className="absolute inset-0 h-full w-full object-cover" />
@@ -46,6 +49,7 @@ export default function ReviewsAndFilm({
           </button>
         )}
       </div>
+      )}
 
       <div className="group relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6%,black_94%,transparent)]">
         <div className="flex w-max gap-4 animate-marquee group-hover:[animation-play-state:paused] motion-reduce:animate-none">
@@ -55,7 +59,7 @@ export default function ReviewsAndFilm({
               aria-hidden={i >= reviews.length}
               className="flex w-[18rem] flex-shrink-0 flex-col rounded-3xl bg-gray-50 p-6 ring-1 ring-gray-100 sm:w-[20rem]"
             >
-              <div className="mb-4 flex text-amber-400" aria-label="5 von 5 Sternen">
+              <div className="mb-4 flex text-amber-400" aria-label={starsLabel}>
                 {[...Array(5)].map((_, s) => (
                   <Star key={s} className="h-4 w-4 fill-current" />
                 ))}
