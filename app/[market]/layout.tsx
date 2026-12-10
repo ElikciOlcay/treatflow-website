@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import { notFound } from "next/navigation";
 import {
   htmlLangTags,
   isPrefixedMarket,
@@ -36,7 +35,12 @@ export default async function MarketLayout({
   params: Promise<{ market: string }>;
 }) {
   const { market: raw } = await params;
-  if (!isPrefixedMarket(raw)) notFound();
+  // Unbekannte einteilige Adresse (z. B. /gibt-es-nicht): nur das Gerüst rendern, die Seite
+  // darunter ruft notFound() auf → app/[market]/not-found.tsx zeigt die eigene 404 (Status 404).
+  // notFound() direkt im Root-Layout würde Nexts schwarze Standardseite zeigen.
+  if (!isPrefixedMarket(raw)) {
+    return <RootDocument lang="de">{children}</RootDocument>;
+  }
   const market = raw as PrefixedMarket;
 
   return (
