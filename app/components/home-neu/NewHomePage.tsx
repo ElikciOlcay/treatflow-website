@@ -508,7 +508,7 @@ export default function NewHomePage() {
       <section className="bg-gray-50 py-20 lg:py-28">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <h2 className="max-w-2xl text-4xl font-bold tracking-[-0.03em] text-gray-950 sm:text-5xl">Wir lassen dich nicht allein</h2>
-          <p className="mt-4 max-w-2xl text-lg text-gray-600">Vom ersten Tag an persönlich betreut. Ohne Aufpreis.</p>
+          <p className="mt-4 max-w-2xl text-lg text-gray-600">Vom ersten Tag an persönlich betreut.</p>
           <div className="mt-12 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
             {support.map(({ icon: Icon, title, text }) => (
               <div key={title}>

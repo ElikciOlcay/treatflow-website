@@ -54,7 +54,6 @@ const groups: Group[] = [
       { label: "Preis", basic: "39 € pro Monat", booking: "59 € pro Monat" },
       { label: "Bei jährlicher Zahlung", basic: "35 € pro Monat", booking: "53 € pro Monat" },
       { label: "Provision pro Buchung", both: "Keine" },
-      { label: "Einrichtung", both: "Kostenlos" },
       { label: "Laufzeit", both: "Monatlich kündbar" },
     ],
   },
@@ -128,7 +127,7 @@ export default function PricingNeu({ registerUrl }: { registerUrl: string }) {
           <h2 className="mt-3 text-4xl font-bold tracking-[-0.03em] text-gray-950 sm:text-5xl">
             Faire Festpreise, die mit deinem Studio wachsen
           </h2>
-          <p className="mt-5 text-lg text-gray-600">Keine Provision pro Buchung, keine Einrichtungsgebühr. 14 Tage kostenlos testen.</p>
+          <p className="mt-5 text-lg text-gray-600">Keine Provision pro Buchung. 14 Tage kostenlos testen.</p>
         </div>
 
         <div className="mt-10 flex justify-center">
