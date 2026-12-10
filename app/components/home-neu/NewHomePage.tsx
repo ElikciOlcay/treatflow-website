@@ -31,6 +31,7 @@ import type { SiteMarket } from "@/app/site/content/shared";
 import { BrowserFrame, PhoneFrame } from "./devices";
 import { CountUp, Reveal } from "./motion";
 import ReviewsAndFilm from "./ReviewsAndFilm";
+import StoryVideo from "./StoryVideo";
 import PricingNeu from "./PricingNeu";
 
 /**
@@ -456,6 +457,34 @@ export default function NewHomePage({
           />
         </div>
       </section>
+
+      {/* 5b. Kundenvideo „Meet the Studio“ (nur Deutsch) */}
+      {isDe && content.customerStory && (
+        <section className="py-20 lg:py-28">
+          <div className="mx-auto grid max-w-6xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-[minmax(0,1.5fr)_minmax(0,1fr)] lg:gap-16">
+            <Reveal>
+              <StoryVideo
+                src={content.customerStory.video.src}
+                poster={content.customerStory.video.poster}
+                posterAlt={content.customerStory.video.posterAlt}
+                playLabel={content.customerStory.video.playLabel}
+              />
+            </Reveal>
+            <Reveal delay={120}>
+              <p className="text-sm font-semibold uppercase tracking-[0.12em] text-indigo-600">{content.customerStory.kicker}</p>
+              <h2 className="mt-4 text-3xl font-bold leading-[1.1] tracking-[-0.03em] text-gray-950 sm:text-4xl">{content.customerStory.title}</h2>
+              <p className="mt-5 text-lg leading-relaxed text-gray-600">{content.customerStory.text}</p>
+              <div className="mt-7">
+                <CheckList items={content.customerStory.points} />
+              </div>
+              <p className="mt-7 border-l-2 border-indigo-600 pl-4 text-sm font-medium text-gray-950">{content.customerStory.person}</p>
+              <div className="mt-8">
+                <PrimaryButton href={registerUrl}>{content.customerStory.cta}</PrimaryButton>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+      )}
 
       {/* 6. Betreuung */}
       <section className="bg-gray-50 py-20 lg:py-28">

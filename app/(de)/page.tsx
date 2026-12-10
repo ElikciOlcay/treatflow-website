@@ -40,11 +40,31 @@ export const metadata: Metadata = withDeOpenGraph("home", {
   },
 });
 
+const SITE_URL = "https://www.treatflow.io";
+const story = homeNeuDe.customerStory;
+/** VideoObject für das Kundeninterview „Meet the Studio“ (nur DE). */
+const videoSchema = story
+  ? {
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      name: story.video.schema.name,
+      description: story.video.schema.description,
+      thumbnailUrl: [`${SITE_URL}${story.video.poster}`],
+      contentUrl: `${SITE_URL}${story.video.src}`,
+      uploadDate: story.video.schema.uploadDate,
+      duration: story.video.schema.duration,
+      inLanguage: "de",
+    }
+  : null;
+
 /** Deutsche Startseite. Sektionen: NewHomePage, Texte: home-neu/de.ts (+ Preise/FAQ/SEO aus home/de.ts) */
 export default function Home() {
   return (
     <>
       <HomeSchemas content={homeDe} market="de" />
+      {videoSchema && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />
+      )}
 
       <div className="min-h-screen bg-white">
         <Navigation />
