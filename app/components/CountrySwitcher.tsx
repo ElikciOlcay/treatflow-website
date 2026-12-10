@@ -58,7 +58,7 @@ function equivalentPath(pathname: string | null, target: Market): string {
  * Sprachumschalter: kleine Linkzeile im Footer. Jeder Eintrag ist ein echter Link auf die
  * entsprechende Seite der Zielsprache (Fallback: deren Startseite) und damit crawlbar.
  */
-export default function CountrySwitcher({ current }: { current: Market }) {
+export default function CountrySwitcher({ current, tone = "dark" }: { current: Market; tone?: "dark" | "light" }) {
   const pathname = usePathname();
   const active = resolveSiteMarket(current);
   const ariaLabel = active === "de" ? "Sprache" : getUiChrome(active).languageAria;
@@ -68,7 +68,7 @@ export default function CountrySwitcher({ current }: { current: Market }) {
   }
 
   return (
-    <nav aria-label={ariaLabel} className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-gray-500">
+    <nav aria-label={ariaLabel} className={tone === "light" ? "flex flex-wrap items-center gap-x-3 gap-y-1.5 text-sm text-gray-500" : "flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-xs text-gray-500"}>
       <Globe className="h-3.5 w-3.5" aria-hidden />
       {switchableMarkets.map((market) => (
         <Link
@@ -78,7 +78,7 @@ export default function CountrySwitcher({ current }: { current: Market }) {
           lang={hreflangTags[market]}
           aria-current={market === active ? "true" : undefined}
           onClick={() => rememberLanguage(market)}
-          className={market === active ? "text-gray-300" : "hover:text-white transition-colors"}
+          className={tone === "light" ? (market === active ? "font-semibold text-gray-950" : "transition-colors hover:text-gray-950") : market === active ? "text-gray-300" : "hover:text-white transition-colors"}
         >
           {marketLabels[market]}
         </Link>
