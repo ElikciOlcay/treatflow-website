@@ -29,7 +29,7 @@ export const meetTheStudioEpisodes: MeetTheStudioEpisode[] = [
     cta: "Kostenlos testen",
     video: {
       src: "/videos/kunden/meet-the-studio-vanessa-aesthetics.mp4",
-      poster: "/images/video/kunden/meet-the-studio-vanessa-aesthetics-poster.jpg",
+      poster: "/images/video/kunden/meet-the-studio-vanessa-aesthetics-hook.jpg",
       posterAlt: "Vanessa Nikolaidis von Vanessa Aesthetics in Pfullingen im Interview über Treatflow",
       playLabel: "Kundeninterview mit Vanessa abspielen",
       schema: {
