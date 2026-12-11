@@ -38,7 +38,7 @@ export const meetTheStudioEpisodes: MeetTheStudioEpisode[] = [
         description:
           "Dr. Stefanie Ruschmann, Gründerin der Praxis MedFace Concept in Weiterstadt, erzählt, wie digitale Aufklärung, die Lexware-Anbindung und der Kundensupport von Treatflow ihren Praxisalltag vereinfacht haben.",
         uploadDate: "2026-12-11",
-        duration: "PT1M28S",
+        duration: "PT1M31S",
       },
     },
   },
