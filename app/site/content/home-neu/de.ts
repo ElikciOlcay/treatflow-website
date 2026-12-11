@@ -1,4 +1,5 @@
 import type { HomeNeuContent } from "./types";
+import { meetTheStudioEpisodes } from "../meet-the-studio";
 
 /** Neue Startseite, Deutsch (Referenz für alle Sprachen). */
 export const homeNeuDe: HomeNeuContent = {
@@ -171,31 +172,13 @@ export const homeNeuDe: HomeNeuContent = {
     },
   },
 
-  customerStory: {
-    kicker: "Meet the Studio · Folge 02",
-    title: "„Das Beste, was ihr je machen konntet.“",
-    text: "Sharon Decker führt das Aesthetica Naturheilzentrum in Ulm. Im Interview erzählt sie, warum sie von einer teuren Software gewechselt hat und wie Formulare vorab, Doku und Kasse ihren Praxisalltag verändert haben.",
-    points: [
-      "Umstieg ohne Aufwand – Daten und Formulare übernommen",
-      "Kontraindikationen schon vor dem Termin erkennen",
-      "Kasse, die auch die Prüfung durchs Finanzamt besteht",
-    ],
-    person: "Sharon Decker · Inhaberin, Aesthetica Naturheilzentrum Ulm",
-    cta: "Kostenlos testen",
-    video: {
-      src: "/videos/kunden/meet-the-studio-aesthetica.mp4",
-      poster: "/images/video/kunden/meet-the-studio-aesthetica-poster.jpg",
-      posterAlt: "Sharon Decker vom Aesthetica Naturheilzentrum Ulm im Interview über Treatflow",
-      playLabel: "Kundeninterview abspielen",
-      schema: {
-        name: "Meet the Studio #02: Aesthetica Naturheilzentrum Ulm",
-        description:
-          "Sharon Decker, Inhaberin des Aesthetica Naturheilzentrums in Ulm, erzählt, warum sie zu Treatflow gewechselt ist und wie Formulare vorab, Dokumentation und Kasse ihren Praxisalltag verändert haben.",
-        uploadDate: "2026-12-10",
-        duration: "PT1M25S",
-      },
-    },
+  customerStories: {
+    items: meetTheStudioEpisodes,
+    all: { label: "Alle Folgen ansehen", href: "/meet-the-studio" },
+    prevLabel: "Vorherige Folge",
+    nextLabel: "Nächste Folge",
   },
+
 
   support: {
     title: "Wir lassen dich nicht allein",

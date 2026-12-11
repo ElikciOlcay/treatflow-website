@@ -6,6 +6,7 @@ import HomeSchemas from "@/app/components/home/HomeSchemas";
 import { buildHreflangAlternates, withDeOpenGraph } from "@/app/i18n/seo";
 import { homeDe } from "@/app/site/content/home/de";
 import { homeNeuDe } from "@/app/site/content/home-neu/de";
+import { meetTheStudioVideoSchema } from "@/app/site/content/meet-the-studio";
 
 export const metadata: Metadata = withDeOpenGraph("home", {
   title: homeDe.meta.title,
@@ -40,31 +41,17 @@ export const metadata: Metadata = withDeOpenGraph("home", {
   },
 });
 
-const SITE_URL = "https://www.treatflow.io";
-const story = homeNeuDe.customerStory;
-/** VideoObject für das Kundeninterview „Meet the Studio“ (nur DE). */
-const videoSchema = story
-  ? {
-      "@context": "https://schema.org",
-      "@type": "VideoObject",
-      name: story.video.schema.name,
-      description: story.video.schema.description,
-      thumbnailUrl: [`${SITE_URL}${story.video.poster}`],
-      contentUrl: `${SITE_URL}${story.video.src}`,
-      uploadDate: story.video.schema.uploadDate,
-      duration: story.video.schema.duration,
-      inLanguage: "de",
-    }
-  : null;
+/** VideoObjects für die Kundeninterviews „Meet the Studio“ (nur DE). */
+const videoSchemas = (homeNeuDe.customerStories?.items ?? []).map(meetTheStudioVideoSchema);
 
 /** Deutsche Startseite. Sektionen: NewHomePage, Texte: home-neu/de.ts (+ Preise/FAQ/SEO aus home/de.ts) */
 export default function Home() {
   return (
     <>
       <HomeSchemas content={homeDe} market="de" />
-      {videoSchema && (
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoSchema) }} />
-      )}
+      {videoSchemas.map((schema) => (
+        <script key={schema.name} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      ))}
 
       <div className="min-h-screen bg-white">
         <Navigation />
