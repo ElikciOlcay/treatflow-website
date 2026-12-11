@@ -74,6 +74,7 @@ export const footerDe: FooterContent = {
           title: "Unternehmen",
           links: [
             { href: { page: "about" }, label: "Über uns" },
+            { href: "/meet-the-studio", label: "Meet the Studio" },
             { href: { page: "blog" }, label: "Blog" },
             { href: { page: "news" }, label: "Neuigkeiten" },
             { href: "/hygieneplan-kosmetikstudio-pdf", label: "Hygieneplan PDF" },

@@ -131,7 +131,14 @@ export type HomeNeuContent = {
     items: HomeNeuReview[];
     film?: { caption: string; sub: string; label: string };
   };
-  customerStory?: HomeNeuCustomerStory;
+  /** Kundenvideos „Meet the Studio“ als Slider (neueste Folge zuerst) */
+  customerStories?: {
+    items: HomeNeuCustomerStory[];
+    /** Link zur Übersichtsseite mit allen Folgen */
+    all: { label: string; href: string };
+    prevLabel: string;
+    nextLabel: string;
+  };
   support: {
     title: string;
     subtitle: string;

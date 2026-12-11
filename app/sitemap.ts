@@ -105,6 +105,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         internationalEntry('/ueber-uns', 'about', 0.6, 'de'),
         {
+            url: `${baseUrl}/meet-the-studio`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly' as const,
+            priority: 0.7,
+        },
+        {
             url: `${baseUrl}/nisv-dokumentation`,
             lastModified: new Date(),
             changeFrequency: 'monthly' as const,
