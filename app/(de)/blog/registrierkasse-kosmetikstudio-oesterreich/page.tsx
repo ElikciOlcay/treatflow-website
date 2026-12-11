@@ -6,10 +6,12 @@ import Image from 'next/image';
 import { Calendar, Clock, ArrowRight, CheckCircle } from 'lucide-react';
 import Breadcrumbs, { generateBreadcrumbSchema } from '@/app/components/Breadcrumbs';
 import { generateFaqSchema } from '@/lib/schema';
+import KassenpflichtCheck from '@/app/components/kasse/KassenpflichtCheck';
+import KasseCtaBox from '@/app/components/kasse/KasseCtaBox';
+import HubSpotMeetingEmbed from '@/app/components/HubSpotMeetingEmbed';
 
 const canonical = 'https://www.treatflow.io/blog/registrierkasse-kosmetikstudio-oesterreich';
 const imagePath = '/images/blog/registrierkasse-kosmetikstudio-oesterreich.jpg';
-const trialUrl = 'https://app.treatflow.io/auth/register?lang=de';
 
 const faqs = [
     {
@@ -22,7 +24,11 @@ const faqs = [
     },
     {
         question: 'Gilt die Registrierkassenpflicht auch für Kartenzahlungen?',
-        answer: 'Die Pflicht knüpft an Barumsätze, nicht nur an Bargeld in der Lade. Welche Zahlungsarten in deinem Fall als Barumsatz zählen, steht in der Barumsatzverordnung. Eine Überweisung ist nicht automatisch dasselbe wie eine Barzahlung. Die konkrete Einordnung von Karte, Gutschein oder Anzahlung klärst du mit deiner Steuerberatung.',
+        answer: 'Ja. Als Barumsatz zählen laut BAO und WKO nicht nur Bargeld, sondern auch Zahlungen mit Bankomat- oder Kreditkarte vor Ort, vergleichbare Zahlungen wie per Handy und eingelöste eigene Gutscheine. Auch Anzahlungen und Restzahlungen zählen, wenn sie so bezahlt werden. Keine Barumsätze sind Überweisungen, PayPal und Kartenzahlungen online, die nicht vor Ort im Studio passieren. Grenzfälle klärst du mit deiner Steuerberatung.',
+    },
+    {
+        question: 'Brauchen Nagelstudio, Massage oder Fußpflege auch eine Registrierkasse?',
+        answer: 'Ja, es gelten dieselben Grenzen: mehr als 15.000 Euro Jahresumsatz und mehr als 7.500 Euro Barumsatz je Betrieb. Die Branche spielt keine Rolle. Bei Heilmassagen gilt das auch dann, wenn die Leistung umsatzsteuerfrei sein kann. Die Belegpflicht gilt ab dem ersten Barumsatz.',
     },
     {
         question: 'Muss für jede Behandlung ein Beleg ausgestellt werden?',
@@ -47,9 +53,9 @@ const faqs = [
 ];
 
 export const metadata: Metadata = {
-    title: 'Registrierkasse Kosmetikstudio Österreich: RKSV erklärt',
+    title: 'Registrierkasse Kosmetikstudio Österreich: Pflicht & RKSV',
     description:
-        'Registrierkasse Kosmetikstudio Österreich: Wann die RKSV greift, was die Belegpflicht bedeutet und worauf du bei der digitalen Kasse im Studio achten solltest.',
+        'Registrierkasse im Kosmetik- oder Nagelstudio: Ab wann die Pflicht gilt (15.000 € / 7.500 €), was als Barumsatz zählt, RKSV und Belegpflicht – mit Kurz-Check.',
     keywords: [
         'Registrierkasse Kosmetikstudio Österreich',
         'Kassensystem Kosmetikstudio Österreich',
@@ -61,11 +67,13 @@ export const metadata: Metadata = {
         'FinanzOnline Registrierkasse',
         'Belegpflicht Kosmetikstudio Österreich',
         'Kasse Kosmetikstudio Österreich',
+        'Registrierkasse Nagelstudio',
+        'Kassensystem Kosmetik Pflicht',
     ],
     authors: [{ name: 'Olcay Elikci' }],
     alternates: { canonical },
     openGraph: {
-        title: 'Registrierkasse Kosmetikstudio Österreich: RKSV erklärt',
+        title: 'Registrierkasse Kosmetikstudio Österreich: Pflicht & RKSV',
         description:
             'Wann die RKSV greift, was die Belegpflicht bedeutet und wie Termin und Kasse im Studio zusammenpassen.',
         url: canonical,
@@ -87,7 +95,7 @@ export const metadata: Metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Registrierkasse Kosmetikstudio Österreich: RKSV erklärt',
+        title: 'Registrierkasse Kosmetikstudio Österreich: Pflicht & RKSV',
         description:
             'Wann die RKSV greift und was die Belegpflicht für dein Kosmetikstudio bedeutet.',
         images: [imagePath],
@@ -118,7 +126,7 @@ export default function BlogPost() {
             },
         },
         datePublished: '2026-09-24T09:00:00.000Z',
-        dateModified: '2026-09-24T09:00:00.000Z',
+        dateModified: '2026-12-11T09:00:00.000Z',
         mainEntityOfPage: { '@type': 'WebPage', '@id': canonical },
         articleSection: 'Recht & Compliance',
         keywords: 'Registrierkasse Kosmetikstudio Österreich, RKSV, Belegpflicht',
@@ -162,7 +170,7 @@ export default function BlogPost() {
                         </span>
                     </div>
                     <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 mb-6 leading-tight">
-                        Registrierkasse Kosmetikstudio Österreich: RKSV und Belegpflicht erklärt
+                        Registrierkasse Kosmetikstudio Österreich: Pflicht, RKSV und Beleg erklärt
                     </h1>
                     <p className="text-xl text-gray-600 leading-relaxed mb-8">
                         In Österreich sind Registrierkasse und Beleg zwei verschiedene Dinge. Die RKSV greift erst ab
@@ -172,7 +180,7 @@ export default function BlogPost() {
                     <div className="flex flex-wrap items-center gap-4 sm:gap-6 text-sm text-gray-500">
                         <span className="flex items-center gap-1">
                             <Calendar className="h-4 w-4" />
-                            24. September 2026
+                            Aktualisiert am 11. Dezember 2026
                         </span>
                         <span className="flex items-center gap-1">
                             <Clock className="h-4 w-4" />
@@ -208,6 +216,7 @@ export default function BlogPost() {
                                     <li><a href="#funktionen" className="hover:text-indigo-800">Was die Kasse können muss</a></li>
                                     <li><a href="#finanzonline" className="hover:text-indigo-800">Einrichtung über FinanzOnline</a></li>
                                     <li><a href="#alltag" className="hover:text-indigo-800">Karte, Gutscheine und typische Fehler</a></li>
+                                    <li><a href="#branchen" className="hover:text-indigo-800">Nagelstudio, Massage und Fußpflege</a></li>
                                     <li><a href="#ablauf" className="hover:text-indigo-800">Ablauf von der Buchung bis zum Beleg</a></li>
                                     <li><a href="#faq" className="hover:text-indigo-800">Häufige Fragen</a></li>
                                 </ol>
@@ -237,6 +246,10 @@ export default function BlogPost() {
                             </Link>
                             . Hier nur Österreich.
                         </p>
+
+                        <div className="my-10">
+                            <KassenpflichtCheck source="blog-registrierkasse-at" />
+                        </div>
 
                         <h2 id="brauchst-du" className="text-3xl font-bold text-gray-900 mt-16 mb-6">
                             Registrierkasse Kosmetikstudio Österreich: Wann sie zur Pflicht wird
@@ -318,10 +331,12 @@ export default function BlogPost() {
                             bar eingeht, buchst du an diesem Tag.
                         </p>
                         <p className="text-gray-700 leading-relaxed mt-4">
-                            Ob Bankomat- und Kreditkarte bei dir als Barumsatz gelten, steht in der Barumsatzverordnung.
-                            Eine Überweisung ist nicht automatisch dasselbe. Beim Gutschein können Verkauf und Einlösung
-                            steuerlich auseinanderfallen. Beides festhalten, die Einordnung mit der Steuerberatung
-                            klären.
+                            Wichtig für Studios: Als Barumsatz zählt auch die Zahlung mit Bankomat- oder Kreditkarte vor
+                            Ort, ebenso das Bezahlen mit einem eigenen Gutschein. So steht es in der BAO, und so erklären
+                            es auch USP und WKO. Wer fast nur mit Karte kassiert, liegt also schnell über den 7.500 Euro.
+                            Keine Barumsätze sind Überweisungen, PayPal und Online-Zahlungen, die nicht vor Ort
+                            passieren. Beim Gutschein können Verkauf und Einlösung steuerlich auseinanderfallen. Beides
+                            festhalten, die Einordnung mit der Steuerberatung klären.
                         </p>
                         <p className="text-gray-700 leading-relaxed mt-4">
                             Ausnahmen gibt es, zum Beispiel für bestimmte Umsätze im Freien. Ein Studio in festen Räumen
@@ -359,6 +374,17 @@ export default function BlogPost() {
                             Kassenidentifikationsnummer, Datum und Uhrzeit, die Beträge nach Steuersätzen und der
                             maschinenlesbare Code dazu.
                         </p>
+
+                        <KasseCtaBox
+                            title="Treatflow erfüllt alle diese Punkte"
+                            text="Signatur über Fiskaly, Start-, Monats-, Jahres- und Schlussbeleg, DEP7-Export und Beleg mit QR-Code. Dazu Termine und Kundenkartei im selben System – entwickelt in Salzburg."
+                            points={[
+                                'RKSV-Sicherheitseinrichtung inklusive',
+                                'Beleg als PDF, per E-Mail oder Bondrucker',
+                                'DEP7-Export für die Steuerberatung',
+                                '7 Tage Testmodus ohne Einrichtungsgebühr',
+                            ]}
+                        />
 
                         <h2 id="finanzonline" className="text-3xl font-bold text-gray-900 mt-16 mb-6">
                             Registrierung und Einrichtung über FinanzOnline
@@ -464,6 +490,36 @@ export default function BlogPost() {
                             bringt den Termin, die Kasse den Beleg. Die Kundin ist in beiden dieselbe.
                         </p>
 
+                        <h2 id="branchen" className="text-3xl font-bold text-gray-900 mt-16 mb-6">
+                            Nagelstudio, Massage, Fußpflege: Gilt das auch für dich?
+                        </h2>
+                        <p className="text-gray-700 leading-relaxed">
+                            Ja. Die Grenzen hängen am Umsatz, nicht an der Branche. Ein Nagelstudio mit vielen kleinen
+                            Beträgen liegt oft schneller über den 7.500 Euro Barumsatz als gedacht. Bei Heilmassagen
+                            gilt die Kassenpflicht auch dann, wenn die Leistung umsatzsteuerfrei sein kann. Was im
+                            Alltag je Branche anders ist, steht hier:
+                        </p>
+                        <ul className="space-y-2 text-gray-700 list-disc pl-5 my-6">
+                            <li>
+                                <Link href="/registrierkasse-nagelstudio" className="text-indigo-600 hover:text-indigo-800">
+                                    Registrierkasse fürs Nagelstudio
+                                </Link>{' '}
+                                – Auffüllen, Produkte und Gutscheine auf einem Beleg
+                            </li>
+                            <li>
+                                <Link href="/registrierkasse-massage" className="text-indigo-600 hover:text-indigo-800">
+                                    Registrierkasse für Massage und Heilmassage
+                                </Link>{' '}
+                                – Blöcke, Gutscheine und Hausbesuche
+                            </li>
+                            <li>
+                                <Link href="/kassensystem-fusspflege" className="text-indigo-600 hover:text-indigo-800">
+                                    Kassensystem für die Fußpflege
+                                </Link>{' '}
+                                – Studio und mobile Termine
+                            </li>
+                        </ul>
+
                         <h2 id="ablauf" className="text-3xl font-bold text-gray-900 mt-16 mb-6">
                             Beispiel für einen typischen Ablauf
                         </h2>
@@ -498,11 +554,14 @@ export default function BlogPost() {
                             Termin, hängst den Umsatz an die Kundin und gibst den Beleg als PDF oder per E-Mail aus.
                         </p>
                         <p className="text-gray-700 leading-relaxed mt-4">
-                            Die Kasse ist ein Zusatz zum Buchungsplan. Die Konditionen stehen unter{' '}
+                            Die Kasse ist ein Zusatz zum Booking-Plan: 39 €/Monat zzgl. USt. und einmalig 149 €
+                            Einrichtung, ohne Gebühr pro Verkauf. In der App kannst du sie vorher 7 Tage im Testmodus
+                            ausprobieren, ohne Einrichtungsgebühr. Alle Pläne stehen unter{' '}
                             <Link href="/preise" className="text-indigo-600 hover:text-indigo-800">
                                 Preise
                             </Link>
-                            . Die Anmeldung bei FinanzOnline und mit der Steuerberatung bleibt trotzdem bei dir.
+                            . Die Verantwortung für die Anmeldung bei FinanzOnline bleibt bei dir – bei der Einrichtung
+                            begleiten wir dich persönlich.
                         </p>
 
                         <h2 className="text-3xl font-bold text-gray-900 mt-16 mb-6">
@@ -548,27 +607,28 @@ export default function BlogPost() {
                             Preis, Kundin und Nachweis, ohne eine zweite Liste am Abend.
                         </p>
 
-                        <div className="bg-gradient-to-r from-indigo-600 to-purple-600 rounded-2xl p-8 my-12 text-center">
-                            <h3 className="text-2xl font-bold text-white mb-4">
-                                Termine und Registrierkasse in einem System
-                            </h3>
-                            <p className="text-indigo-100 mb-6 max-w-lg mx-auto">
-                                Behandlung abschließen, kassieren und den Beleg aus demselben Termin erzeugen. 14 Tage
-                                testen, ohne Kreditkarte.
-                            </p>
-                            <a
-                                href={trialUrl}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="inline-flex items-center bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors"
-                            >
-                                Treatflow kostenlos testen
-                                <ArrowRight className="ml-2 h-5 w-5" />
-                            </a>
-                        </div>
+                        <KasseCtaBox
+                            variant="dark"
+                            title="Termine und Registrierkasse in einem System"
+                            text="Behandlung abschließen, kassieren und den Beleg aus demselben Termin erzeugen. Software aus Salzburg, mit persönlicher Einrichtung."
+                        />
                     </div>
                 </div>
             </article>
+
+            <section id="demo" className="py-16 bg-white border-t border-gray-100">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <div className="text-center mb-8">
+                        <h2 className="text-3xl font-bold text-gray-900 mb-3">Lass dir die Kasse in 20 Minuten zeigen</h2>
+                        <p className="text-gray-600 max-w-2xl mx-auto">
+                            Online per Google Meet, unverbindlich. Ich zeige dir Kassieren aus dem Termin, Beleg,
+                            Tagesabschluss und DEP7-Export – und wir klären, was für dein Studio gilt.
+                            <span className="block mt-2 text-sm text-gray-500">Olcay Elikci, Gründer von Treatflow, Salzburg</span>
+                        </p>
+                    </div>
+                    <HubSpotMeetingEmbed landingPage="blog-registrierkasse-kosmetikstudio-oesterreich" />
+                </div>
+            </section>
 
             <section className="py-16 bg-gray-50">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -596,6 +656,8 @@ export default function BlogPost() {
                             { href: '/kassensystem-kosmetikstudio', title: 'Kassensystem', desc: 'TSE und RKSV aus dem Termin' },
                             { href: '/registrierkasse-kosmetikstudio-oesterreich', title: 'Registrierkasse Österreich', desc: 'RKSV, DEP7 und Belege' },
                             { href: '/terminkalender', title: 'Terminkalender', desc: 'Dieselbe Leistung wie an der Kasse' },
+                            { href: '/registrierkasse-nagelstudio', title: 'Registrierkasse Nagelstudio', desc: 'RKSV und TSE fürs Nagelstudio' },
+                            { href: '/registrierkasse-massage', title: 'Registrierkasse Massage', desc: 'Für Masseure und Heilmasseure' },
                             { href: '/preise', title: 'Preise', desc: 'Kasse als Zusatz zum Buchungsplan' },
                         ].map((link) => (
                             <Link key={link.href} href={link.href} className="group flex items-center justify-between p-4 bg-white rounded-xl border border-gray-200 hover:border-indigo-200 hover:shadow-md transition-all">

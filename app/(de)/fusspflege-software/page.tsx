@@ -89,6 +89,7 @@ const related = [
     { href: '/kundenkartei-software', title: 'Digitale Kundenkartei', description: 'Befunde, Fotos & Historie' },
     { href: '/anamnesebogen-kosmetikstudio', title: 'Anamnesebögen', description: 'Digital mit Unterschrift' },
     { href: '/terminkalender', title: 'Terminplaner', description: 'Kalender & Online-Buchung' },
+    { href: '/kassensystem-fusspflege', title: 'Kassensystem Fußpflege', description: 'Registrierkasse & TSE-Kasse' },
     { href: '/nagelstudio-software', title: 'Nagelstudio Software', description: 'Maniküre & Nageldesign' },
 ];
 

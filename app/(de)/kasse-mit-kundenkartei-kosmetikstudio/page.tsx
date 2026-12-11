@@ -55,7 +55,7 @@ const faqData = [
     },
     {
         question: 'Was kostet die Kasse mit Kundenkartei?',
-        answer: 'Die Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. MwSt.), jährlich 35 €/Monat, zzgl. einmalig 149 € Einrichtung. Die Kundenkartei ist im Booking-Plan bereits enthalten.',
+        answer: 'Die Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. MwSt.), auch bei jährlicher Zahlung, zzgl. einmalig 149 € Einrichtung. Die Kundenkartei ist im Booking-Plan bereits enthalten.',
     },
 ];
 

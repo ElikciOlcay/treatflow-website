@@ -68,6 +68,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: 'monthly' as const,
             priority: 0.9,
         },
+        ...['/registrierkasse-nagelstudio', '/registrierkasse-massage', '/kassensystem-fusspflege'].map((path) => ({
+            url: `${baseUrl}${path}`,
+            lastModified: new Date('2026-12-11'),
+            changeFrequency: 'monthly' as const,
+            priority: 0.8,
+        })),
         {
             url: `${baseUrl}/kasse-mit-kundenkartei-kosmetikstudio`,
             lastModified: new Date(),

@@ -366,7 +366,7 @@ export const homeDe: HomeContent = {
       description:
         "TSE-konform (DE) und RKSV-konform (AT): direkt aus dem Termin kassieren, fiskalkonforme Belege, Gutscheine, Tagesabschluss und Steuerberater-Export.",
       monthlyPrice: "€39",
-      yearlyPrice: "€35",
+      yearlyPrice: "€39",
       note: "zzgl. MwSt. · einmalig 149 € Einrichtung",
       link: { href: { page: "point-of-sale" }, label: "Mehr zur Kasse" },
     },
