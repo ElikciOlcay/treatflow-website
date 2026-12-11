@@ -66,7 +66,7 @@ export const meetTheStudioEpisodes: MeetTheStudioEpisode[] = [
         description:
           "Vanessa Nikolaidis, Heilpraktikerin und Inhaberin von Vanessa Aesthetics in Pfullingen, erzählt, wie Online-Buchung, Aufklärung vor dem Termin, Foto-Dokumentation und Kasse mit Treatflow in einem System zusammenlaufen.",
         uploadDate: "2026-12-11",
-        duration: "PT1M28S",
+        duration: "PT1M32S",
       },
     },
   },
