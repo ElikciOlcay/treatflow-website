@@ -19,6 +19,9 @@ const DE_PAGES: Record<string, VisitPageKey> = {
   "/kosmetikstudio-kasse": "kasse",
   "/kasse-mit-kundenkartei-kosmetikstudio": "kasse",
   "/registrierkasse-kosmetikstudio-oesterreich": "kasse",
+  "/registrierkasse-nagelstudio": "kasse",
+  "/registrierkasse-massage": "kasse",
+  "/kassensystem-fusspflege": "kasse",
 };
 
 const MARKET_PAGES = ["pricing", "features"] as const;

@@ -40,7 +40,7 @@ Stand: 2026-11-09. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website
 - [Preise](https://www.treatflow.io/preise): Pläne im Detail vergleichen
 - Basic: 39 €/Monat oder 421 €/Jahr (35 €/Monat). Kundenverwaltung, Formulare mit digitaler Unterschrift, Dokumentation inkl. Sprachnotiz, Vorher-Nachher-Fotos, Team-Notizen und Aufgaben, Shop und Produkte, Statistiken, Mitarbeiter und Rollen, NiSV-Dokumentation, E-Mail-Support. Ohne Terminkalender.
 - Booking: 59 €/Monat oder 637 €/Jahr (53 €/Monat). Alles aus Basic plus Terminkalender mit Mitarbeiter- und Raumspalten, Online-Buchung ohne Provision, Warteliste, WhatsApp- und E-Mail-Erinnerungen, Kunden-Workflows, Rabattcodes, mehrsprachige Buchungsseite, Integrationen (Lexware, Google Kalender, Zapier, SumUp, KI-Assistenten), Priority E-Mail- und Chat-Support.
-- Kasse (Add-on zu Booking): 39 €/Monat (jährlich 35 €/Monat) zzgl. einmalig 149 € Einrichtung; TSE-/RKSV-konform, keine Transaktionsgebühren, keine Provision pro Verkauf.
+- Kasse (Add-on zu Booking): 39 €/Monat (auch bei jährlicher Zahlung) zzgl. einmalig 149 € Einrichtung; TSE-/RKSV-konform, keine Transaktionsgebühren, keine Provision pro Verkauf.
 - Alle Preise in Euro, zzgl. MwSt. 14 Tage kostenlos testen, keine Kreditkarte, keine Setup-Gebühren, monatlich kündbar.
 - Treatflow Pay (optional): 2,69 % pro Online-Zahlung.
 
@@ -95,6 +95,9 @@ Stand: 2026-11-09. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website
 - [Kosmetikstudio Kasse](https://www.treatflow.io/kosmetikstudio-kasse): Kasse für Kosmetikstudios
 - [Kassensystem Deutschland](https://www.treatflow.io/kassensystem-kosmetikstudio-deutschland): TSE und KassenSichV
 - [Registrierkasse Österreich](https://www.treatflow.io/registrierkasse-kosmetikstudio-oesterreich): RKSV
+- [Registrierkasse Nagelstudio](https://www.treatflow.io/registrierkasse-nagelstudio): RKSV (AT) und TSE (DE) fürs Nagelstudio, Kartenzahlung zählt als Barumsatz
+- [Registrierkasse Massage](https://www.treatflow.io/registrierkasse-massage): für Masseure und Heilmasseure, getrennte Steuersätze
+- [Kassensystem Fußpflege](https://www.treatflow.io/kassensystem-fusspflege): Studio und mobile Fußpflege, AT und DE
 - [Anamnesebogen-Vorlage PDF](https://www.treatflow.io/anamnesebogen-kosmetik-vorlage-pdf): Vorlage mit Einwilligungserklärung zum Download
 - [Hygieneplan PDF](https://www.treatflow.io/hygieneplan-kosmetikstudio-pdf): Vorlage zum Download
 - [NiSV-Checkliste PDF](https://www.treatflow.io/nisv-checkliste-kosmetikstudio-pdf): Vorlage zum Download

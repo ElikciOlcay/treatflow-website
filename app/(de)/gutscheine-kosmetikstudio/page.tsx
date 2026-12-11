@@ -80,7 +80,7 @@ const faqs = [
     },
     {
         question: 'Was kostet die Gutscheinfunktion?',
-        answer: 'Der Gutscheinverkauf und die Einlösung sind Teil der Treatflow Kasse, einem Add-on zum Booking-Plan für 39 €/Monat (jährlich 35 €/Monat) zzgl. einmalig 149 € Einrichtung. Für Gutscheine, die an der Kasse verkauft werden, fallen keine Transaktionsgebühren pro Gutschein an. Für den Online-Verkauf aktivierst du zusätzlich die App „Gutscheine“.',
+        answer: 'Der Gutscheinverkauf und die Einlösung sind Teil der Treatflow Kasse, einem Add-on zum Booking-Plan für 39 €/Monat zzgl. einmalig 149 € Einrichtung. Für Gutscheine, die an der Kasse verkauft werden, fallen keine Transaktionsgebühren pro Gutschein an. Für den Online-Verkauf aktivierst du zusätzlich die App „Gutscheine“.',
     },
     {
         question: 'Lohnen sich Gutscheine für mein Studio?',
