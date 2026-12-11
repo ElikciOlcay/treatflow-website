@@ -2,7 +2,8 @@ import type { HomeNeuCustomerStory } from "./home-neu/types";
 
 /**
  * „Meet the Studio“ – Kundeninterviews (nur Deutsch).
- * Neueste Folge zuerst: Die erste Folge steht auf der Startseite im Slider vorne.
+ * Neueste Folge zuerst (Reihenfolge der Seite /meet-the-studio).
+ * Die Reihenfolge im Startseiten-Slider legt `homepageEpisodeOrder` fest.
  * Videos: /public/videos/kunden/, Vorschaubilder: /public/images/video/kunden/
  */
 export type MeetTheStudioEpisode = HomeNeuCustomerStory & {
@@ -13,6 +14,34 @@ export type MeetTheStudioEpisode = HomeNeuCustomerStory & {
 };
 
 export const meetTheStudioEpisodes: MeetTheStudioEpisode[] = [
+  {
+    episode: 4,
+    studio: "MedFace Concept",
+    city: "Weiterstadt",
+    kicker: "Meet the Studio · Folge 04",
+    title: "„Maximale Arbeitserleichterung mit genialem Kundensupport.“",
+    text: "Dr. Stefanie Ruschmann hat 2024 die Praxis MedFace Concept in Weiterstadt gegründet. Im Interview erzählt sie, warum sie Aufklärungen nicht mehr ausdruckt und abheftet, wie Treatflow mit Lexware zusammenspielt und warum sie pro Patient heute fast nur noch halb so lange braucht.",
+    points: [
+      "Anamnese und Aufklärung füllen Patientinnen in Ruhe zu Hause aus",
+      "Rechnung mit einem Klick in Lexware – kein Abtippen mehr",
+      "Fast halb so viel Zeit pro Patient, kein Papierkram",
+    ],
+    person: "Dr. Stefanie Ruschmann · Gründerin, MedFace Concept Weiterstadt",
+    cta: "Kostenlos testen",
+    video: {
+      src: "/videos/kunden/meet-the-studio-medface-concept.mp4",
+      poster: "/images/video/kunden/meet-the-studio-medface-concept-hook.jpg",
+      posterAlt: "Dr. Stefanie Ruschmann von MedFace Concept in Weiterstadt im Interview über Treatflow",
+      playLabel: "Kundeninterview mit Steffi abspielen",
+      schema: {
+        name: "Meet the Studio #04: MedFace Concept Weiterstadt",
+        description:
+          "Dr. Stefanie Ruschmann, Gründerin der Praxis MedFace Concept in Weiterstadt, erzählt, wie digitale Aufklärung, die Lexware-Anbindung und der Kundensupport von Treatflow ihren Praxisalltag vereinfacht haben.",
+        uploadDate: "2026-12-11",
+        duration: "PT1M31S",
+      },
+    },
+  },
   {
     episode: 3,
     studio: "Vanessa Aesthetics",
@@ -37,7 +66,7 @@ export const meetTheStudioEpisodes: MeetTheStudioEpisode[] = [
         description:
           "Vanessa Nikolaidis, Heilpraktikerin und Inhaberin von Vanessa Aesthetics in Pfullingen, erzählt, wie Online-Buchung, Aufklärung vor dem Termin, Foto-Dokumentation und Kasse mit Treatflow in einem System zusammenlaufen.",
         uploadDate: "2026-12-11",
-        duration: "PT1M28S",
+        duration: "PT1M32S",
       },
     },
   },
@@ -69,6 +98,16 @@ export const meetTheStudioEpisodes: MeetTheStudioEpisode[] = [
       },
     },
   },
+];
+
+/** Reihenfolge im Slider auf der Startseite (Folgennummern). Folgen, die hier fehlen, kommen danach. */
+const homepageEpisodeOrder = [3, 4, 2];
+
+export const homepageEpisodes: MeetTheStudioEpisode[] = [
+  ...homepageEpisodeOrder
+    .map((n) => meetTheStudioEpisodes.find((e) => e.episode === n))
+    .filter((e): e is MeetTheStudioEpisode => Boolean(e)),
+  ...meetTheStudioEpisodes.filter((e) => !homepageEpisodeOrder.includes(e.episode)),
 ];
 
 const SITE_URL = "https://www.treatflow.io";

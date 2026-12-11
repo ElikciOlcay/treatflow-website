@@ -1,5 +1,5 @@
 import type { HomeNeuContent } from "./types";
-import { meetTheStudioEpisodes } from "../meet-the-studio";
+import { homepageEpisodes } from "../meet-the-studio";
 
 /** Neue Startseite, Deutsch (Referenz für alle Sprachen). */
 export const homeNeuDe: HomeNeuContent = {
@@ -173,7 +173,7 @@ export const homeNeuDe: HomeNeuContent = {
   },
 
   customerStories: {
-    items: meetTheStudioEpisodes,
+    items: homepageEpisodes,
     all: { label: "Alle Folgen ansehen", href: "/meet-the-studio" },
     prevLabel: "Vorherige Folge",
     nextLabel: "Nächste Folge",
