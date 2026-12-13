@@ -122,7 +122,7 @@ export const pricingDe: PricingPageContent = {
       {
         question: "Was kostet das Kassensystem?",
         answer:
-          "Die Kasse ist ein Add-on zum Booking-Plan und kostet 39€/Monat (zzgl. MwSt.), jährlich 35€/Monat. Einmalig kommen 149€ Einrichtungsgebühr für die TSE-/RKSV-Provisionierung hinzu. Es gibt keine Transaktionsgebühren und keine Provision pro Verkauf.",
+          "Die Kasse ist ein Add-on zum Booking-Plan und kostet 39€/Monat (zzgl. MwSt.), auch bei jährlicher Zahlung. Einmalig kommen 149€ Einrichtungsgebühr für die TSE-/RKSV-Provisionierung hinzu. Es gibt keine Transaktionsgebühren und keine Provision pro Verkauf.",
         feature: "pos",
       },
       {

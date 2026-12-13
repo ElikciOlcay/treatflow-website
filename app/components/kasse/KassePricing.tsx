@@ -43,7 +43,7 @@ export default function KassePricing() {
                             <span className="text-6xl font-bold tracking-tight">39 €</span>
                             <span className="pb-2 text-white/80">/ Monat</span>
                         </p>
-                        <p className="relative mt-1 text-sm text-white/80">zzgl. MwSt. · jährlich 35 €/Monat</p>
+                        <p className="relative mt-1 text-sm text-white/80">zzgl. MwSt. · auch bei jährlicher Zahlung</p>
                         <p className="relative mt-4 inline-flex rounded-full bg-white/15 px-3 py-1 text-sm font-medium">
                             einmalig 149 € Einrichtung (TSE/RKSV)
                         </p>

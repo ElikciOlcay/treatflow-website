@@ -51,7 +51,7 @@ const faqData = [
     },
     {
         question: 'Was kostet die Registrierkasse?',
-        answer: 'Die Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. USt.), jährlich 35 €/Monat. Einmalig kommen 149 € Einrichtungsgebühr für die RKSV-Provisionierung hinzu. Es gibt keine Transaktionsgebühren.',
+        answer: 'Die Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. USt.), auch bei jährlicher Zahlung. Einmalig kommen 149 € Einrichtungsgebühr für die RKSV-Provisionierung hinzu. Es gibt keine Transaktionsgebühren.',
     },
     {
         question: 'Ist Treatflow eine österreichische Software?',
@@ -267,7 +267,7 @@ export default function RegistrierkasseOesterreichPage() {
                     <div className="bg-gradient-to-br from-indigo-600 to-purple-700 rounded-2xl p-8 text-white text-center">
                         <h2 className="text-2xl sm:text-3xl font-bold mb-3">Kasse als Add-on zum Booking-Plan</h2>
                         <div className="text-4xl font-bold mb-1">39 €<span className="text-lg text-indigo-200">/Monat</span></div>
-                        <p className="text-indigo-200 text-sm mb-1">jährlich 35 €/Monat · zzgl. USt.</p>
+                        <p className="text-indigo-200 text-sm mb-1">zzgl. USt. · auch bei jährlicher Zahlung</p>
                         <p className="text-indigo-200 text-sm mb-6">einmalig 149 € Einrichtung (RKSV-Provisionierung)</p>
                         <Link href="/preise" className="inline-flex items-center bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors">
                             Alle Preise ansehen
@@ -290,6 +290,9 @@ export default function RegistrierkasseOesterreichPage() {
                             { href: '/kasse-mit-kundenkartei-kosmetikstudio', t: 'Kasse mit Kundenkartei', d: 'Verkauf + Kundendaten verbunden', icon: FileText },
                             { href: '/kosmetikstudio-software-oesterreich', t: 'Kosmetikstudio Software Österreich', d: 'Alle Funktionen für AT', icon: FileText },
                             { href: '/kosmetikstudio-software-wien', t: 'Kosmetikstudio Software Wien', d: 'Für Studios in Wien', icon: MapPin },
+                            { href: '/registrierkasse-nagelstudio', t: 'Registrierkasse Nagelstudio', d: 'Kartenzahlung zählt mit', icon: Receipt },
+                            { href: '/registrierkasse-massage', t: 'Registrierkasse Massage', d: 'Masseure und Heilmasseure', icon: Receipt },
+                            { href: '/blog/registrierkasse-kosmetikstudio-oesterreich', t: 'Ratgeber Registrierkassenpflicht', d: 'Mit Kurz-Check', icon: FileText },
                             { href: '/preise', t: 'Preise', d: 'Pläne und Kasse-Add-on', icon: Receipt },
                         ].map((item) => (
                             <Link key={item.href} href={item.href} className="group p-6 rounded-2xl border border-gray-200 bg-white hover:border-indigo-200 hover:shadow-lg transition-all">

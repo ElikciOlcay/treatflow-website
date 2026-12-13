@@ -40,7 +40,7 @@ export const metadata = {
 const faqData = [
     {
         question: 'Was kostet die Kasse für mein Kosmetikstudio?',
-        answer: 'Die Treatflow Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. MwSt.), jährlich 35 €/Monat. Einmalig kommen 149 € Einrichtungsgebühr hinzu. Es gibt keine Transaktionsgebühren und keine Provision pro Verkauf – deine Umsätze gehören dir.',
+        answer: 'Die Treatflow Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. MwSt.), auch bei jährlicher Zahlung. Einmalig kommen 149 € Einrichtungsgebühr hinzu. Es gibt keine Transaktionsgebühren und keine Provision pro Verkauf – deine Umsätze gehören dir.',
     },
     {
         question: 'Kann ich direkt aus dem Termin kassieren?',
@@ -295,7 +295,7 @@ export default function KosmetikstudioKassePage() {
                     <div className="bg-gradient-to-br from-indigo-600 to-purple-700 rounded-2xl p-8 text-white text-center">
                         <h2 className="text-2xl sm:text-3xl font-bold mb-3">Kasse als Add-on zum Booking-Plan</h2>
                         <div className="text-4xl font-bold mb-1">39 €<span className="text-lg text-indigo-200">/Monat</span></div>
-                        <p className="text-indigo-200 text-sm mb-1">jährlich 35 €/Monat · zzgl. MwSt.</p>
+                        <p className="text-indigo-200 text-sm mb-1">zzgl. MwSt. · auch bei jährlicher Zahlung</p>
                         <p className="text-indigo-200 text-sm mb-6">einmalig 149 € Einrichtung · keine Provision pro Verkauf</p>
                         <Link
                             href="/preise"

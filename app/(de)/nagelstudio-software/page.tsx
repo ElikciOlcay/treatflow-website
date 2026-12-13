@@ -96,6 +96,7 @@ const features = [
 const related = [
     { href: '/kosmetikstudio-software', title: 'Kosmetikstudio Software', description: 'All-in-One für Studios' },
     { href: '/terminkalender', title: 'Terminsoftware', description: 'Online-Buchung & Kalender' },
+    { href: '/registrierkasse-nagelstudio', title: 'Registrierkasse Nagelstudio', description: 'RKSV- & TSE-Kasse aus dem Termin' },
     { href: '/kundenverwaltung', title: 'Digitale Kundenkartei', description: 'Kundendaten & Historie' },
     { href: '/anamnesebogen-kosmetikstudio', title: 'Digitale Anamnesebögen', description: 'Formulare & Einwilligungen' },
     { href: '/online-buchungen', title: 'Online-Terminbuchung', description: 'Kunden buchen 24/7 online' },

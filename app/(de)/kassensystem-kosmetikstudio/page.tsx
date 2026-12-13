@@ -100,7 +100,7 @@ const faqs = [
     {
         question: 'Was kostet das Kassensystem von Treatflow?',
         answer:
-            'Die Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. MwSt.), bei jährlicher Zahlung 35 €/Monat. Einmalig kommen 149 € für die Einrichtung von TSE bzw. RKSV dazu. Treatflow verlangt keine Transaktionsgebühr und keine Provision pro Verkauf; für Kartenzahlungen gelten die Gebühren deines SumUp-Kontos.',
+            'Die Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. MwSt.), auch bei jährlicher Zahlung. Einmalig kommen 149 € für die Einrichtung von TSE bzw. RKSV dazu. Treatflow verlangt keine Transaktionsgebühr und keine Provision pro Verkauf; für Kartenzahlungen gelten die Gebühren deines SumUp-Kontos.',
     },
     {
         question: 'Kann ich die Kasse vorher testen?',
@@ -314,6 +314,9 @@ export default function KassensystemPage() {
                         { href: '/kassensystem-kosmetikstudio-deutschland', title: 'Kassensystem Deutschland', description: 'TSE, KassenSichV und ELSTER-Meldung' },
                         { href: '/registrierkasse-kosmetikstudio-oesterreich', title: 'Registrierkasse Österreich', description: 'RKSV, FinanzOnline und DEP7' },
                         { href: '/kasse-mit-kundenkartei-kosmetikstudio', title: 'Kasse mit Kundenkartei', description: 'Verkäufe direkt in der Kartei' },
+                        { href: '/registrierkasse-nagelstudio', title: 'Registrierkasse Nagelstudio', description: 'RKSV und TSE fürs Nagelstudio' },
+                        { href: '/registrierkasse-massage', title: 'Registrierkasse Massage', description: 'Für Masseure und Heilmasseure' },
+                        { href: '/kassensystem-fusspflege', title: 'Kassensystem Fußpflege', description: 'Studio und mobile Termine' },
                         { href: '/blog/kassensystem-kosmetikstudio', title: 'Ratgeber: Kassensystem wählen', description: 'TSE-Pflicht, GoBD und Auswahl' },
                         { href: '/blog/registrierkasse-kosmetikstudio-oesterreich', title: 'Ratgeber: Registrierkasse', description: 'Wann die RKSV greift' },
                         { href: '/gutscheine-kosmetikstudio', title: 'Gutscheine', description: 'Online und an der Kasse verkaufen' },
