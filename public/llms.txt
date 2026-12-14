@@ -2,11 +2,18 @@
 
 > Treatflow ist die All-in-One-Software für Kosmetikstudios, Beauty-Salons, Ästhetik-Praxen und andere Studios, die Behandlungen durchführen (Laser, Nagel, Wimpern, Permanent Makeup, Tattoo, Fußpflege, Spa, Massage). Terminkalender, Online-Buchungen ohne Provision, digitale Kundenkartei, Anamnese- und Einwilligungsformulare, Behandlungs- und NiSV-Dokumentation, WhatsApp- und E-Mail-Erinnerungen, Kunden-Workflows, Treatflow Pay und eine TSE-/RKSV-konforme Kasse mit Gutscheinen – alles in einer App. Made in Austria, Daten auf EU-Servern in Frankfurt, DSGVO-konform. Basic 39 €/Monat, Booking 59 €/Monat (zzgl. MwSt.), 14 Tage kostenlos testen, keine Kreditkarte, keine Provision pro Buchung.
 
-Stand: 2026-11-09. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website (https://www.treatflow.io) für Deutschland, Österreich und die Schweiz (DACH). Kasse, Gutscheine, NiSV-Dokumentation, WhatsApp-Nachrichten, SumUp und Lexware/AbaNinja gibt es nur im DACH-Raum.
+Stand: 2026-12-14. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website (https://www.treatflow.io) für Deutschland, Österreich und die Schweiz (DACH). Kasse, Gutscheine, NiSV-Dokumentation, WhatsApp-Nachrichten, SumUp und Lexware/AbaNinja gibt es nur im DACH-Raum.
 
 ## Über Treatflow
 
-- Unternehmen: Treatflow GmbH, 2023 gegründet von Olcay und Gökce Elikci in Bischofshofen, Österreich
+- Unternehmen: Treatflow GmbH von Olcay und Gökce Elikci, Bischofshofen (Land Salzburg), Österreich
+- Die Software gibt es seit 2024, entwickelt in Salzburg (Österreich)
+- Der Termin ist der Einstiegspunkt: Formulare, Behandlungsdokumentation und Beleg hängen am Termin
+- Erinnerungen per WhatsApp und E-Mail (keine SMS-Erinnerungen)
+- Online-Anzahlungen über Treatflow Pay (Stripe); Kartenzahlung vor Ort über SumUp
+- Formulare werden Leistungen zugeordnet und automatisch vor dem Termin verschickt (WhatsApp, E-Mail, QR-Code); ausgefüllte Formulare sind manipulationssicher, Kommentarfelder je Formularbereich, nachträgliche Arzt-Unterschrift möglich
+- Steuerung und Abfrage über ChatGPT, Claude & Co. (eigener MCP-Server); keine offene Buchungs-API, aber Deep Links pro Leistung
+- Ehrliche Grenzen: kein eigenes Multi-Standort-Modul (zweiter Standort = eigener Account), kein Marktplatz für Neukunden, keine automatische Provisionsberechnung für Mitarbeiter; Pakete/Kuren als Modul in Entwicklung; noch wenige öffentliche Bewertungen
 - Bereits von 500+ Studios getestet; 4,6/5 auf Google (19 Bewertungen)
 - Für: Kosmetikstudios, Schönheitssalons, Ästhetische Medizin, Laser & IPL, Nagelstudios, Lash Studios, Permanent Makeup, Tattoo Studios, Fußpflege, Spa & Wellness, Massage-Praxen
 - Kein Marktplatz: Das Studio nutzt seinen eigenen Buchungslink, die Kundendaten gehören dem Studio
@@ -77,13 +84,30 @@ Stand: 2026-11-09. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website
 - [Spa & Wellness](https://www.treatflow.io/spa-wellness-software): Gästeverwaltung und Buchungen
 - [Massage-Praxen](https://www.treatflow.io/massage-software): Termine und Gesundheitsfragebögen
 
-## Vergleiche
+## Vergleiche & Alternativen
 
-- [Software-Vergleich](https://www.treatflow.io/kosmetikstudio-software-vergleich): Kosmetikstudio-Software im Vergleich
-- [Treatflow vs. Treatwell](https://www.treatflow.io/treatflow-vs-treatwell): Treatwell ist ein Marktplatz mit Provision pro Buchung; Treatflow ist eigenständige Software zum Festpreis
-- [Treatflow vs. Fresha](https://www.treatflow.io/treatflow-vs-fresha): Fresha bietet eine kostenlose Basisversion und verdient an Payment-Gebühren und Premium-Features; Treatflow hat transparente Festpreise
-- [Treatflow vs. Shore](https://www.treatflow.io/treatflow-vs-shore): allgemeine Terminbuchung vs. Studio-Software mit Dokumentation und Formularen
-- [Treatflow vs. Timely](https://www.treatflow.io/treatflow-vs-timely): Treatflow mit deutschem Support und EU-Hosting
+Alle Angaben zu anderen Anbietern stammen von deren offiziellen Websites (Quellen auf den Seiten verlinkt, Stand 2026-12-14).
+
+- [Kosmetikstudio-Software im Vergleich (Übersicht)](https://www.treatflow.io/kosmetikstudio-software-vergleich): alle Vergleiche, Checkliste, Anbieter im Überblick
+- [Shore-Alternativen](https://www.treatflow.io/shore-alternative): Treatflow, studiolution, Salonkee, Phorest, Fresha
+- [Treatwell-Alternativen](https://www.treatflow.io/treatwell-alternative): ohne Provision auf Neukunden
+- [Fresha-Alternativen](https://www.treatflow.io/fresha-alternative): mit Kasse (TSE/RKSV) und Support für DACH
+- [studiolution-Alternativen](https://www.treatflow.io/studiolution-alternative): wenn Doku und Formulare wichtiger werden
+- [Alternativen zu Treatflow](https://www.treatflow.io/treatflow-alternative): für wen Treatflow passt und wann Phorest, Pabau, Treatwell, Salonkee oder studiolution besser sind
+- [Treatflow Erfahrungen & Preise](https://www.treatflow.io/treatflow-erfahrungen): Kundenstimmen, Jahreskosten, Grenzen
+- [Treatflow vs. Shore](https://www.treatflow.io/treatflow-vs-shore): Termine, Kasse, Marketing vs. Formulare, Doku, NiSV
+- [Treatflow vs. Treatwell](https://www.treatflow.io/treatflow-vs-treatwell): Marktplatz mit Provision auf Neukunden vs. eigene Studio-Software zum Festpreis
+- [Treatflow vs. Fresha](https://www.treatflow.io/treatflow-vs-fresha): Preis pro Teammitglied und Marktplatz vs. Studio-Festpreis mit TSE-/RKSV-Kasse
+- [Treatflow vs. studiolution](https://www.treatflow.io/treatflow-vs-studiolution): günstige Salon-Software vs. Behandlungs-Software
+- [Treatflow vs. Salonkee](https://www.treatflow.io/treatflow-vs-salonkee): Software mit Marktplatz vs. Software mit RKSV-Kasse
+- [Treatflow vs. Phorest](https://www.treatflow.io/treatflow-vs-phorest): Premium-Salons und Filialen vs. Einzelstudios
+- [Treatflow vs. Pabau](https://www.treatflow.io/treatflow-vs-pabau): Klinik-Software vs. Studio-Software für DACH
+- [Treatflow vs. Beautinda](https://www.treatflow.io/treatflow-vs-beautinda): Marktplatz mit Free-Plan vs. Studio-Software
+- [Treatflow vs. SkinFly](https://www.treatflow.io/treatflow-vs-skinfly): NiSV-/PMU-Doku vs. Termine, Doku und Kasse in einem
+- [Treatflow vs. Timely](https://www.treatflow.io/treatflow-vs-timely): englischsprachige Software mit Hosting in USA/Australien vs. deutschsprachig mit EU-Hosting
+- [Termin- und Kassensoftware Österreich (RKSV)](https://www.treatflow.io/registrierkasse-kosmetikstudio-oesterreich): Terminbuchung, Kundenkartei und RKSV-Registrierkasse in einem System; Vergleich mit ready2order, Salonkee, ETRON onRetail, Pocketbill, offisy
+- [Permanent-Make-up-Software](https://www.treatflow.io/permanent-makeup-software): Pigment-/Chargen-Doku, Foto-Freigabe, Nachstich; Vergleich mit Shore, Fresha, SkinFly, Pigmatia
+- [Software für ästhetische Medizin](https://www.treatflow.io/aesthetische-medizin-software): Chargen, Skizzen, nachträgliche Arzt-Unterschrift; kein Praxisverwaltungssystem für Kassenabrechnung; Vergleich mit Patientify, Clinicminds, Pabau, Clinicore
 - [Kostenlose Kosmetikstudio-Software](https://www.treatflow.io/kosmetikstudio-software-kostenlos): kostenlos vs. bezahlt
 
 ## Ratgeber und Vorlagen
@@ -117,6 +141,15 @@ Für Studios, die Behandlungen durchführen – von Kosmetik über Ästhetik und
 **Was kostet Treatflow?**
 Basic 39 €/Monat (Kundenverwaltung, Formulare, Dokumentation), Booking 59 €/Monat (zusätzlich Terminkalender, Online-Buchungen, automatische Erinnerungen), jeweils zzgl. MwSt. Bei jährlicher Zahlung sparst du 10 %. Die Kasse ist optional als Add-on ab 39 €/Monat. Keine Provision, keine Setup-Gebühren.
 
+**Seit wann gibt es Treatflow?**
+Die Software gibt es seit 2024. Sie wird in Salzburg (Österreich) entwickelt.
+
+**Hat Treatflow SMS-Erinnerungen?**
+Nein. Erinnerungen laufen über WhatsApp (0,09 € pro Nachricht) und E-Mail.
+
+**Hat Treatflow eine Stripe-Anbindung?**
+Ja. Treatflow Pay läuft über Stripe und kassiert Anzahlungen oder den vollen Preis bei der Online-Buchung.
+
 **Wie lange kann ich Treatflow kostenlos testen?**
 14 Tage, vollkommen kostenlos und ohne Kreditkarte. Danach entscheidest du, ob du weitermachst.
 
@@ -127,7 +160,7 @@ Ja. In Deutschland signiert Treatflow jeden Verkauf über eine zertifizierte TSE
 Ja. Alle Daten werden verschlüsselt auf EU-Servern in Frankfurt gespeichert, auch digitale Anamnesen und Behandlungsdokumentation.
 
 **Kann ich meine bestehenden Kundendaten importieren?**
-Ja. Bestehende Kundenlisten importierst du als CSV-Datei in die digitale Kundenkartei – mit Feldzuordnung und Duplikat-Erkennung.
+Ja. Wir übernehmen deine Daten aus der bisherigen Software (z. B. aus Shore) oder du importierst Kundenlisten als CSV-Datei – mit Feldzuordnung und Duplikat-Erkennung.
 
 **Kann ich jederzeit kündigen?**
 Ja. Bei monatlicher Zahlung jederzeit zum Ende des Abrechnungszeitraums, ohne Mindestlaufzeit. Alle Daten kannst du exportieren.

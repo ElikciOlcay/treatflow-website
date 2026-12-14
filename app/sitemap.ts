@@ -279,6 +279,26 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: 'monthly' as const,
             priority: 0.9,
         },
+        // Vergleiche & Alternativen (nur Deutsch), Inhalte: app/site/content/comparisons
+        ...[
+            '/shore-alternative',
+            '/treatwell-alternative',
+            '/fresha-alternative',
+            '/studiolution-alternative',
+            '/treatflow-alternative',
+            '/treatflow-erfahrungen',
+            '/treatflow-vs-studiolution',
+            '/treatflow-vs-phorest',
+            '/treatflow-vs-pabau',
+            '/treatflow-vs-beautinda',
+            '/treatflow-vs-skinfly',
+            '/treatflow-vs-salonkee',
+        ].map((path) => ({
+            url: `${baseUrl}${path}`,
+            lastModified: new Date('2026-12-14'),
+            changeFrequency: 'monthly' as const,
+            priority: 0.8,
+        })),
         {
             url: `${baseUrl}/kosmetikstudio-software-kostenlos`,
             lastModified: new Date(),
