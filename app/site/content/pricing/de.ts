@@ -107,6 +107,10 @@ export const pricingDe: PricingPageContent = {
           `Treatflow gibt es in zwei Plänen: Basic ab ${basic}€/Monat für Kundenverwaltung, Formulare und Dokumentation. Booking ab ${booking}€/Monat mit zusätzlichem Terminkalender, Online-Buchungen und automatischen Erinnerungen. Beide Pläne können ${P.trialDays} Tage kostenlos getestet werden.`,
       },
       {
+        question: "Was kostet Treatflow im Jahr?",
+        answer: `Basic kostet ${P.basic.monthly * 12}€ im Jahr bei monatlicher Zahlung oder ${P.basic.yearlyTotal}€ bei jährlicher Zahlung, Booking ${P.booking.monthly * 12}€ bzw. ${P.booking.yearlyTotal}€. Mit Kasse kommen ${pos * 12}€ im Jahr und einmalig ${setup}€ Einrichtung dazu, alles zzgl. MwSt. Eine ausführliche Rechnung mit Vergleich zu anderen Anbietern findest du unter „Treatflow Erfahrungen & Preise“ (/treatflow-erfahrungen).`,
+      },
+      {
         question: "Gibt es versteckte Kosten?",
         answer:
           "Nein. Treatflow arbeitet mit transparenten Festpreisen ohne Provisionen, Setup-Gebühren oder versteckte Zusatzkosten. Was du siehst, ist was du zahlst.",
