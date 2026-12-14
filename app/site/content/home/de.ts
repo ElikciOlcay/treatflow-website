@@ -1,4 +1,8 @@
 import type { HomeContent } from "./types";
+import { TREATFLOW_PRICING as P, formatEur, yearlySaving } from "@/lib/treatflow-pricing";
+
+/* Preise der Preiskarten und des Schemas kommen aus lib/treatflow-pricing.ts. */
+const cardPrice = (value: number) => `€${value}`;
 
 /**
  * Deutsche Startseite (Referenz für alle Sprachen).
@@ -29,16 +33,16 @@ export const homeDe: HomeContent = {
         {
           "@type": "Offer",
           "name": "Basic",
-          "price": "39",
-          "priceCurrency": "EUR",
+          "price": String(P.basic.monthly),
+          "priceCurrency": P.currency,
           "billingIncrement": "P1M",
           "description": "Perfekt für kleine Studios und Einzelunternehmer"
         },
         {
           "@type": "Offer",
           "name": "Booking",
-          "price": "59",
-          "priceCurrency": "EUR",
+          "price": String(P.booking.monthly),
+          "priceCurrency": P.currency,
           "billingIncrement": "P1M",
           "description": "Ideal für wachsende Studios mit Online-Buchung"
         }
@@ -304,7 +308,7 @@ export const homeDe: HomeContent = {
     titleBefore: "Einfache Preise -",
     titleHighlight: " keine versteckten Kosten",
     subtitle:
-      "Treatflow kostet ab 39 €/Monat (Basic) bzw. 59 €/Monat (Booking). Die Kasse ist optional ab 39 €/Monat. 14 Tage kostenlos testen – ohne Provision und ohne Risiko.",
+      `Treatflow kostet ab ${formatEur(P.basic.monthly)}/Monat (Basic) bzw. ${formatEur(P.booking.monthly)}/Monat (Booking). Die Kasse ist optional ab ${formatEur(P.pos.monthly)}/Monat. ${P.trialDays} Tage kostenlos testen – ohne Provision und ohne Risiko.`,
     monthly: "Monatlich",
     yearly: "Jährlich",
     saveBadge: "Spare 10%",
@@ -313,9 +317,9 @@ export const homeDe: HomeContent = {
     vatNote: "zuzüglich MwSt.",
     basic: {
       name: "Basic",
-      monthlyPrice: "€39",
-      yearlyPrice: "€421",
-      yearlyHint: "€35/Monat • Spare €47/Jahr",
+      monthlyPrice: cardPrice(P.basic.monthly),
+      yearlyPrice: cardPrice(P.basic.yearlyTotal),
+      yearlyHint: `€${P.basic.yearlyPerMonth}/Monat • Spare €${yearlySaving(P.basic)}/Jahr`,
       description: "Digitale Anamnesen, Formulare und Behandlungsdokumentation – ohne Terminplanung.",
       included: [
         "Kundenverwaltung",
@@ -340,9 +344,9 @@ export const homeDe: HomeContent = {
     booking: {
       name: "Booking",
       popular: "Beliebt",
-      monthlyPrice: "€59",
-      yearlyPrice: "€637",
-      yearlyHint: "€53/Monat • Spare €71/Jahr",
+      monthlyPrice: cardPrice(P.booking.monthly),
+      yearlyPrice: cardPrice(P.booking.yearlyTotal),
+      yearlyHint: `€${P.booking.yearlyPerMonth}/Monat • Spare €${yearlySaving(P.booking)}/Jahr`,
       description: "Terminkalender, Online-Buchungen und automatische Erinnerungen für dein Studio.",
       included: [
         "Alles aus Basic",
@@ -365,9 +369,10 @@ export const homeDe: HomeContent = {
       tag: "Add-on zu Booking",
       description:
         "TSE-konform (DE) und RKSV-konform (AT): direkt aus dem Termin kassieren, fiskalkonforme Belege, Gutscheine, Tagesabschluss und Steuerberater-Export.",
-      monthlyPrice: "€39",
+      monthlyPrice: cardPrice(P.pos.monthly),
+      // TODO(Preise): „€35“ jährlich widerspricht der Vorgabe „Kasse ohne Jahresrabatt“ – bewusst nicht geändert, bitte klären.
       yearlyPrice: "€35",
-      note: "zzgl. MwSt. · einmalig 149 € Einrichtung",
+      note: `zzgl. MwSt. · einmalig ${formatEur(P.pos.setup)} Einrichtung`,
       link: { href: { page: "point-of-sale" }, label: "Mehr zur Kasse" },
     },
     trial: {
@@ -406,9 +411,9 @@ export const homeDe: HomeContent = {
       {
         question: "Was ist der Unterschied zwischen Basic und Booking?",
         answer: [
-          "Basic (39 Euro/Monat) enthält unbegrenzte ",
+          `Basic (${P.basic.monthly} Euro/Monat) enthält unbegrenzte `,
           { text: "Kundenverwaltung", href: { page: "client-records" } },
-          ", Formular-Marketplace mit Drag & Drop Editor und Shop-Integration. Booking (59 Euro/Monat) hat zusätzlich den professionellen ",
+          `, Formular-Marketplace mit Drag & Drop Editor und Shop-Integration. Booking (${P.booking.monthly} Euro/Monat) hat zusätzlich den professionellen `,
           { text: "Buchungskalender", href: { page: "appointment-calendar" } },
           " mit Buchungslink und automatische ",
           { text: "Terminerinnerungen", href: { page: "messaging" } },

@@ -1,11 +1,18 @@
 import type { PricingPageContent } from "./types";
+import { TREATFLOW_PRICING as P, formatEur as e } from "@/lib/treatflow-pricing";
+
+/* Preise kommen aus lib/treatflow-pricing.ts (zentrale Quelle). */
+const basic = P.basic.monthly;
+const booking = P.booking.monthly;
+const pos = P.pos.monthly;
+const setup = P.pos.setup;
 
 /** Deutsche Preisseite (Referenz, = bisheriges Markup von app/(de)/preise). */
 export const pricingDe: PricingPageContent = {
   meta: {
-    title: "Preise: Kosmetikstudio Software ab 39€/Monat",
+    title: `Preise: Kosmetikstudio Software ab ${basic}€/Monat`,
     description:
-      "Transparente Preise für Treatflow: Basic ab 39€/Monat, Booking ab 59€/Monat, Kasse als Add-on ab 39€/Monat (TSE & RKSV). 14 Tage kostenlos testen, keine Kreditkarte, keine versteckten Kosten.",
+      `Transparente Preise für Treatflow: Basic ab ${basic}€/Monat, Booking ab ${booking}€/Monat, Kasse als Add-on ab ${pos}€/Monat (TSE & RKSV). ${P.trialDays} Tage kostenlos testen, keine Kreditkarte, keine versteckten Kosten.`,
     keywords: [
       "Kosmetikstudio Software Preise",
       "Treatflow Preise",
@@ -16,9 +23,9 @@ export const pricingDe: PricingPageContent = {
       "TSE Kasse Kosten",
     ],
     openGraph: {
-      title: "Preise: Kosmetikstudio Software ab 39€/Monat",
+      title: `Preise: Kosmetikstudio Software ab ${basic}€/Monat`,
       description:
-        "Transparente Preise für Treatflow: Basic ab 39€/Monat, Booking ab 59€/Monat. 14 Tage kostenlos testen, keine Kreditkarte, keine versteckten Kosten.",
+        `Transparente Preise für Treatflow: Basic ab ${basic}€/Monat, Booking ab ${booking}€/Monat. ${P.trialDays} Tage kostenlos testen, keine Kreditkarte, keine versteckten Kosten.`,
     },
   },
   dates: { modified: "2026-12-01", published: "2024-06-01" },
@@ -26,24 +33,24 @@ export const pricingDe: PricingPageContent = {
   capsule: {
     question: "Was kostet Treatflow?",
     answer:
-      "Basic ab 39 €/Monat (Kundenverwaltung, Formulare, Dokumentation), Booking ab 59 €/Monat (inkl. Terminkalender, Online-Buchung, Erinnerungen). Kasse optional als Add-on ab 39 €/Monat. Keine Provision pro Buchung, 14 Tage kostenlos testen.",
+      `Basic ab ${e(basic)}/Monat (Kundenverwaltung, Formulare, Dokumentation), Booking ab ${e(booking)}/Monat (inkl. Terminkalender, Online-Buchung, Erinnerungen). Kasse optional als Add-on ab ${e(pos)}/Monat. Keine Provision pro Buchung, ${P.trialDays} Tage kostenlos testen.`,
   },
   schema: {
     webPage: {
-      name: "Preise: Kosmetikstudio Software ab 39€/Monat",
+      name: `Preise: Kosmetikstudio Software ab ${basic}€/Monat`,
       description:
-        "Transparente Preise für Treatflow: Basic ab 39€/Monat, Booking ab 59€/Monat, Kasse als Add-on ab 39€/Monat (TSE & RKSV).",
+        `Transparente Preise für Treatflow: Basic ab ${basic}€/Monat, Booking ab ${booking}€/Monat, Kasse als Add-on ab ${pos}€/Monat (TSE & RKSV).`,
     },
-    priceValidUntil: "2026-12-31",
+    priceValidUntil: P.validUntil,
     offers: [
-      { name: "Basic", price: "39", currency: "EUR" },
-      { name: "Booking", price: "59", currency: "EUR" },
+      { name: "Basic", price: String(basic), currency: P.currency },
+      { name: "Booking", price: String(booking), currency: P.currency },
       {
         name: "Kasse (Add-on zu Booking)",
-        price: "39",
-        currency: "EUR",
+        price: String(pos),
+        currency: P.currency,
         description:
-          "TSE-/RKSV-konformes Kassensystem als Add-on zum Booking-Plan, 39 €/Monat zzgl. einmalig 149 € Einrichtung.",
+          `TSE-/RKSV-konformes Kassensystem als Add-on zum Booking-Plan, ${e(pos)}/Monat zzgl. einmalig ${e(setup)} Einrichtung.`,
         feature: "pos",
       },
     ],
@@ -53,8 +60,8 @@ export const pricingDe: PricingPageContent = {
     subtitle: "Vergleiche die beiden Pläne im Detail und finde den passenden für dein Studio.",
     vatNote: "Alle Preise zuzüglich MwSt.",
     featureLabel: "Feature",
-    basicLabel: "Basic (39€)",
-    bookingLabel: "Booking (59€)",
+    basicLabel: `Basic (${basic}€)`,
+    bookingLabel: `Booking (${booking}€)`,
     rows: [
       { label: "Kundenverwaltung", basic: true, booking: true },
       { label: "Formulare mit digitaler Unterschrift", basic: true, booking: true },
@@ -97,7 +104,7 @@ export const pricingDe: PricingPageContent = {
       {
         question: "Was kostet Treatflow?",
         answer:
-          "Treatflow gibt es in zwei Plänen: Basic ab 39€/Monat für Kundenverwaltung, Formulare und Dokumentation. Booking ab 59€/Monat mit zusätzlichem Terminkalender, Online-Buchungen und automatischen Erinnerungen. Beide Pläne können 14 Tage kostenlos getestet werden.",
+          `Treatflow gibt es in zwei Plänen: Basic ab ${basic}€/Monat für Kundenverwaltung, Formulare und Dokumentation. Booking ab ${booking}€/Monat mit zusätzlichem Terminkalender, Online-Buchungen und automatischen Erinnerungen. Beide Pläne können ${P.trialDays} Tage kostenlos getestet werden.`,
       },
       {
         question: "Gibt es versteckte Kosten?",
@@ -112,7 +119,7 @@ export const pricingDe: PricingPageContent = {
       {
         question: "Gibt es kostenlose Kosmetikstudio Software?",
         answer:
-          "Einige Anbieter wie Fresha bieten kostenlose Basisversionen, verdienen aber an Payment-Gebühren und Premium-Features. Treatflow bietet transparente Festpreise ohne versteckte Kosten - ab 39€/Monat mit vollem Funktionsumfang.",
+          `Einige Anbieter wie Fresha bieten kostenlose Basisversionen, verdienen aber an Payment-Gebühren und Premium-Features. Treatflow bietet transparente Festpreise ohne versteckte Kosten - ab ${basic}€/Monat mit vollem Funktionsumfang.`,
       },
       {
         question: "Lohnt sich der Booking-Plan?",
@@ -122,7 +129,8 @@ export const pricingDe: PricingPageContent = {
       {
         question: "Was kostet das Kassensystem?",
         answer:
-          "Die Kasse ist ein Add-on zum Booking-Plan und kostet 39€/Monat (zzgl. MwSt.), jährlich 35€/Monat. Einmalig kommen 149€ Einrichtungsgebühr für die TSE-/RKSV-Provisionierung hinzu. Es gibt keine Transaktionsgebühren und keine Provision pro Verkauf.",
+          // TODO(Preise): „jährlich 35€/Monat“ widerspricht der Vorgabe „Kasse ohne Jahresrabatt“ – bewusst nicht geändert, bitte klären.
+          `Die Kasse ist ein Add-on zum Booking-Plan und kostet ${pos}€/Monat (zzgl. MwSt.), jährlich 35€/Monat. Einmalig kommen ${setup}€ Einrichtungsgebühr für die TSE-/RKSV-Provisionierung hinzu. Es gibt keine Transaktionsgebühren und keine Provision pro Verkauf.`,
         feature: "pos",
       },
       {
