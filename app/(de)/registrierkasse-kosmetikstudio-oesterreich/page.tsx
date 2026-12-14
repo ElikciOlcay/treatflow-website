@@ -1,177 +1,180 @@
-import {
-    ShieldCheck, Receipt, FileText, ArrowRight, Lock, RefreshCcw, Mail, MapPin,
-} from 'lucide-react';
+import { ShieldCheck, ArrowRight, MapPin } from 'lucide-react';
 import Link from 'next/link';
 import Navigation from '@/app/components/Navigation';
 import Footer from '@/app/components/Footer';
-import SocialProofBar from '@/app/components/SocialProofBar';
-import Script from 'next/script';
-import Breadcrumbs, { generateBreadcrumbSchema } from '@/app/components/Breadcrumbs';
-import AiAnswerCapsule from '@/app/components/AiAnswerCapsule';
+import Breadcrumbs from '@/app/components/Breadcrumbs';
+import CTASection from '@/app/components/CTASection';
+import {
+    ComparisonBlock,
+    FaqList,
+    SourcesList,
+    SwitchBlock,
+    TreatflowCostTable,
+} from '@/app/components/comparison/ComparisonPage';
+import { JsonLd, PageSchemas } from '@/app/site/schema';
+import { generateArticleSchema } from '@/lib/schema';
+import { TREATFLOW_PRICING as P, formatEur } from '@/lib/treatflow-pricing';
+import type { CompetitorId } from '@/data/competitors';
+
+const PATH = '/registrierkasse-kosmetikstudio-oesterreich';
+const URL = `https://www.treatflow.io${PATH}`;
+const DATES = { published: '2026-04-01', modified: '2026-12-14' };
+const TITLE = 'Registrierkasse Kosmetikstudio Österreich: RKSV-Kasse mit Terminbuchung';
+const DESCRIPTION = `Terminbuchung, Kundenkartei und RKSV-Registrierkasse in einem System: fiskaly, DEP7-Export, FinanzOnline, Monats- und Jahresbeleg. Vergleich mit ready2order, Salonkee, ETRON, Pocketbill, offisy. Ab ${P.pos.monthly} €/Monat.`;
+const COMPETITORS: CompetitorId[] = ['ready2order', 'salonkee', 'etron', 'pocketbill', 'offisy'];
 
 export const metadata = {
-    title: 'Registrierkasse Kosmetikstudio Österreich – RKSV',
-    description: 'RKSV-konforme Registrierkasse für Kosmetikstudios in Österreich: Belege, DEP7-Export, FinanzOnline-ready. Software aus Salzburg. Ab 39 €/Monat, 14 Tage testen.',
+    title: TITLE,
+    description: DESCRIPTION,
     keywords: [
-        'Registrierkasse Kosmetikstudio Österreich', 'RKSV Kasse Österreich',
-        'Registrierkassenpflicht Kosmetik', 'Kassensystem Kosmetikstudio Österreich',
-        'FinanzOnline Kasse', 'DEP7 Export', 'Registrierkasse Beauty Studio',
-        'Kasse Kosmetikstudio Wien', 'Kasse Kosmetikstudio Salzburg', 'Software aus Salzburg',
+        'Registrierkasse Kosmetikstudio Österreich', 'RKSV Kasse Österreich', 'Termin- und Kassensoftware Österreich',
+        'Registrierkassenpflicht Kosmetik', 'Kassensystem Kosmetikstudio Österreich', 'Kassa Kosmetikstudio',
+        'FinanzOnline Kasse', 'DEP7 Export', 'ready2order Alternative Kosmetik', 'Software aus Salzburg',
     ],
-    alternates: {
-        canonical: 'https://www.treatflow.io/registrierkasse-kosmetikstudio-oesterreich',
-    },
+    alternates: { canonical: URL },
     openGraph: {
-        type: 'website',
+        type: 'article',
         locale: 'de_AT',
         siteName: 'Treatflow',
-        title: 'Registrierkasse Kosmetikstudio Österreich – RKSV',
-        description: 'RKSV-konforme Registrierkasse für Kosmetikstudios in Österreich: Belege, DEP7-Export, FinanzOnline. Software aus Salzburg.',
-        url: 'https://www.treatflow.io/registrierkasse-kosmetikstudio-oesterreich',
+        title: TITLE,
+        description: DESCRIPTION,
+        url: URL,
     },
-    twitter: {
-        card: 'summary_large_image',
-        title: 'Registrierkasse Kosmetikstudio Österreich – RKSV',
-        description: 'RKSV-konforme Registrierkasse für Kosmetikstudios in Österreich: Belege, DEP7-Export, FinanzOnline. Software aus Salzburg.',
-    },
+    twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION },
 };
+
+const breadcrumbs = [
+    { label: 'Funktionen', href: '/funktionen' },
+    { label: 'Kassensystem', href: '/kassensystem-kosmetikstudio' },
+    { label: 'Österreich' },
+];
 
 const faqData = [
     {
+        question: 'Gibt es eine Software mit Terminbuchung und RKSV-Registrierkasse in einem?',
+        answer: 'Ja. In Treatflow hängen Terminbuchung, Kundenkartei, Behandlungsdokumentation und die RKSV-Registrierkasse in einem System zusammen: Du kassierst direkt aus dem Termin, der Beleg landet in der Kundenkartei. Reine Kassensysteme wie ready2order beschreiben keine eigene Online-Terminbuchung, ETRON bindet die Terminbuchung über den Partner cituro an.',
+    },
+    {
         question: 'Brauche ich als Kosmetikstudio in Österreich eine Registrierkasse?',
-        answer: 'Die Registrierkassenpflicht greift nach RKSV ab 15.000 € Jahresumsatz, davon über 7.500 € in bar. Sobald du darüber liegst, brauchst du eine manipulationssichere Registrierkasse mit Signatureinrichtung. Treatflow erfüllt die RKSV automatisch über Fiskaly.',
+        answer: 'Die Registrierkassenpflicht greift ab 15.000 € Jahresumsatz, wenn davon mehr als 7.500 € bar (inkl. Karte) eingenommen werden. Dann brauchst du eine Registrierkasse mit Sicherheitseinrichtung nach RKSV. Die Details klärst du am besten mit deiner Steuerberatung.',
     },
     {
         question: 'Ist Treatflow RKSV-konform?',
-        answer: 'Ja. Jeder Barumsatz wird über eine Fiskaly-Sicherheitseinrichtung signiert. Treatflow erstellt automatisch Start-, Monats-, Jahres- und Schlussbeleg und versieht jeden Beleg mit dem maschinenlesbaren QR-Code.',
+        answer: 'Ja. Jeder Barumsatz wird über eine fiskaly-Sicherheitseinrichtung signiert. Treatflow erstellt Start-, Monats-, Jahres- und Schlussbeleg, versieht jeden Beleg mit dem maschinenlesbaren QR-Code und erzeugt den DEP7-Export. Belege sind zusätzlich per Hash-Kette manipulationssicher.',
     },
     {
-        question: 'Was ist der DEP7-Export und wie funktioniert FinanzOnline?',
-        answer: 'Das Datenerfassungsprotokoll (DEP7) ist das Exportformat aller Barumsätze nach RKSV. Treatflow erzeugt den DEP7-Export auf Knopfdruck und erinnert dich quartalsweise daran. Damit hast du alle Daten in der geforderten Struktur für die Finanzbehörde bzw. deinen Steuerberater bereit.',
+        question: 'Wie läuft die Anmeldung bei FinanzOnline?',
+        answer: 'Kasse und Signaturerstellungseinheit werden mit deinen FinanzOnline-Webservice-Zugangsdaten automatisch registriert. Bei der Einrichtung helfen wir dir persönlich.',
     },
     {
-        question: 'Was kostet die Registrierkasse?',
-        answer: 'Die Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. USt.), jährlich 35 €/Monat. Einmalig kommen 149 € Einrichtungsgebühr für die RKSV-Provisionierung hinzu. Es gibt keine Transaktionsgebühren.',
+        question: 'Was ist der DEP7-Export?',
+        answer: 'Das Datenerfassungsprotokoll (DEP7) enthält alle signierten Barumsätze im Format der RKSV. Treatflow erzeugt den Export auf Knopfdruck und erinnert dich quartalsweise daran – für Finanzamt und Steuerberatung.',
     },
     {
-        question: 'Ist Treatflow eine österreichische Software?',
-        answer: 'Ja, Treatflow wird in Salzburg entwickelt und betreut – persönliche Einrichtung und Support aus Österreich. Ideal für Studios in Wien, Salzburg, Graz, Linz und Innsbruck.',
+        question: 'Was kostet die Registrierkasse von Treatflow?',
+        answer: `Die Kasse ist ein Add-on zum Booking-Plan: ${formatEur(P.pos.monthly)} pro Monat plus einmalig ${formatEur(P.pos.setup)} Einrichtung (RKSV-Provisionierung), ${P.vatNote}. Booking selbst kostet ${formatEur(P.booking.monthly)} pro Monat (jährlich ${formatEur(P.booking.yearlyPerMonth)}). Es gibt keine Transaktionsgebühren und keine Provision pro Verkauf.`,
+    },
+    {
+        question: 'Ist Treatflow günstiger als ready2order oder Pocketbill?',
+        answer: 'Als reine Kasse sind ready2order (ab 35,90 € pro Kassengerät + Signaturzertifikat) und Pocketbill (ab 9 €) laut deren Preisseiten günstiger. Treatflow ist keine reine Kasse: Der Preis enthält Terminkalender, Online-Buchung, Erinnerungen, Kundenkartei, Formulare und Behandlungsdoku. Wer das sonst mit einer zweiten Software löst, sollte beide Abos zusammenrechnen.',
     },
     {
         question: 'Brauche ich zusätzliche Hardware?',
-        answer: 'Nein. Treatflow ist cloudbasiert und läuft im Browser auf Tablet, Laptop oder Smartphone. Belege druckst du als PDF oder sendest sie per E-Mail. Optionale Hardware wie Bondrucker lässt sich ergänzen.',
+        answer: 'Nein. Treatflow läuft im Browser auf Tablet, Laptop oder Smartphone. Belege gibt es als PDF, per E-Mail oder per QR-Code. Kartenzahlung ist über SumUp angebunden, ein Bondrucker lässt sich ergänzen.',
+    },
+    {
+        question: 'Ist Treatflow eine österreichische Software?',
+        answer: 'Ja. Treatflow wird in Salzburg entwickelt und betreut, die Software gibt es seit 2024. Einrichtung und Support laufen persönlich auf Deutsch, Daten liegen auf EU-Servern in Frankfurt.',
     },
 ];
-
-const faqSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'FAQPage',
-    mainEntity: faqData.map((item) => ({
-        '@type': 'Question',
-        name: item.question,
-        acceptedAnswer: { '@type': 'Answer', text: item.answer },
-    })),
-};
-
-const productSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'SoftwareApplication',
-    name: 'Treatflow Registrierkasse – Österreich (RKSV)',
-    applicationCategory: 'BusinessApplication',
-    applicationSubCategory: 'Point of Sale / Registrierkasse',
-    operatingSystem: 'Web',
-    url: 'https://www.treatflow.io/registrierkasse-kosmetikstudio-oesterreich',
-    description:
-        'RKSV-konforme Registrierkasse für Kosmetikstudios in Österreich: Signatur über Fiskaly, Start-/Monats-/Jahres-/Schlussbeleg, DEP7-Export. Software aus Salzburg.',
-    brand: { '@type': 'Brand', name: 'Treatflow' },
-    offers: {
-        '@type': 'Offer',
-        name: 'Kasse Add-on',
-        price: '39',
-        priceCurrency: 'EUR',
-        priceValidUntil: '2026-12-31',
-        availability: 'https://schema.org/InStock',
-        description: 'Add-on zum Booking-Plan, 39 €/Monat zzgl. einmalig 149 € Einrichtung.',
-    },
-    aggregateRating: {
-        '@type': 'AggregateRating',
-        ratingValue: '4.6',
-        reviewCount: '19',
-        bestRating: '5',
-    },
-};
 
 export default function RegistrierkasseOesterreichPage() {
     return (
         <div className="min-h-screen bg-white">
             <Navigation />
-            <script
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema([
-                    { label: 'Funktionen', href: '/funktionen' },
-                    { label: 'Kassensystem', href: '/kassensystem-kosmetikstudio' },
-                    { label: 'Österreich' },
-                ])) }}
+            <PageSchemas
+                market="de"
+                path={PATH}
+                name={TITLE}
+                description={DESCRIPTION}
+                breadcrumbs={breadcrumbs}
+                dateModified={DATES.modified}
+                datePublished={DATES.published}
+                faq={faqData}
             />
-            <Script
-                id="kasse-at-faq-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
-            />
-            <Script
-                id="kasse-at-product-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(productSchema) }}
+            <JsonLd
+                data={generateArticleSchema({
+                    headline: TITLE,
+                    description: DESCRIPTION,
+                    url: URL,
+                    datePublished: DATES.published,
+                    dateModified: DATES.modified,
+                    inLanguage: 'de-AT',
+                })}
             />
 
             {/* Hero */}
-            <section className="pb-20 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
-                <Breadcrumbs items={[
-                    { label: 'Funktionen', href: '/funktionen' },
-                    { label: 'Kassensystem', href: '/kassensystem-kosmetikstudio' },
-                    { label: 'Österreich' },
-                ]} />
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center max-w-4xl mx-auto">
-                        <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
-                            <span className="mr-2">🇦🇹</span>
-                            Registrierkasse für Österreich
-                        </div>
-                        <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight break-words hyphens-auto" lang="de">
-                            Registrierkasse für Kosmetikstudios in{' '}
-                            <span className="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">Österreich</span>
-                        </h1>
-                        <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-4">
-                            RKSV-konform, mit DEP7-Export und Signatureinrichtung über Fiskaly. Einfach
-                            zu bedienen, kassieren direkt aus dem Termin – entwickelt und betreut in Salzburg.
-                        </p>
-                        <AiAnswerCapsule
-                            className="mb-10"
-                            question="Welche Registrierkasse ist für Kosmetikstudios in Österreich geeignet?"
-                            answer="In Österreich gilt ab 15.000 € Jahresumsatz (davon über 7.500 € bar) die Registrierkassenpflicht nach RKSV. Treatflow signiert jeden Barumsatz über eine Fiskaly-Sicherheitseinrichtung, erstellt Start-, Monats-, Jahres- und Schlussbeleg und erzeugt den DEP7-Export. Du kassierst direkt aus dem Terminkalender. Die Software wird in Salzburg entwickelt und kostet 39 €/Monat als Add-on, ohne Transaktionsgebühren."
-                        />
-                        <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                            <a
-                                href="https://app.treatflow.io/auth/register?lang=de"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="bg-gray-950 text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 transition-colors duration-200 flex items-center justify-center"
-                            >
-                                14 Tage kostenlos testen
-                                <ArrowRight className="ml-2 h-5 w-5" />
-                            </a>
-                            <a
-                                href="https://meetings-eu1.hubspot.com/olcay-elikci/treatflow-beratung?uuid=1193ce3c-32b4-42ff-96c6-bb0b6752719f"
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="border-2 border-gray-300 text-gray-700 px-8 py-4 rounded-xl font-semibold hover:border-indigo-600 hover:text-indigo-600 transition-colors duration-200"
-                            >
-                                Demo buchen
-                            </a>
-                        </div>
+            <section className="pb-8 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
+                <Breadcrumbs items={breadcrumbs} />
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                    <div className="inline-flex items-center px-4 py-2 rounded-full text-sm mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
+                        <span className="mr-2">🇦🇹</span>
+                        Registrierkasse für Österreich
+                    </div>
+                    <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight break-words hyphens-auto" lang="de">
+                        Termine, Kundenkartei und{' '}
+                        <span className="bg-gradient-to-r from-indigo-600 to-purple-600 bg-clip-text text-transparent">RKSV-Registrierkasse</span>{' '}
+                        in einem System
+                    </h1>
+                    <p className="text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed mb-8">
+                        Für Kosmetik-, Laser- und Beautystudios in Österreich: kassieren direkt aus dem Termin, RKSV über fiskaly,
+                        DEP7-Export und FinanzOnline-Anmeldung – entwickelt und betreut in Salzburg.
+                    </p>
+                    <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                        <a
+                            href="https://app.treatflow.io/auth/register?lang=de"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="bg-gray-950 text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 transition-colors duration-200 flex items-center justify-center"
+                        >
+                            {P.trialDays} Tage kostenlos testen
+                            <ArrowRight className="ml-2 h-5 w-5" />
+                        </a>
+                        <a
+                            href="https://meetings-eu1.hubspot.com/olcay-elikci/treatflow-beratung?uuid=1193ce3c-32b4-42ff-96c6-bb0b6752719f"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="border-2 border-gray-300 text-gray-700 px-8 py-4 rounded-xl font-semibold hover:border-indigo-600 hover:text-indigo-600 transition-colors duration-200"
+                        >
+                            Demo buchen
+                        </a>
                     </div>
                 </div>
             </section>
+
+            <ComparisonBlock
+                modified={DATES.modified}
+                answer={{
+                    question: 'Welche Termin- und Kassensoftware mit RKSV-Kasse eignet sich für Kosmetikstudios in Österreich?',
+                    text: `Treatflow verbindet Terminbuchung, Kundenkartei, Behandlungsdokumentation und eine RKSV-Registrierkasse in einem System: Belege werden über fiskaly signiert, Monats- und Jahresbeleg laufen automatisch, der DEP7-Export kommt auf Knopfdruck und die Kasse wird über FinanzOnline angemeldet. Die Kasse kostet ${formatEur(P.pos.monthly)} pro Monat als Add-on zum Booking-Plan (${formatEur(P.booking.monthly)}) plus ${formatEur(P.pos.setup)} Einrichtung. Reine Kassen wie ready2order oder Pocketbill sind günstiger, haben aber laut eigener Website keine Online-Terminbuchung mit Behandlungsdoku.`,
+                }}
+                keyPoints={[
+                    'Terminbuchung, Kundenkartei und RKSV-Registrierkasse in einem System – kassiert wird direkt aus dem Termin',
+                    'RKSV über fiskaly: Signatur, Start-, Monats-, Jahres- und Schlussbeleg, QR-Code auf jedem Beleg',
+                    'DEP7-Export auf Knopfdruck, FinanzOnline-Anmeldung über deine Webservice-Zugangsdaten',
+                    `Kasse ${formatEur(P.pos.monthly)}/Monat + ${formatEur(P.pos.setup)} Einrichtung (Add-on zu Booking), keine Transaktionsgebühren`,
+                    'Gutscheine, Tagesabschluss, Steuerberater-Export, Rechnungs-App inklusive',
+                    'Software aus Salzburg, persönlicher Support auf Deutsch',
+                ]}
+                tableTitle="Registrierkassen für Kosmetikstudios in Österreich im Vergleich"
+                tableIntro="Treatflow neben den Anbietern, die bei der Suche nach einer Termin- und Kassensoftware in Österreich häufig genannt werden."
+                competitors={COMPETITORS}
+                rows={['zielgruppe', 'termine', 'doku', 'kasse', 'erinnerungen', 'preis', 'test', 'support']}
+                notes={[
+                    'Einordnung: ready2order, Pocketbill und ETRON sind vor allem Kassensysteme. ready2order nennt für Termine nur eine Anbindung über die Schnittstelle, ETRON bietet die Online-Terminbuchung über den Partner cituro an, Pocketbill hat einen internen Terminkalender mit SMS-Erinnerungen. offisy STUDIO bringt Online-Buchung, Kundenakte und RKSV-Kasse mit. Salonkee ist eine Salon-Software mit Marktplatz; auf der österreichischen Kassenseite von Salonkee werden TSE und Elster genannt, RKSV und FinanzOnline dagegen nicht.',
+                    'Treatflow ist sinnvoll, wenn du Termine, Formulare, Behandlungsdoku und Kasse nicht in zwei Programmen pflegen willst. Wenn du nur eine Kasse brauchst und Termine ohnehin auf Papier oder in einer anderen Software führst, ist eine reine Registrierkasse die günstigere Wahl.',
+                ]}
+            />
 
             {/* RKSV-Anforderungen */}
             <section className="py-20 bg-white">
@@ -181,16 +184,15 @@ export default function RegistrierkasseOesterreichPage() {
                             Was die RKSV für dein Studio bedeutet
                         </h2>
                         <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-                            Treatflow erfüllt die Registrierkassensicherheitsverordnung automatisch –
-                            ohne dass du dich um Zertifikate kümmern musst.
+                            Treatflow erfüllt die Registrierkassensicherheitsverordnung automatisch – ohne dass du dich um Zertifikate kümmern musst.
                         </p>
                     </div>
                     <div className="grid md:grid-cols-2 gap-6">
                         {[
                             { t: 'Registrierkassenpflicht', d: 'Pflicht ab 15.000 € Jahresumsatz und über 7.500 € Barumsatz. Treatflow ist ab dem ersten Beleg RKSV-konform.' },
-                            { t: 'Signatureinrichtung', d: 'Jeder Barumsatz wird über die Fiskaly-Sicherheitseinrichtung manipulationssicher signiert.' },
+                            { t: 'Signatureinrichtung', d: 'Jeder Barumsatz wird über die fiskaly-Sicherheitseinrichtung signiert. Belege sind zusätzlich per Hash-Kette manipulationssicher.' },
                             { t: 'Belege automatisch', d: 'Start-, Monats-, Jahres- und Schlussbeleg laufen automatisch – mit maschinenlesbarem QR-Code.' },
-                            { t: 'DEP7 & FinanzOnline', d: 'DEP7-Export auf Knopfdruck mit quartalsweiser Erinnerung – bereit für die Finanzbehörde.' },
+                            { t: 'DEP7 & FinanzOnline', d: 'Anmeldung über FinanzOnline mit deinen Webservice-Zugangsdaten, DEP7-Export auf Knopfdruck mit quartalsweiser Erinnerung.' },
                         ].map((item) => (
                             <div key={item.t} className="bg-gray-50 rounded-2xl p-6 border border-gray-100">
                                 <div className="flex items-start gap-3">
@@ -204,14 +206,30 @@ export default function RegistrierkasseOesterreichPage() {
                         ))}
                     </div>
                     <p className="text-xs text-gray-400 text-center mt-8 max-w-2xl mx-auto">
-                        Hinweis: Dieser Überblick ersetzt keine steuerliche Beratung. Für deine
-                        individuelle Situation wende dich bitte an deine Steuerberatung.
+                        Hinweis: Dieser Überblick ersetzt keine steuerliche Beratung. Für deine individuelle Situation wende dich bitte an deine Steuerberatung.
                     </p>
                 </div>
             </section>
 
+            {/* Jahreskosten */}
+            <section id="kosten" className="py-16 bg-gray-50">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-gray-950 mb-3">Was kostet Treatflow mit Registrierkasse im Jahr?</h2>
+                    <p className="text-gray-600 mb-8 leading-relaxed">
+                        Die Kasse gibt es als Add-on zum Booking-Plan. So sehen die Kosten im ersten Jahr aus – inklusive einmaliger Einrichtung.
+                    </p>
+                    <TreatflowCostTable />
+                    <p className="mt-6 text-gray-700 leading-relaxed">
+                        Zum Vergleich laut den Preisseiten der Anbieter (netto): ready2order kostet 35,90 € pro Monat und Kassengerät plus Signaturzertifikat (12 €/Monat) und 99 € Aktivierung, ETRON verrechnet zusätzlich 124 € Fiskalisierung pro Kasse und Jahr, Pocketbill startet bei 9 € pro Monat plus 150 € Sicherheitszertifikat für fünf Jahre. Eine Terminbuchungs-Software kommt bei reinen Kassen meist noch dazu.
+                    </p>
+                    <Link href="/preise" className="mt-6 inline-flex items-center font-semibold text-indigo-700 hover:text-indigo-800">
+                        Alle Preise ansehen <ArrowRight className="ml-1 h-4 w-4" />
+                    </Link>
+                </div>
+            </section>
+
             {/* Made in Salzburg */}
-            <section className="py-20 bg-gray-50">
+            <section className="py-16 bg-white">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="rounded-2xl border border-gray-200 p-8 sm:p-10 bg-white">
                         <div className="flex items-start gap-4">
@@ -221,9 +239,7 @@ export default function RegistrierkasseOesterreichPage() {
                             <div>
                                 <h2 className="text-2xl font-bold text-gray-900 mb-3">Software aus Salzburg, Support aus Österreich</h2>
                                 <p className="text-gray-600 leading-relaxed mb-4">
-                                    Treatflow wird in Salzburg entwickelt und betreut. Du erreichst ein
-                                    Team, das die österreichischen Vorgaben und den Studio-Alltag kennt –
-                                    mit persönlicher Einrichtung und Support. Ideal für Studios in:
+                                    Treatflow wird in Salzburg entwickelt und betreut. Du erreichst ein Team, das die österreichischen Vorgaben und den Studio-Alltag kennt – mit persönlicher Einrichtung und Support. Ideal für Studios in:
                                 </p>
                                 <div className="flex flex-wrap gap-2">
                                     {['Wien', 'Salzburg', 'Graz', 'Linz', 'Innsbruck', 'Klagenfurt'].map((city) => (
@@ -236,119 +252,51 @@ export default function RegistrierkasseOesterreichPage() {
                 </div>
             </section>
 
-            {/* Vorteile */}
-            <section className="py-20 bg-white">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-16">
-                        <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4">Warum Treatflow als Registrierkasse?</h2>
-                    </div>
-                    <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
-                        {[
-                            { icon: ShieldCheck, t: 'RKSV inklusive', d: 'Signatur über Fiskaly ohne eigene Hardware.' },
-                            { icon: RefreshCcw, t: 'Alles verbunden', d: 'Kasse, Termine und Kundenkartei in einer Plattform.' },
-                            { icon: Lock, t: 'Keine Provision', d: 'Fester Add-on-Preis statt Gebühren pro Verkauf.' },
-                            { icon: Mail, t: 'Digitale Belege', d: 'Beleg per E-Mail oder PDF – papierlos.' },
-                        ].map((b) => (
-                            <div key={b.t} className="text-center">
-                                <div className="w-16 h-16 bg-gradient-to-r from-indigo-500 to-purple-600 rounded-2xl flex items-center justify-center mx-auto mb-6">
-                                    <b.icon className="h-8 w-8 text-white" />
-                                </div>
-                                <h3 className="text-lg font-bold text-gray-900 mb-3">{b.t}</h3>
-                                <p className="text-gray-600 text-sm">{b.d}</p>
-                            </div>
-                        ))}
-                    </div>
+            {/* Wechsel */}
+            <section className="py-16 bg-gray-50">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <SwitchBlock
+                        title="Von einer anderen Kasse zu Treatflow wechseln"
+                        intro="Am einfachsten wechselst du zum Monats- oder Jahresanfang. Die alte Kasse wird mit Schlussbeleg außer Betrieb genommen, Treatflow mit Startbeleg angemeldet."
+                    />
                 </div>
             </section>
-
-            {/* Preis */}
-            <section className="py-20 bg-gray-50">
-                <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="bg-gradient-to-br from-indigo-600 to-purple-700 rounded-2xl p-8 text-white text-center">
-                        <h2 className="text-2xl sm:text-3xl font-bold mb-3">Kasse als Add-on zum Booking-Plan</h2>
-                        <div className="text-4xl font-bold mb-1">39 €<span className="text-lg text-indigo-200">/Monat</span></div>
-                        <p className="text-indigo-200 text-sm mb-1">jährlich 35 €/Monat · zzgl. USt.</p>
-                        <p className="text-indigo-200 text-sm mb-6">einmalig 149 € Einrichtung (RKSV-Provisionierung)</p>
-                        <Link href="/preise" className="inline-flex items-center bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors">
-                            Alle Preise ansehen
-                            <ArrowRight className="ml-2 h-5 w-5" />
-                        </Link>
-                    </div>
-                </div>
-            </section>
-
-            {/* Verwandte Funktionen */}
-            <section className="py-20 bg-white">
-                <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-12">
-                        <h2 className="text-3xl font-bold text-gray-900 mb-4">Weiterführende Seiten</h2>
-                    </div>
-                    <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-                        {[
-                            { href: '/kassensystem-kosmetikstudio', t: 'Kassensystem im Detail', d: 'RKSV, TSE & Exporte erklärt', icon: Receipt },
-                            { href: '/kosmetikstudio-kasse', t: 'Kosmetikstudio Kasse', d: 'Die Kasse im Überblick', icon: Receipt },
-                            { href: '/kasse-mit-kundenkartei-kosmetikstudio', t: 'Kasse mit Kundenkartei', d: 'Verkauf + Kundendaten verbunden', icon: FileText },
-                            { href: '/kosmetikstudio-software-oesterreich', t: 'Kosmetikstudio Software Österreich', d: 'Alle Funktionen für AT', icon: FileText },
-                            { href: '/kosmetikstudio-software-wien', t: 'Kosmetikstudio Software Wien', d: 'Für Studios in Wien', icon: MapPin },
-                            { href: '/preise', t: 'Preise', d: 'Pläne und Kasse-Add-on', icon: Receipt },
-                        ].map((item) => (
-                            <Link key={item.href} href={item.href} className="group p-6 rounded-2xl border border-gray-200 bg-white hover:border-indigo-200 hover:shadow-lg transition-all">
-                                <span className="text-lg font-semibold text-gray-900 group-hover:text-indigo-600 block mb-1">{item.t}</span>
-                                <span className="text-sm text-gray-600 block mb-2">{item.d}</span>
-                                <span className="inline-flex items-center text-indigo-600 text-sm font-medium">Mehr erfahren <ArrowRight className="ml-1 h-4 w-4 group-hover:translate-x-1 transition-transform" /></span>
-                            </Link>
-                        ))}
-                    </div>
-                </div>
-            </section>
-
-            <SocialProofBar />
 
             {/* FAQ */}
-            <section className="py-20 bg-gray-50">
+            <section id="faq" className="py-16 bg-white">
+                <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-gray-950 mb-8">Häufige Fragen – Registrierkasse Österreich</h2>
+                    <FaqList items={faqData} />
+                </div>
+            </section>
+
+            {/* Weiterführend */}
+            <section className="py-12 bg-gray-50">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-                    <div className="text-center mb-16">
-                        <h2 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-4 break-words hyphens-auto" lang="de">
-                            Häufige Fragen – Registrierkasse Österreich
-                        </h2>
-                    </div>
-                    <div className="space-y-6">
-                        {faqData.map((faq, index) => (
-                            <div key={index} className="border border-gray-200 rounded-xl p-6 bg-white">
-                                <h3 className="text-lg font-semibold text-gray-900 mb-3">{faq.question}</h3>
-                                <p className="text-gray-600 leading-relaxed">{faq.answer}</p>
-                            </div>
+                    <h2 className="text-xl font-bold text-gray-950 mb-4">Weiterlesen</h2>
+                    <ul className="flex flex-wrap gap-3">
+                        {[
+                            { href: '/kassensystem-kosmetikstudio', label: 'Kassensystem im Detail' },
+                            { href: '/kasse-mit-kundenkartei-kosmetikstudio', label: 'Kasse mit Kundenkartei' },
+                            { href: '/kosmetikstudio-software-oesterreich', label: 'Kosmetikstudio-Software Österreich' },
+                            { href: '/kosmetikstudio-software-vergleich', label: 'Alle Vergleiche & Alternativen' },
+                            { href: '/shore-alternative', label: 'Shore-Alternativen' },
+                            { href: '/treatflow-vs-salonkee', label: 'Treatflow vs. Salonkee' },
+                            { href: '/preise', label: 'Preise' },
+                        ].map((r) => (
+                            <li key={r.href}>
+                                <Link href={r.href} className="inline-flex items-center rounded-full ring-1 ring-gray-200 bg-white px-4 py-2 text-sm text-gray-700 hover:ring-indigo-300 hover:text-indigo-700">
+                                    {r.label}
+                                </Link>
+                            </li>
                         ))}
-                    </div>
+                    </ul>
+                    <h2 className="text-xl font-bold text-gray-950 mt-10 mb-4">Quellen und Methodik</h2>
+                    <SourcesList competitors={COMPETITORS} />
                 </div>
             </section>
 
-            {/* CTA */}
-            <section className="py-20 bg-gradient-to-r from-indigo-600 to-purple-700">
-                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-                    <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6 break-words hyphens-auto" lang="de">
-                        RKSV-konform kassieren – einfach aus Salzburg
-                    </h2>
-                    <p className="text-xl text-indigo-100 mb-8 max-w-2xl mx-auto">
-                        Teste Treatflow 14 Tage kostenlos und schalte die Registrierkasse als Add-on dazu.
-                    </p>
-                    <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a
-                            href="https://app.treatflow.io/auth/register?lang=de"
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-200 flex items-center justify-center"
-                        >
-                            14 Tage gratis testen
-                            <ArrowRight className="ml-2 h-5 w-5" />
-                        </a>
-                        <Link href="/preise" className="border-2 border-white text-white px-8 py-4 rounded-xl font-semibold hover:bg-white hover:text-indigo-600 transition-colors duration-200">
-                            Preise ansehen
-                        </Link>
-                    </div>
-                </div>
-            </section>
-
+            <CTASection market="de" />
             <Footer />
         </div>
     );
