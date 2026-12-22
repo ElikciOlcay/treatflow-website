@@ -38,6 +38,7 @@ export const homeNeuDe: HomeNeuContent = {
     items: {
       beauty: "Kosmetikstudio",
       aesthetic: "Ästhetik & Medizin",
+      naturopath: "Heilpraktiker",
       laser: "Laser-Haarentfernung",
       nails: "Nagelstudio",
       lashes: "Wimpern & Brauen",

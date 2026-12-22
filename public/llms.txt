@@ -75,6 +75,7 @@ Stand: 2026-12-14. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website
 - [Kosmetikstudios](https://www.treatflow.io/kosmetikstudio-software): die All-in-One-Lösung
 - [Schönheitssalons](https://www.treatflow.io/schoenheitssalon-software): Software für Multi-Service-Salons
 - [Ästhetische Medizin](https://www.treatflow.io/aesthetische-medizin-software): Praxis- und Patientenverwaltung
+- [Heilpraktiker](https://www.treatflow.io/heilpraktiker-software): Patientenakte, digitale Anamnese und Termine (keine GebüH-Abrechnung)
 - [Laser Haarentfernung](https://www.treatflow.io/laser-haarentfernung-software): Sitzungen und Parameter NiSV-konform dokumentieren
 - [Permanent Makeup](https://www.treatflow.io/permanent-makeup-software): PMU und Microblading
 - [Tattoo Studios](https://www.treatflow.io/tattoo-studio-software): Einwilligungen und Buchungen

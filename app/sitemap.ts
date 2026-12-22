@@ -136,6 +136,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: 'monthly' as const,
             priority: 0.8,
         },
+        {
+            url: `${baseUrl}/heilpraktiker-software`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly' as const,
+            priority: 0.9,
+        },
         internationalEntry('/nagelstudio-software', 'nail-salon-software', 0.9, 'de'),
         internationalEntry('/lash-studio-software', 'lash-studio-software', 0.9, 'de'),
         internationalEntry('/spa-wellness-software', 'spa-wellness-software', 0.9, 'de'),

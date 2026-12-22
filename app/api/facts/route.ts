@@ -164,6 +164,7 @@ export function GET(request: Request) {
             { slug: "laser-haarentfernung", name: "Laser-Haarentfernungsstudios", url: "https://www.treatflow.io/laser-haarentfernung-software" },
             { slug: "permanent-makeup", name: "Permanent Makeup Studios", url: "https://www.treatflow.io/permanent-makeup-software" },
             { slug: "aesthetische-medizin", name: "Ästhetische Medizin Praxen", url: "https://www.treatflow.io/aesthetische-medizin-software" },
+            { slug: "heilpraktiker", name: "Heilpraktiker & Naturheilpraxen", url: "https://www.treatflow.io/heilpraktiker-software" },
             { slug: "nagelstudio", name: "Nagelstudios", url: "https://www.treatflow.io/nagelstudio-software" },
             { slug: "lash-studio", name: "Lash Studios", url: "https://www.treatflow.io/lash-studio-software" },
             { slug: "tattoo-studio", name: "Tattoo Studios", url: "https://www.treatflow.io/tattoo-studio-software" },

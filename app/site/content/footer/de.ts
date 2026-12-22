@@ -41,6 +41,7 @@ export const footerDe: FooterContent = {
             { href: { page: "laser-hair-removal-software" }, label: "Laser & IPL" },
             { href: { page: "permanent-makeup-software" }, label: "Permanent Makeup" },
             { href: { page: "aesthetic-clinic-software" }, label: "Ästhetische Medizin" },
+            { href: { page: "naturopath-software" }, label: "Heilpraktiker" },
             { href: { page: "nail-salon-software" }, label: "Nagelstudios" },
             { href: { page: "foot-care-software" }, label: "Fußpflege" },
             { href: { page: "lash-studio-software" }, label: "Lash Studios" },
