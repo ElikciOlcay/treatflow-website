@@ -19,6 +19,7 @@ export type HomeNeuStat = {
 export type IndustryKey =
   | "beauty"
   | "aesthetic"
+  | "naturopath"
   | "laser"
   | "nails"
   | "lashes"
@@ -120,7 +121,7 @@ export type HomeNeuContent = {
     alts: { calendar: string; phone: string };
   };
   stats: HomeNeuStat[];
-  industries: { title: string; subtitle: string; altPrefix: string; items: Record<IndustryKey, string> };
+  industries: { title: string; subtitle: string; altPrefix: string; items: Record<Exclude<IndustryKey, "naturopath">, string> & { /** nur DE */ naturopath?: string } };
   trust: { icon: TrustIcon; label: string; feature?: Feature }[];
   pillars: { title: string; subtitle: string; items: { title: string; text: string }[] };
   features: HomeNeuFeature[];

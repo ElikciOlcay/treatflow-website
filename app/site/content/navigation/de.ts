@@ -48,6 +48,7 @@ export const navigationDe: NavigationContent = {
     { href: { page: "laser-hair-removal-software" }, label: "Laser Haarentfernung", desc: "NiSV-konform dokumentieren", icon: "zap", color: "text-blue-600 bg-blue-100" },
     { href: { page: "permanent-makeup-software" }, label: "Permanent Makeup", desc: "PMU und Microblading", icon: "palette", color: "text-rose-600 bg-rose-100" },
     { href: { page: "aesthetic-clinic-software" }, label: "Ästhetische Medizin", desc: "Praxis- und Patientenverwaltung", icon: "stethoscope", color: "text-teal-600 bg-teal-100" },
+    { href: { page: "naturopath-software" }, label: "Heilpraktiker", desc: "Anamnese und Patientenakte", icon: "leaf", color: "text-green-600 bg-green-100" },
     { href: { page: "tattoo-studio-software" }, label: "Tattoo Studios", desc: "Einwilligungen und Buchungen", icon: "pen", color: "text-gray-600 bg-gray-200" },
     { href: { page: "nail-salon-software" }, label: "Nagelstudios", desc: "Termine und Kundenvorlieben", icon: "gem", color: "text-pink-600 bg-pink-100" },
     { href: { page: "foot-care-software" }, label: "Fußpflege", desc: "Kundenkartei und Befunde", icon: "footprints", color: "text-emerald-600 bg-emerald-100" },

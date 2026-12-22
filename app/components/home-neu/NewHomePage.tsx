@@ -44,6 +44,7 @@ const industries: { key: IndustryKey; img: string; page: Parameters<typeof resol
   { key: "beauty", img: "/images/branchen/hero-kosmetikstudio.jpg", page: { page: "beauty-salon-software" } },
   { key: "aesthetic", img: "/images/branchen/hero-aesthetik.jpg", page: { page: "aesthetic-clinic-software" } },
   { key: "laser", img: "/images/startseite/fotos/laser-raum.jpg", page: { page: "laser-hair-removal-software" } },
+  { key: "naturopath", img: "/images/branchen/hero-heilpraktiker.jpg", page: { page: "naturopath-software" } },
   { key: "nails", img: "/images/branchen/hero-nagelstudio.jpg", page: { page: "nail-salon-software" } },
   { key: "lashes", img: "/images/branchen/hero-lash.jpg", page: { page: "lash-studio-software" } },
   { key: "pmu", img: "/images/branchen/hero-pmu.jpg", page: { page: "permanent-makeup-software" } },
@@ -254,7 +255,8 @@ export default function NewHomePage({
   const addonHref = base.pricing.addon && featureAvailable("pos", market) ? resolveHref(market, base.pricing.addon.link.href) : null;
   const industryTiles = industries.flatMap((item) => {
     const href = resolveHref(market, item.page);
-    return href ? [{ ...item, href, label: content.industries.items[item.key] }] : [];
+    const label = content.industries.items[item.key];
+    return href && label ? [{ ...item, href, label }] : [];
   });
   const [t1, t2, t3] = content.hero.toasts;
 
@@ -350,9 +352,14 @@ export default function NewHomePage({
             <h2 className="text-4xl font-bold tracking-[-0.03em] text-gray-950 sm:text-5xl">{content.industries.title}</h2>
             <p className="mt-5 text-lg text-gray-600">{content.industries.subtitle}</p>
           </Reveal>
-          <div className="mt-14 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-3">
+          <div className="mt-14 grid grid-cols-2 gap-3 sm:gap-5 lg:grid-cols-12">
             {industryTiles.map((item, i) => (
-              <Reveal key={item.key} delay={(i % 3) * 90}>
+              <Reveal
+                key={item.key}
+                delay={(i % 3) * 90}
+                // 10 Kacheln (DE): letzte Reihe zu viert, damit keine allein steht
+                className={industryTiles.length % 3 === 1 && i >= industryTiles.length - 4 ? "lg:col-span-3" : "lg:col-span-4"}
+              >
                 <Link href={item.href} className="group relative block aspect-[4/3] overflow-hidden rounded-2xl bg-gray-100 sm:rounded-3xl">
                   <Image
                     src={item.img}
