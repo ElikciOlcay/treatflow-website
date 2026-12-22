@@ -40,7 +40,7 @@ export const featureCommonPl: FeatureCommonContent = {
     title: "Treatflow w pigułce",
     subtitle: "Najważniejsze fakty o Treatflow.",
     facts: [
-      { icon: "map-pin", value: "Made in Austria", label: "Bischofshofen, od 2023 roku", color: "bg-rose-100 text-rose-600" },
+      { icon: "map-pin", value: "Made in Austria", label: "Bischofshofen, oprogramowanie od 2024 roku", color: "bg-rose-100 text-rose-600" },
       { icon: "shield", value: "Zgodność z RODO", label: "Serwery w UE (Frankfurt), SSL, codzienne kopie zapasowe", color: "bg-emerald-100 text-emerald-600" },
       { icon: "euro", value: "Od 39 €/miesiąc", label: "Pakiet Basic, 35 €/miesiąc przy płatności rocznej", color: "bg-indigo-100 text-indigo-600" },
       { icon: "users", value: "Ponad 500 salonów", label: "przetestowało już Treatflow", color: "bg-amber-100 text-amber-600" },

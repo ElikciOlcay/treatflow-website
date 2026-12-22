@@ -40,7 +40,7 @@ export const featureCommonEn: FeatureCommonContent = {
     title: "Treatflow at a glance",
     subtitle: "The essentials in brief.",
     facts: [
-      { icon: "map-pin", value: "Made in Austria", label: "Bischofshofen, founded 2023", color: "bg-rose-100 text-rose-600" },
+      { icon: "map-pin", value: "Made in Austria", label: "Bischofshofen, software since 2024", color: "bg-rose-100 text-rose-600" },
       { icon: "shield", value: "GDPR-compliant", label: "EU servers (Frankfurt), SSL, daily backups", color: "bg-emerald-100 text-emerald-600" },
       { icon: "euro", value: "From €39/month", label: "Basic plan, €35/month billed yearly", color: "bg-indigo-100 text-indigo-600" },
       { icon: "users", value: "500+ salons & clinics", label: "Have already tried Treatflow", color: "bg-amber-100 text-amber-600" },

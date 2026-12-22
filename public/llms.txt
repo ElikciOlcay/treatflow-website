@@ -2,11 +2,11 @@
 
 > Treatflow ist die All-in-One-Software für Kosmetikstudios, Beauty-Salons, Ästhetik-Praxen und andere Studios, die Behandlungen durchführen (Laser, Nagel, Wimpern, Permanent Makeup, Tattoo, Fußpflege, Spa, Massage). Terminkalender, Online-Buchungen ohne Provision, digitale Kundenkartei, Anamnese- und Einwilligungsformulare, Behandlungs- und NiSV-Dokumentation, WhatsApp- und E-Mail-Erinnerungen, Kunden-Workflows, Treatflow Pay und eine TSE-/RKSV-konforme Kasse mit Gutscheinen – alles in einer App. Made in Austria, Daten auf EU-Servern in Frankfurt, DSGVO-konform. Basic 39 €/Monat, Booking 59 €/Monat (zzgl. MwSt.), 14 Tage kostenlos testen, keine Kreditkarte, keine Provision pro Buchung.
 
-Stand: 2026-12-14. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website (https://www.treatflow.io) für Deutschland, Österreich und die Schweiz (DACH). Kasse, Gutscheine, NiSV-Dokumentation, WhatsApp-Nachrichten, SumUp und Lexware/AbaNinja gibt es nur im DACH-Raum.
+Stand: 2026-12-22. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website (https://www.treatflow.io) für Deutschland, Österreich und die Schweiz (DACH). Kasse, Gutscheine, NiSV-Dokumentation, WhatsApp-Nachrichten, SumUp und Lexware/AbaNinja gibt es nur im DACH-Raum.
 
 ## Über Treatflow
 
-- Unternehmen: Treatflow GmbH von Olcay und Gökce Elikci, Bischofshofen (Land Salzburg), Österreich
+- Unternehmen: Treatflow, Einzelunternehmen, Inhaber Olcay Elikci, Bischofshofen (Land Salzburg), Österreich
 - Die Software gibt es seit 2024, entwickelt in Salzburg (Österreich)
 - Der Termin ist der Einstiegspunkt: Formulare, Behandlungsdokumentation und Beleg hängen am Termin
 - Erinnerungen per WhatsApp und E-Mail (keine SMS-Erinnerungen)
@@ -47,8 +47,8 @@ Stand: 2026-12-14. Sprache: Deutsch. Diese Datei beschreibt die deutsche Website
 - [Preise](https://www.treatflow.io/preise): Pläne im Detail vergleichen
 - Basic: 39 €/Monat oder 421 €/Jahr (35 €/Monat). Kundenverwaltung, Formulare mit digitaler Unterschrift, Dokumentation inkl. Sprachnotiz, Vorher-Nachher-Fotos, Team-Notizen und Aufgaben, Shop und Produkte, Statistiken, Mitarbeiter und Rollen, NiSV-Dokumentation, E-Mail-Support. Ohne Terminkalender.
 - Booking: 59 €/Monat oder 637 €/Jahr (53 €/Monat). Alles aus Basic plus Terminkalender mit Mitarbeiter- und Raumspalten, Online-Buchung ohne Provision, Warteliste, WhatsApp- und E-Mail-Erinnerungen, Kunden-Workflows, Rabattcodes, mehrsprachige Buchungsseite, Integrationen (Lexware, Google Kalender, Zapier, SumUp, KI-Assistenten), Priority E-Mail- und Chat-Support.
-- Kasse (Add-on zu Booking): 39 €/Monat (jährlich 35 €/Monat) zzgl. einmalig 149 € Einrichtung; TSE-/RKSV-konform, keine Transaktionsgebühren, keine Provision pro Verkauf.
-- Alle Preise in Euro, zzgl. MwSt. 14 Tage kostenlos testen, keine Kreditkarte, keine Setup-Gebühren, monatlich kündbar.
+- Kasse (Add-on zu Booking): 39 €/Monat (kein Jahresrabatt) zzgl. einmalig 149 € Einrichtung; TSE-/RKSV-konform, keine Transaktionsgebühren, keine Provision pro Verkauf.
+- Alle Preise in Euro, zzgl. MwSt. 14 Tage kostenlos testen, keine Kreditkarte, monatlich kündbar. Einrichtung durch Treatflow auf Wunsch: 299 € einmalig; Einrichtung der Kasse: 149 € einmalig.
 - Treatflow Pay (optional): 2,69 % pro Online-Zahlung.
 
 ## Testen und registrieren
@@ -139,7 +139,7 @@ Eine All-in-One-App für den Studioalltag: Termine, Kundenakte, digitale Formula
 Für Studios, die Behandlungen durchführen – von Kosmetik über Ästhetik und Laser bis Nagel, Wimpern, Permanent Makeup, Massage und Spa.
 
 **Was kostet Treatflow?**
-Basic 39 €/Monat (Kundenverwaltung, Formulare, Dokumentation), Booking 59 €/Monat (zusätzlich Terminkalender, Online-Buchungen, automatische Erinnerungen), jeweils zzgl. MwSt. Bei jährlicher Zahlung sparst du 10 %. Die Kasse ist optional als Add-on ab 39 €/Monat. Keine Provision, keine Setup-Gebühren.
+Basic 39 €/Monat (Kundenverwaltung, Formulare, Dokumentation), Booking 59 €/Monat (zusätzlich Terminkalender, Online-Buchungen, automatische Erinnerungen), jeweils zzgl. MwSt. Bei jährlicher Zahlung sparst du bei Basic und Booking 10 %. Die Kasse ist optional als Add-on für 39 €/Monat plus einmalig 149 € Einrichtung. Einrichtung durch Treatflow auf Wunsch 299 € einmalig. Keine Provision.
 
 **Seit wann gibt es Treatflow?**
 Die Software gibt es seit 2024. Sie wird in Salzburg (Österreich) entwickelt.
