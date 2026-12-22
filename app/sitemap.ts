@@ -298,10 +298,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
             '/treatflow-vs-pabau',
             '/treatflow-vs-beautinda',
             '/treatflow-vs-skinfly',
+            '/treatflow-vs-glamorph',
             '/treatflow-vs-salonkee',
         ].map((path) => ({
             url: `${baseUrl}${path}`,
-            lastModified: new Date('2026-12-14'),
+            lastModified: new Date(
+                ['/treatflow-vs-pabau', '/treatflow-vs-glamorph'].includes(path) ? '2026-12-22' : '2026-12-14',
+            ),
             changeFrequency: 'monthly' as const,
             priority: 0.8,
         })),

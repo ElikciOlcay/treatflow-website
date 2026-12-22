@@ -536,6 +536,40 @@ const skinfly: Competitor = {
   ],
 };
 
+/* ------------------------------------------------------------- Glamorph */
+const GL_HOME = "https://glamorph.com/de";
+const GL_PRICES = "https://glamorph.com/de/pricing";
+const GL_BLOG = "https://glamorph.com/de/blog/best-apps-for-estheticians";
+const GL_PRIVACY = "https://glamorph.com/privacy";
+
+const glamorph: Competitor = {
+  id: "glamorph",
+  name: "Glamorph",
+  website: "https://glamorph.com/de",
+  checkedAt: "2026-12-22",
+  table: {
+    zielgruppe: f("Selbstständige Beauty-Profis, Salons und Studios", GL_HOME),
+    termine: f("Terminplaner mit eigenem Kalender pro Fachkraft, eigene Online-Buchungsseite", GL_HOME),
+    doku: f("Kundenkartei mit Behandlungsverlauf, Farbrezepturen und Vorher-Nachher-Fotos; Beratungsbögen mit Unterschrift und PDF", GL_HOME),
+    kasse: f("Zahlungen über Stripe, SumUp oder Square; TSE (DE) und RKSV (AT) laut Website nicht erwähnt", GL_HOME),
+    erinnerungen: f("E-Mail, SMS und WhatsApp, wo verfügbar; SMS und WhatsApp können extra kosten", GL_PRICES),
+    integrationen: f("Stripe, SumUp und Square für Zahlungen", GL_HOME),
+    preis: f("11,99 € (1 Kalender), 19,99 € (2), 23,99 € (3), 36,99 € (ab 5) pro Monat im Web", GL_PRICES),
+    test: f("14 Tage im Monatstarif mit einem Kalender", GL_PRICES),
+  },
+  facts: {
+    herkunft: f("Griechenland (Thessaloniki)", GL_PRIVACY),
+    datenschutz: f("Hauptserver bei Hetzner in der EU, Dateien in Cloudflare R2, AVV verfügbar", GL_PRIVACY),
+    app: f("Apps für iPhone, iPad und Android, dazu Web-App", GL_HOME),
+  },
+  strengths: [
+    f("Sehr günstiger Einstieg", GL_PRICES),
+    f("Mobile Apps für iPhone, iPad und Android", GL_HOME),
+    f("Leistungspakete mit Restbehandlungen", GL_HOME),
+    f("Nennt für geteilte Kabinen selbst die Raumplanung von Treatflow", GL_BLOG),
+  ],
+};
+
 /* ------------------------------------------------------------- Pigmatia */
 const PG_STORE = "https://apps.apple.com/de/app/pigmatia/id6771304527";
 
@@ -660,6 +694,7 @@ export const COMPETITORS = {
   timely,
   pabau,
   skinfly,
+  glamorph,
   pigmatia,
   patientify,
   clinicminds,
