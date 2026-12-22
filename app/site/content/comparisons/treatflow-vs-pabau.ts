@@ -8,7 +8,7 @@ export const treatflowVsPabau = buildVsContent({
     "Treatflow oder Pabau? Klinik-Software mit Preisen nach Demo vs. Studio-Software mit offenen Preisen: Formulare, Chargen, Kasse DE/AT, NiSV, Multi-Standort – mit Quellen.",
   keywords: ["Treatflow vs Pabau", "Pabau Alternative", "Pabau Kosten", "Pabau Deutsch", "Pabau Erfahrungen"],
   published: "2026-12-14",
-  modified: "2026-12-14",
+  modified: "2026-12-22",
   intro:
     "Pabau ist eine sehr umfangreiche Klinik-Software, gegründet in Großbritannien, für Kliniken vom Einzelarzt bis zur Gruppe. Treatflow ist für Kosmetik-, Laser- und Ästhetikstudios in DACH gebaut. Ehrlich verglichen:",
   answer:
@@ -42,6 +42,8 @@ export const treatflowVsPabau = buildVsContent({
   faq: [
     { question: "Was kostet Pabau?", answer: "Pabau nennt auf der deutschen Preisseite keine Beträge; die Tarife richten sich nach der Nutzerzahl und gelten pro Standort. Den Preis gibt es nach einer Demo (Stand Dezember 2026)." },
     { question: "Was kostet Treatflow?", answer: `Basic ${formatEur(P.basic.monthly)}, Booking ${formatEur(P.booking.monthly)} pro Monat (jährlich ${formatEur(P.basic.yearlyPerMonth)} bzw. ${formatEur(P.booking.yearlyPerMonth)}), Kasse ${formatEur(P.pos.monthly)} plus ${formatEur(P.pos.setup)} Einrichtung, ${P.vatNote}.` },
+    { question: "Ist Treatflow nur eine Einstiegslösung?", answer: "Pabau beschreibt Treatflow im eigenen Vergleich so. Für Klinikgruppen mit vielen Standorten ist Pabau tatsächlich breiter aufgestellt. Für Studios und Praxen in DACH deckt Treatflow aber den ganzen Alltag ab: Kalender mit Räumen, Anamnese und Einwilligung mit Unterschrift, NiSV-Doku, nachträgliche Arzt-Unterschrift, Workflows und eine Kasse mit TSE und RKSV." },
+    { question: "Hat Pabau eine Kasse mit TSE oder RKSV?", answer: "Auf der Pabau-Website werden TSE (DE) und RKSV (AT) nicht erwähnt (Stand Dezember 2026). Treatflow hat beides als Add-on zum Booking-Plan." },
     { question: "Seit wann gibt es Treatflow?", answer: "Die Software gibt es seit 2024. Sie wird in Salzburg (Österreich) entwickelt." },
     { question: "Hat Treatflow eine Stripe-Anbindung?", answer: "Ja. Treatflow Pay läuft über Stripe und kassiert Anzahlungen oder den vollen Preis bei der Online-Buchung. Kartenzahlung vor Ort läuft über SumUp." },
     { question: "Werden Formulare in Treatflow automatisch Behandlungen zugeordnet?", answer: "Ja. Formulare werden Leistungen zugeordnet und nach der Buchung automatisch per WhatsApp oder E-Mail verschickt." },

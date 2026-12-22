@@ -61,6 +61,7 @@ const groups: { title: string; text: string; links: { href: string; label: strin
             { href: '/treatflow-vs-pabau', label: 'Treatflow vs. Pabau', note: 'Klinik-Software' },
             { href: '/treatflow-vs-beautinda', label: 'Treatflow vs. Beautinda', note: 'Marktplatz mit Free-Plan' },
             { href: '/treatflow-vs-skinfly', label: 'Treatflow vs. SkinFly', note: 'NiSV- und PMU-Doku' },
+            { href: '/treatflow-vs-glamorph', label: 'Treatflow vs. Glamorph', note: 'Günstige Beauty-App' },
             { href: '/treatflow-vs-timely', label: 'Treatflow vs. Timely', note: 'Internationale Salon-Software' },
         ],
     },

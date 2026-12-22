@@ -105,6 +105,7 @@ Alle Angaben zu anderen Anbietern stammen von deren offiziellen Websites (Quelle
 - [Treatflow vs. Pabau](https://www.treatflow.io/treatflow-vs-pabau): Klinik-Software vs. Studio-Software für DACH
 - [Treatflow vs. Beautinda](https://www.treatflow.io/treatflow-vs-beautinda): Marktplatz mit Free-Plan vs. Studio-Software
 - [Treatflow vs. SkinFly](https://www.treatflow.io/treatflow-vs-skinfly): NiSV-/PMU-Doku vs. Termine, Doku und Kasse in einem
+- [Treatflow vs. Glamorph](https://www.treatflow.io/treatflow-vs-glamorph): günstige Beauty-App vs. Studio-Software mit NiSV-Doku und Kasse (TSE/RKSV)
 - [Treatflow vs. Timely](https://www.treatflow.io/treatflow-vs-timely): englischsprachige Software mit Hosting in USA/Australien vs. deutschsprachig mit EU-Hosting
 - [Termin- und Kassensoftware Österreich (RKSV)](https://www.treatflow.io/registrierkasse-kosmetikstudio-oesterreich): Terminbuchung, Kundenkartei und RKSV-Registrierkasse in einem System; Vergleich mit ready2order, Salonkee, ETRON onRetail, Pocketbill, offisy
 - [Permanent-Make-up-Software](https://www.treatflow.io/permanent-makeup-software): Pigment-/Chargen-Doku, Foto-Freigabe, Nachstich; Vergleich mit Shore, Fresha, SkinFly, Pigmatia

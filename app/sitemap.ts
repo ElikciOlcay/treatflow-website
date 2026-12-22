@@ -298,6 +298,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
             '/treatflow-vs-pabau',
             '/treatflow-vs-beautinda',
             '/treatflow-vs-skinfly',
+            '/treatflow-vs-glamorph',
             '/treatflow-vs-salonkee',
         ].map((path) => ({
             url: `${baseUrl}${path}`,
