@@ -153,5 +153,6 @@ export const treatflowAlternative: ComparisonContent = {
     { href: "/meet-the-studio", label: "Meet the Studio" },
     { href: "/treatflow-vs-pabau", label: "Treatflow vs. Pabau" },
     { href: "/treatflow-vs-phorest", label: "Treatflow vs. Phorest" },
+    { href: "/treatflow-vs-glamorph", label: "Treatflow vs. Glamorph" },
   ],
 };

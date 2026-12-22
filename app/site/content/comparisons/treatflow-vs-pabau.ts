@@ -5,7 +5,7 @@ export const treatflowVsPabau = buildVsContent({
   id: "pabau",
   title: "Treatflow vs. Pabau 2026: Vergleich für Ästhetik",
   description:
-    "Treatflow oder Pabau? Klinik-Software mit Preisen nach Demo vs. Studio-Software mit offenen Preisen: Formulare, Chargen, Kasse DE/AT, NiSV, Multi-Standort – mit Quellen.",
+    "Treatflow oder Pabau? Klinik-Software vs. Studio-Software mit offenen Preisen: Formulare, NiSV-Doku, Kasse mit TSE und RKSV, Standorte – mit Quellen.",
   keywords: ["Treatflow vs Pabau", "Pabau Alternative", "Pabau Kosten", "Pabau Deutsch", "Pabau Erfahrungen"],
   published: "2026-12-14",
   modified: "2026-12-22",
