@@ -71,9 +71,9 @@ export function GET(request: Request) {
         },
         company: {
             name: "Treatflow",
-            legalName: "Treatflow GmbH",
-            founders: ["Olcay Elikci", "Gökce Elikci"],
-            foundedYear: 2023,
+            legalName: "Treatflow, Inhaber Olcay Elikci",
+            founders: ["Olcay Elikci"],
+            softwareAvailableSince: 2024,
             headquarters: {
                 city: "Bischofshofen",
                 country: "Austria",
@@ -150,7 +150,7 @@ export function GET(request: Request) {
                 {
                     name: "Kasse",
                     monthlyPrice: 39,
-                    annualPricePerMonth: 35,
+                    annualPricePerMonth: 39,
                     oneTimeSetupFee: 149,
                     requiresPlan: "Booking",
                     description:

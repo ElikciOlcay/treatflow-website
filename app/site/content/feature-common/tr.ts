@@ -40,7 +40,7 @@ export const featureCommonTr: FeatureCommonContent = {
     title: "Bir bakışta Treatflow",
     subtitle: "Treatflow hakkında en önemli bilgiler.",
     facts: [
-      { icon: "map-pin", value: "Avusturya'da geliştirildi", label: "Bischofshofen, 2023'te kuruldu", color: "bg-rose-100 text-rose-600" },
+      { icon: "map-pin", value: "Avusturya'da geliştirildi", label: "Bischofshofen, 2024'ten beri yazılım", color: "bg-rose-100 text-rose-600" },
       { icon: "shield", value: "KVKK ve GDPR uyumlu", label: "AB sunucuları (Frankfurt), SSL, günlük yedekleme", color: "bg-emerald-100 text-emerald-600" },
       { icon: "wallet", value: "Aylık ₺1.490'dan başlayan fiyatlar", label: "Basic paket, yıllık ödemede aylık ₺1.342", color: "bg-indigo-100 text-indigo-600" },
       { icon: "users", value: "500+ işletme", label: "Treatflow'u denedi", color: "bg-amber-100 text-amber-600" },

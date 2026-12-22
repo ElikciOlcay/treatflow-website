@@ -370,15 +370,15 @@ export const homeDe: HomeContent = {
       description:
         "TSE-konform (DE) und RKSV-konform (AT): direkt aus dem Termin kassieren, fiskalkonforme Belege, Gutscheine, Tagesabschluss und Steuerberater-Export.",
       monthlyPrice: cardPrice(P.pos.monthly),
-      // TODO(Preise): „€35“ jährlich widerspricht der Vorgabe „Kasse ohne Jahresrabatt“ – bewusst nicht geändert, bitte klären.
-      yearlyPrice: "€35",
+      // Kasse ohne Jahresrabatt: jährlich gleicher Monatspreis
+      yearlyPrice: cardPrice(P.pos.monthly),
       note: `zzgl. MwSt. · einmalig ${formatEur(P.pos.setup)} Einrichtung`,
       link: { href: { page: "point-of-sale" }, label: "Mehr zur Kasse" },
     },
     trial: {
       title: "14 Tage kostenlos testen",
       text: "Keine Kreditkarte erforderlich • Jederzeit kündbar",
-      points: ["Keine Setup-Gebühren", "Monatlich kündbar", "DSGVO-konform"],
+      points: ["Einrichtung auf Wunsch", "Monatlich kündbar", "DSGVO-konform"],
     },
   },
 

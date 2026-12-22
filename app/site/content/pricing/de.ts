@@ -92,7 +92,7 @@ export const pricingDe: PricingPageContent = {
     subtitle: "Transparente Festpreise statt versteckter Kosten und Provisionen.",
     stats: [
       { value: "0%", label: "Provision pro Buchung" },
-      { value: "0€", label: "Setup-Gebühren" },
+      { value: "299€", label: "Einrichtung auf Wunsch, einmalig" },
       { value: "14 Tage", label: "kostenlos testen" },
       { value: "Jederzeit", label: "kündbar" },
     ],
@@ -113,7 +113,7 @@ export const pricingDe: PricingPageContent = {
       {
         question: "Gibt es versteckte Kosten?",
         answer:
-          "Nein. Treatflow arbeitet mit transparenten Festpreisen ohne Provisionen, Setup-Gebühren oder versteckte Zusatzkosten. Was du siehst, ist was du zahlst.",
+          `Nein. Treatflow arbeitet mit transparenten Festpreisen ohne Provision pro Buchung. Einmalig kommen nur Leistungen dazu, die du selbst wählst: Einrichtung durch Treatflow auf Wunsch 299€, Einrichtung der Kasse ${setup}€. Nutzungsabhängig sind WhatsApp-Nachrichten und Online-Zahlungen über Treatflow Pay.`,
       },
       {
         question: "Kann ich jederzeit kündigen?",
@@ -133,8 +133,7 @@ export const pricingDe: PricingPageContent = {
       {
         question: "Was kostet das Kassensystem?",
         answer:
-          // TODO(Preise): „jährlich 35€/Monat“ widerspricht der Vorgabe „Kasse ohne Jahresrabatt“ – bewusst nicht geändert, bitte klären.
-          `Die Kasse ist ein Add-on zum Booking-Plan und kostet ${pos}€/Monat (zzgl. MwSt.), jährlich 35€/Monat. Einmalig kommen ${setup}€ Einrichtungsgebühr für die TSE-/RKSV-Provisionierung hinzu. Es gibt keine Transaktionsgebühren und keine Provision pro Verkauf.`,
+          `Die Kasse ist ein Add-on zum Booking-Plan und kostet ${pos}€/Monat (zzgl. MwSt.), auch bei jährlicher Zahlung. Einmalig kommen ${setup}€ Einrichtungsgebühr für die TSE-/RKSV-Provisionierung hinzu. Es gibt keine Transaktionsgebühren und keine Provision pro Verkauf.`,
         feature: "pos",
       },
       {
