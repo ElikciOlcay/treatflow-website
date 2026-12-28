@@ -12,7 +12,7 @@ export const homeNeuDe: HomeNeuContent = {
       "Termine, Online-Buchung, Kundenakte, Formulare, Dokumentation und Kasse. Alles in einer App, ohne Provision pro Buchung.",
     primaryCta: "14 Tage kostenlos testen",
     demoCta: "Demo buchen",
-    checks: "Ohne Kreditkarte · In 2 Minuten startklar · Kostenloser Datenumzug",
+    checks: "Ohne Kreditkarte · In 2 Minuten startklar · Kostenloser Datenumzug · Persönliche Einrichtung & Schulung",
     toasts: [
       { title: "Neue Online-Buchung", text: "Hydrafacial Signature · Do 10:45" },
       { title: "Erinnerung zugestellt", text: "per WhatsApp · Termin bestätigt" },
@@ -182,16 +182,18 @@ export const homeNeuDe: HomeNeuContent = {
 
 
   support: {
-    title: "Wir lassen dich nicht allein",
-    subtitle: "Vom ersten Tag an persönlich betreut.",
+    title: "Wir richten alles ein und schulen dich persönlich",
+    subtitle: "Du musst dich nicht allein durchklicken. Wir begleiten dich, bis alles läuft.",
     items: [
       { icon: "user", title: "Persönliche Einrichtung", text: "Wir richten Treatflow gemeinsam mit dir ein: Leistungen, Team, Öffnungszeiten." },
+      { icon: "presentation", title: "Persönliche Schulung", text: "In 45 bis 60 Minuten zeigen wir dir und deinem Team online alles, was ihr für den Start braucht." },
       { icon: "truck", title: "Kostenloser Datenumzug", text: "Deine Kunden aus dem alten System oder aus Excel übernehmen wir für dich." },
       { icon: "headphones", title: "Support auf Deutsch", text: "Per Chat und E-Mail, von Menschen, die Treatflow selbst bauen." },
       { icon: "graduation", title: "Hilfe & Academy", text: "Kurze Anleitungen und Videos direkt in der App, für dich und dein Team." },
       { icon: "lightbulb", title: "Deine Wünsche zählen", text: "Viele Funktionen sind entstanden, weil Studios sie sich gewünscht haben." },
       { icon: "shield", title: "Sicher & DSGVO-konform", text: "Verschlüsselte Daten auf EU-Servern, mit Rollen und Rechten für dein Team." },
     ],
+    note: "Einrichtung und Schulung sind Teil unseres Setup-Service.",
     demo: { title: "Persönliche Demo", text: "Wir gehen Treatflow gemeinsam mit deinen Abläufen durch.", cta: "Termin wählen" },
     contact: { title: "Kontakt", text: "Schreib uns deine Frage, wir melden uns persönlich bei dir.", cta: "Zum Kontakt" },
   },

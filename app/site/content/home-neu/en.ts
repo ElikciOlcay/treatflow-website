@@ -11,7 +11,7 @@ export const homeNeuEn: HomeNeuContent = {
       "Appointments, online booking, client records, forms and treatment documentation. All in one app, with no commission per booking.",
     primaryCta: "Start your 14-day free trial",
     demoCta: "Book a demo",
-    checks: "No credit card · Set up in 2 minutes · Cancel anytime",
+    checks: "No credit card · Set up in 2 minutes · Cancel anytime · Personal setup & training",
     toasts: [
       { title: "New online booking", text: "Hydrafacial Signature · Thu 10:45" },
       { title: "Reminder sent", text: "by email · Appointment confirmed" },
@@ -168,16 +168,18 @@ export const homeNeuEn: HomeNeuContent = {
   },
 
   support: {
-    title: "We won't leave you on your own",
-    subtitle: "Personal support from day one.",
+    title: "We set everything up and train you personally",
+    subtitle: "You don't have to figure it out on your own. We're by your side until everything is up and running.",
     items: [
       { icon: "user", title: "Personal onboarding", text: "We set up Treatflow with you: services, team, opening hours." },
+      { icon: "presentation", title: "Personal training", text: "In a 45 to 60 minute online session, we show you and your team everything you need to get started." },
       { icon: "truck", title: "Easy data import", text: "Bring over your clients from your old system or a spreadsheet." },
       { icon: "headphones", title: "Support by chat and email", text: "From people who build Treatflow themselves." },
       { icon: "graduation", title: "Help & Academy", text: "Short guides and videos right in the app, for you and your team." },
       { icon: "lightbulb", title: "Your wishes count", text: "Many features exist because salons asked for them." },
       { icon: "shield", title: "Secure & GDPR-compliant", text: "Encrypted data on EU servers, with roles and permissions for your team." },
     ],
+    note: "Setup and training are part of our setup service.",
     demo: { title: "Personal demo", text: "We walk through Treatflow together, based on how you work.", cta: "Pick a time" },
     contact: { title: "Contact", text: "Send us your question and we'll get back to you personally.", cta: "Get in touch" },
   },

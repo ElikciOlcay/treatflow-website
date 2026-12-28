@@ -29,7 +29,7 @@ export type IndustryKey =
   | "tattoo";
 
 export type TrustIcon = "shield" | "map" | "sparkles" | "receipt" | "badge";
-export type SupportIcon = "user" | "truck" | "headphones" | "graduation" | "lightbulb" | "shield";
+export type SupportIcon = "user" | "presentation" | "truck" | "headphones" | "graduation" | "lightbulb" | "shield";
 
 /** Bildpaar eines Funktionsabschnitts. Handy und Kasse gibt es nur mit deutscher Oberfläche. */
 export type HomeNeuVisual = "booking" | "records" | "pos" | "forms";
@@ -144,6 +144,8 @@ export type HomeNeuContent = {
     title: string;
     subtitle: string;
     items: { icon: SupportIcon; title: string; text: string; feature?: Feature }[];
+    /** Kleiner Hinweis unter den Karten (Setup-Service) */
+    note: string;
     demo: { title: string; text: string; cta: string };
     contact: { title: string; text: string; cta: string };
   };

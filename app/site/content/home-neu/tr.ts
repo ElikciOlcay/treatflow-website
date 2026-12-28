@@ -11,7 +11,7 @@ export const homeNeuTr: HomeNeuContent = {
       "Randevular, online randevu, müşteri kartları, formlar ve işlem kayıtları. Hepsi tek uygulamada, randevu başına komisyon olmadan.",
     primaryCta: "14 gün ücretsiz deneyin",
     demoCta: "Demo talep edin",
-    checks: "Kredi kartı gerekmez · 2 dakikada kurulum · Taahhüt yok",
+    checks: "Kredi kartı gerekmez · 2 dakikada kurulum · Taahhüt yok · Birebir kurulum ve eğitim",
     toasts: [
       { title: "Yeni online randevu", text: "Hydrafacial Signature · Per 10:45" },
       { title: "Hatırlatma gönderildi", text: "e-posta ile · randevu onaylandı" },
@@ -168,16 +168,18 @@ export const homeNeuTr: HomeNeuContent = {
   },
 
   support: {
-    title: "Sizi yalnız bırakmıyoruz",
-    subtitle: "İlk günden itibaren birebir destek.",
+    title: "Her şeyi kurar, sizi birebir eğitiriz",
+    subtitle: "Her şeyi tek başınıza çözmek zorunda değilsiniz. Her şey yoluna girene kadar yanınızdayız.",
     items: [
       { icon: "user", title: "Birebir kurulum", text: "Treatflow'u sizinle birlikte kurarız: hizmetler, ekip, çalışma saatleri." },
+      { icon: "presentation", title: "Birebir eğitim", text: "45-60 dakikalık online eğitimde size ve ekibinize başlangıç için gereken her şeyi gösteririz." },
       { icon: "truck", title: "Veri aktarımı", text: "Mevcut müşterilerinizi CSV dosyasıyla alan eşleştirme ve mükerrer kayıt tespitiyle aktarırsınız." },
       { icon: "headphones", title: "Sohbet ve e-posta desteği", text: "Treatflow'u bizzat geliştiren insanlardan." },
       { icon: "graduation", title: "Yardım ve Academy", text: "Kısa kılavuzlar ve videolar doğrudan uygulamada, sizin ve ekibiniz için." },
       { icon: "lightbulb", title: "Önerileriniz önemli", text: "Pek çok özellik, işletmeler istediği için doğdu." },
       { icon: "shield", title: "Güvenli ve GDPR uyumlu", text: "AB sunucularında şifreli veriler, ekibiniz için roller ve yetkiler." },
     ],
+    note: "Kurulum ve eğitim, kurulum hizmetimizin bir parçasıdır.",
     demo: { title: "Kişisel demo", text: "Treatflow'u sizin iş akışlarınız üzerinden birlikte inceleriz.", cta: "Randevu seçin" },
     contact: { title: "İletişim", text: "Sorunuzu yazın, size kişisel olarak dönelim.", cta: "İletişime geç" },
   },

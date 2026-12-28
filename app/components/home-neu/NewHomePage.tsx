@@ -12,6 +12,7 @@ import {
   Lightbulb,
   MapPin,
   MoveRight,
+  Presentation,
   Receipt,
   ShieldCheck,
   Sparkles,
@@ -63,6 +64,7 @@ const trustIcons: Record<TrustIcon, LucideIcon> = {
 
 const supportIcons: Record<SupportIcon, LucideIcon> = {
   user: UserRoundCheck,
+  presentation: Presentation,
   truck: Truck,
   headphones: Headphones,
   graduation: GraduationCap,
@@ -441,7 +443,56 @@ export default function NewHomePage({
         </div>
       </section>
 
-      {/* 5. Bewertungen & Film */}
+      {/* 5. Betreuung */}
+      <section className="bg-gray-50 py-20 lg:py-28">
+        <div className="mx-auto max-w-6xl px-4 sm:px-6">
+          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
+            <div>
+              <h2 className="max-w-2xl text-4xl font-bold tracking-[-0.03em] text-gray-950 sm:text-5xl">{content.support.title}</h2>
+              <p className="mt-4 max-w-2xl text-lg text-gray-600">{content.support.subtitle}</p>
+            </div>
+            <Reveal>
+              <Photo src="/images/startseite/fotos/betreuung.jpg" className="aspect-[16/10]" />
+            </Reveal>
+          </div>
+          {/* 7 Karten: Tablet 3 + 2 + 2, Desktop 3 + 4, damit keine allein steht */}
+          <div className="mt-14 grid gap-x-10 gap-y-10 md:grid-cols-6 lg:grid-cols-12">
+            {support.map(({ icon, title, text }, i) => {
+              const Icon = supportIcons[icon];
+              return (
+                <div key={title} className={i < 3 ? "md:col-span-2 lg:col-span-4" : "md:col-span-3"}>
+                  <Icon className="mb-4 h-6 w-6 text-indigo-600" />
+                  <h3 className="text-lg font-semibold text-gray-950">{title}</h3>
+                  <p className="mt-2 text-[15px] leading-relaxed text-gray-600">{text}</p>
+                </div>
+              );
+            })}
+          </div>
+          <p className="mt-10 text-sm text-gray-600">{content.support.note}</p>
+          <div className={`mt-14 grid gap-4 ${demoUrl && contactHref ? "md:grid-cols-2" : ""}`}>
+            {demoUrl && (
+              <a href={demoUrl} target="_blank" rel="noopener noreferrer" className="group rounded-3xl bg-white p-7 ring-1 ring-gray-200 transition-shadow hover:shadow-lg">
+                <h3 className="text-lg font-semibold text-gray-950">{content.support.demo.title}</h3>
+                <p className="mt-2 text-[15px] text-gray-600">{content.support.demo.text}</p>
+                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gray-950">
+                  {content.support.demo.cta} <MoveRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </a>
+            )}
+            {contactHref && (
+              <Link href={contactHref} className="group rounded-3xl bg-white p-7 ring-1 ring-gray-200 transition-shadow hover:shadow-lg">
+                <h3 className="text-lg font-semibold text-gray-950">{content.support.contact.title}</h3>
+                <p className="mt-2 text-[15px] text-gray-600">{content.support.contact.text}</p>
+                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gray-950">
+                  {content.support.contact.cta} <MoveRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                </span>
+              </Link>
+            )}
+          </div>
+        </div>
+      </section>
+
+      {/* 6. Bewertungen & Film */}
       <section className="py-20 lg:py-28">
         <div className="mx-auto max-w-6xl px-4 sm:px-6">
           <Reveal className="mb-12 max-w-2xl">
@@ -465,7 +516,7 @@ export default function NewHomePage({
         </div>
       </section>
 
-      {/* 5b. Kundenvideos „Meet the Studio“ als Slider (nur Deutsch, neueste Folge zuerst) */}
+      {/* 6b. Kundenvideos „Meet the Studio“ als Slider (nur Deutsch, neueste Folge zuerst) */}
       {isDe && content.customerStories && content.customerStories.items.length > 0 && (
         <section className="py-20 lg:py-28">
           <div className="mx-auto max-w-6xl px-4 sm:px-6">
@@ -481,53 +532,6 @@ export default function NewHomePage({
           </div>
         </section>
       )}
-
-      {/* 6. Betreuung */}
-      <section className="bg-gray-50 py-20 lg:py-28">
-        <div className="mx-auto max-w-6xl px-4 sm:px-6">
-          <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
-            <div>
-              <h2 className="max-w-2xl text-4xl font-bold tracking-[-0.03em] text-gray-950 sm:text-5xl">{content.support.title}</h2>
-              <p className="mt-4 max-w-2xl text-lg text-gray-600">{content.support.subtitle}</p>
-            </div>
-            <Reveal>
-              <Photo src="/images/startseite/fotos/betreuung.jpg" className="aspect-[16/10]" />
-            </Reveal>
-          </div>
-          <div className="mt-14 grid gap-x-10 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
-            {support.map(({ icon, title, text }) => {
-              const Icon = supportIcons[icon];
-              return (
-                <div key={title}>
-                  <Icon className="mb-4 h-6 w-6 text-indigo-600" />
-                  <h3 className="text-lg font-semibold text-gray-950">{title}</h3>
-                  <p className="mt-2 text-[15px] leading-relaxed text-gray-600">{text}</p>
-                </div>
-              );
-            })}
-          </div>
-          <div className={`mt-14 grid gap-4 ${demoUrl && contactHref ? "md:grid-cols-2" : ""}`}>
-            {demoUrl && (
-              <a href={demoUrl} target="_blank" rel="noopener noreferrer" className="group rounded-3xl bg-white p-7 ring-1 ring-gray-200 transition-shadow hover:shadow-lg">
-                <h3 className="text-lg font-semibold text-gray-950">{content.support.demo.title}</h3>
-                <p className="mt-2 text-[15px] text-gray-600">{content.support.demo.text}</p>
-                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gray-950">
-                  {content.support.demo.cta} <MoveRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                </span>
-              </a>
-            )}
-            {contactHref && (
-              <Link href={contactHref} className="group rounded-3xl bg-white p-7 ring-1 ring-gray-200 transition-shadow hover:shadow-lg">
-                <h3 className="text-lg font-semibold text-gray-950">{content.support.contact.title}</h3>
-                <p className="mt-2 text-[15px] text-gray-600">{content.support.contact.text}</p>
-                <span className="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-gray-950">
-                  {content.support.contact.cta} <MoveRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
-                </span>
-              </Link>
-            )}
-          </div>
-        </div>
-      </section>
 
       {/* 7. Preise & FAQ */}
       <PricingNeu labels={content.pricing} plans={base.pricing} addonHref={addonHref} registerUrl={registerUrl} market={market} />

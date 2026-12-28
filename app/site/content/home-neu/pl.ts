@@ -11,7 +11,7 @@ export const homeNeuPl: HomeNeuContent = {
       "Wizyty, rezerwacje online, kartoteka klientów, formularze i dokumentacja zabiegów. Wszystko w jednej aplikacji, bez prowizji od rezerwacji.",
     primaryCta: "Wypróbuj 14 dni za darmo",
     demoCta: "Umów prezentację",
-    checks: "Bez podawania karty · Start w 2 minuty · Rezygnacja w każdej chwili",
+    checks: "Bez podawania karty · Start w 2 minuty · Rezygnacja w każdej chwili · Osobista konfiguracja i szkolenie",
     toasts: [
       { title: "Nowa rezerwacja online", text: "Hydrafacial Signature · czw 10:45" },
       { title: "Przypomnienie wysłane", text: "e-mailem · wizyta potwierdzona" },
@@ -168,16 +168,18 @@ export const homeNeuPl: HomeNeuContent = {
   },
 
   support: {
-    title: "Nie zostawiamy Cię samego",
-    subtitle: "Osobista opieka od pierwszego dnia.",
+    title: "Wszystko skonfigurujemy i osobiście Cię przeszkolimy",
+    subtitle: "Nie musisz odkrywać wszystkiego na własną rękę. Jesteśmy z Tobą, aż wszystko zacznie działać.",
     items: [
       { icon: "user", title: "Osobista konfiguracja", text: "Konfigurujemy Treatflow razem z Tobą: usługi, zespół, godziny otwarcia." },
+      { icon: "presentation", title: "Osobiste szkolenie", text: "W 45–60 minut pokażemy online Tobie i Twojemu zespołowi wszystko, czego potrzebujecie na start." },
       { icon: "truck", title: "Import danych", text: "Dotychczasowych klientów importujesz z pliku CSV, z przypisywaniem pól i wykrywaniem duplikatów." },
       { icon: "headphones", title: "Wsparcie na czacie i e-mailem", text: "Od ludzi, którzy sami tworzą Treatflow." },
       { icon: "graduation", title: "Pomoc i Academy", text: "Krótkie instrukcje i filmy prosto w aplikacji, dla Ciebie i Twojego zespołu." },
       { icon: "lightbulb", title: "Twoje potrzeby się liczą", text: "Wiele funkcji powstało, bo salony o nie prosiły." },
       { icon: "shield", title: "Bezpieczeństwo i RODO", text: "Zaszyfrowane dane na serwerach w UE, z rolami i uprawnieniami dla Twojego zespołu." },
     ],
+    note: "Konfiguracja i szkolenie są częścią naszej usługi wdrożenia.",
     demo: { title: "Osobista prezentacja", text: "Przejdziemy razem przez Treatflow, na przykładzie Twoich procesów.", cta: "Wybierz termin" },
     contact: { title: "Kontakt", text: "Napisz do nas, a odezwiemy się osobiście.", cta: "Przejdź do kontaktu" },
   },

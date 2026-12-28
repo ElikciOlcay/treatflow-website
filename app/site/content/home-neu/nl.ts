@@ -11,7 +11,7 @@ export const homeNeuNl: HomeNeuContent = {
       "Afspraken, online boeken, klantenkaart, formulieren en behandelverslagen. Alles in één app, zonder commissie per boeking.",
     primaryCta: "Probeer 14 dagen gratis",
     demoCta: "Demo aanvragen",
-    checks: "Geen creditcard nodig · In 2 minuten aan de slag · Altijd opzegbaar",
+    checks: "Geen creditcard nodig · In 2 minuten aan de slag · Altijd opzegbaar · Persoonlijke inrichting & training",
     toasts: [
       { title: "Nieuwe online boeking", text: "Hydrafacial Signature · do 10:45" },
       { title: "Herinnering verstuurd", text: "per e-mail · Afspraak bevestigd" },
@@ -168,16 +168,18 @@ export const homeNeuNl: HomeNeuContent = {
   },
 
   support: {
-    title: "We laten je niet alleen",
-    subtitle: "Vanaf de eerste dag persoonlijk begeleid.",
+    title: "We richten alles in en geven je persoonlijk training",
+    subtitle: "Je hoeft het niet alleen uit te zoeken. We begeleiden je tot alles loopt.",
     items: [
       { icon: "user", title: "Persoonlijke inrichting", text: "We richten Treatflow samen met je in: behandelingen, team, openingstijden." },
+      { icon: "presentation", title: "Persoonlijke training", text: "In 45 tot 60 minuten laten we jou en je team online alles zien wat jullie nodig hebben om te starten." },
       { icon: "truck", title: "Klantgegevens eenvoudig importeren", text: "Neem je klanten mee uit je oude systeem of uit Excel." },
       { icon: "headphones", title: "Support via chat en e-mail", text: "Van mensen die Treatflow zelf bouwen." },
       { icon: "graduation", title: "Help & Academy", text: "Korte handleidingen en video's direct in de app, voor jou en je team." },
       { icon: "lightbulb", title: "Jouw wensen tellen", text: "Veel functies bestaan omdat salons erom vroegen." },
       { icon: "shield", title: "Veilig & AVG-conform", text: "Versleutelde gegevens op EU-servers, met rollen en rechten voor je team." },
     ],
+    note: "Inrichting en training zijn onderdeel van onze setup-service.",
     demo: { title: "Persoonlijke demo", text: "We lopen Treatflow samen door, afgestemd op jouw werkwijze.", cta: "Tijdstip kiezen" },
     contact: { title: "Contact", text: "Stuur ons je vraag, we reageren persoonlijk.", cta: "Naar contact" },
   },
