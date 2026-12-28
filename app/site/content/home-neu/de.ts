@@ -12,7 +12,7 @@ export const homeNeuDe: HomeNeuContent = {
       "Termine, Online-Buchung, Kundenakte, Formulare, Dokumentation und Kasse. Alles in einer App, ohne Provision pro Buchung.",
     primaryCta: "14 Tage kostenlos testen",
     demoCta: "Demo buchen",
-    checks: "Ohne Kreditkarte · In 2 Minuten startklar · Kostenloser Datenumzug",
+    checks: "Ohne Kreditkarte · In 2 Minuten startklar · Datenumzug möglich",
     toasts: [
       { title: "Neue Online-Buchung", text: "Hydrafacial Signature · Do 10:45" },
       { title: "Erinnerung zugestellt", text: "per WhatsApp · Termin bestätigt" },
@@ -186,7 +186,7 @@ export const homeNeuDe: HomeNeuContent = {
     subtitle: "Vom ersten Tag an persönlich betreut.",
     items: [
       { icon: "user", title: "Persönliche Einrichtung", text: "Wir richten Treatflow gemeinsam mit dir ein: Leistungen, Team, Öffnungszeiten." },
-      { icon: "truck", title: "Kostenloser Datenumzug", text: "Deine Kunden aus dem alten System oder aus Excel übernehmen wir für dich." },
+      { icon: "truck", title: "Datenumzug möglich", text: "Deine Kunden aus dem alten System oder aus Excel übernehmen wir auf Wunsch für dich." },
       { icon: "headphones", title: "Support auf Deutsch", text: "Per Chat und E-Mail, von Menschen, die Treatflow selbst bauen." },
       { icon: "graduation", title: "Hilfe & Academy", text: "Kurze Anleitungen und Videos direkt in der App, für dich und dein Team." },
       { icon: "lightbulb", title: "Deine Wünsche zählen", text: "Viele Funktionen sind entstanden, weil Studios sie sich gewünscht haben." },
@@ -280,7 +280,7 @@ export const homeNeuDe: HomeNeuContent = {
           { label: "Lexware, Google Kalender, Zapier, KI-Assistenten", basic: false, booking: true },
           { label: "E-Mail-Support", basic: true, booking: true },
           { label: "Priority-Support per Chat", basic: false, booking: true },
-          { label: "Kostenloser Datenumzug", both: "Inklusive" },
+          { label: "Datenumzug aus deinem alten System", both: "Auf Anfrage" },
         ],
       },
     ],
