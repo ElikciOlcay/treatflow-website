@@ -11,7 +11,7 @@ export const homeNeuIt: HomeNeuContent = {
       "Appuntamenti, prenotazioni online, schede clienti, moduli e documentazione dei trattamenti. Tutto in un'unica app, senza commissioni sulle prenotazioni.",
     primaryCta: "Prova gratis per 14 giorni",
     demoCta: "Prenota una demo",
-    checks: "Senza carta di credito · Attivo in 2 minuti · Disdici quando vuoi",
+    checks: "Senza carta di credito · Attivo in 2 minuti · Disdici quando vuoi · Configurazione e formazione personale",
     toasts: [
       { title: "Nuova prenotazione online", text: "Hydrafacial Signature · gio 10:45" },
       { title: "Promemoria inviato", text: "via email · appuntamento confermato" },
@@ -168,16 +168,18 @@ export const homeNeuIt: HomeNeuContent = {
   },
 
   support: {
-    title: "Non ti lasciamo da solo",
-    subtitle: "Seguito di persona fin dal primo giorno.",
+    title: "Configuriamo tutto e ti formiamo personalmente",
+    subtitle: "Non devi scoprire tutto da solo. Ti accompagniamo finché tutto funziona.",
     items: [
       { icon: "user", title: "Configurazione personale", text: "Configuriamo Treatflow insieme a te: servizi, team, orari di apertura." },
+      { icon: "presentation", title: "Formazione personale", text: "In 45-60 minuti mostriamo online a te e al tuo team tutto ciò che vi serve per iniziare." },
       { icon: "truck", title: "Importazione dei dati", text: "Importi i tuoi clienti dal vecchio sistema o da un file CSV, con abbinamento dei campi e riconoscimento dei doppioni." },
       { icon: "headphones", title: "Supporto via chat e email", text: "Da persone che sviluppano Treatflow in prima persona." },
       { icon: "graduation", title: "Guida e Academy", text: "Brevi istruzioni e video direttamente nell'app, per te e il tuo team." },
       { icon: "lightbulb", title: "Le tue richieste contano", text: "Molte funzioni sono nate perché i centri le hanno chieste." },
       { icon: "shield", title: "Sicuro e conforme al GDPR", text: "Dati crittografati su server UE, con ruoli e permessi per il tuo team." },
     ],
+    note: "Configurazione e formazione fanno parte del nostro servizio di setup (299 € una tantum, IVA esclusa).",
     demo: { title: "Demo personale", text: "Guardiamo Treatflow insieme, partendo dai tuoi processi.", cta: "Scegli un appuntamento" },
     contact: { title: "Contatti", text: "Scrivici la tua domanda, ti risponderemo di persona.", cta: "Vai ai contatti" },
   },

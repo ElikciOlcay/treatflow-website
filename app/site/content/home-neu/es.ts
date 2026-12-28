@@ -11,7 +11,7 @@ export const homeNeuEs: HomeNeuContent = {
       "Citas, reservas online, fichas de cliente, formularios y documentación de tratamientos. Todo en una sola app, sin comisión por reserva.",
     primaryCta: "Prueba gratis 14 días",
     demoCta: "Reserva una demo",
-    checks: "Sin tarjeta de crédito · En marcha en 2 minutos · Sin permanencia",
+    checks: "Sin tarjeta de crédito · En marcha en 2 minutos · Sin permanencia · Configuración y formación personal",
     toasts: [
       { title: "Nueva reserva online", text: "Hydrafacial Signature · jue 10:45" },
       { title: "Recordatorio enviado", text: "por email · Cita confirmada" },
@@ -168,16 +168,18 @@ export const homeNeuEs: HomeNeuContent = {
   },
 
   support: {
-    title: "No te dejamos solo",
-    subtitle: "Acompañamiento personal desde el primer día.",
+    title: "Lo configuramos todo y te formamos personalmente",
+    subtitle: "No tienes que descubrirlo todo por tu cuenta. Te acompañamos hasta que todo funcione.",
     items: [
       { icon: "user", title: "Configuración personal", text: "Configuramos Treatflow contigo: servicios, equipo, horarios." },
+      { icon: "presentation", title: "Formación personal", text: "En una sesión online de 45 a 60 minutos os enseñamos a ti y a tu equipo todo lo que necesitáis para empezar." },
       { icon: "truck", title: "Importación de datos sencilla", text: "Trae a tus clientes desde tu sistema anterior o desde Excel." },
       { icon: "headphones", title: "Soporte por chat y email", text: "Atendido por las personas que desarrollan Treatflow." },
       { icon: "graduation", title: "Ayuda y Academy", text: "Guías breves y vídeos dentro de la app, para ti y tu equipo." },
       { icon: "lightbulb", title: "Tus deseos cuentan", text: "Muchas funciones existen porque los centros las pidieron." },
       { icon: "shield", title: "Seguro y conforme al RGPD", text: "Datos cifrados en servidores de la UE, con roles y permisos para tu equipo." },
     ],
+    note: "La configuración y la formación forman parte de nuestro servicio de puesta en marcha (pago único de 299 € sin IVA).",
     demo: { title: "Demo personal", text: "Repasamos Treatflow juntos, según tu forma de trabajar.", cta: "Elegir hora" },
     contact: { title: "Contacto", text: "Escríbenos tu pregunta y te respondemos personalmente.", cta: "Ir a contacto" },
   },

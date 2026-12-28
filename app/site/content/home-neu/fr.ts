@@ -11,7 +11,7 @@ export const homeNeuFr: HomeNeuContent = {
       "Rendez-vous, prise de rendez-vous en ligne, fiches clients, formulaires et suivi des soins. Tout dans une seule application, sans commission par réservation.",
     primaryCta: "Essayer 14 jours gratuitement",
     demoCta: "Réserver une démo",
-    checks: "Sans carte bancaire · Prêt en 2 minutes · Sans engagement",
+    checks: "Sans carte bancaire · Prêt en 2 minutes · Sans engagement · Mise en place et formation personnalisées",
     toasts: [
       { title: "Nouvelle réservation en ligne", text: "Hydrafacial Signature · jeu 10:45" },
       { title: "Rappel envoyé", text: "par e-mail · Rendez-vous confirmé" },
@@ -168,16 +168,18 @@ export const homeNeuFr: HomeNeuContent = {
   },
 
   support: {
-    title: "Vous n'êtes pas seul",
-    subtitle: "Un accompagnement personnel dès le premier jour.",
+    title: "Nous configurons tout et vous formons personnellement",
+    subtitle: "Vous n'avez pas à tout découvrir par vous-même. Nous vous accompagnons jusqu'à ce que tout fonctionne.",
     items: [
       { icon: "user", title: "Mise en place personnalisée", text: "Nous configurons Treatflow avec vous : prestations, équipe, horaires." },
+      { icon: "presentation", title: "Formation personnalisée", text: "En 45 à 60 minutes, nous vous montrons en ligne, à vous et à votre équipe, tout ce qu'il faut pour bien démarrer." },
       { icon: "truck", title: "Import simple de vos données", text: "Reprenez vos clients depuis votre ancien système ou depuis Excel." },
       { icon: "headphones", title: "Support par chat et e-mail", text: "Assuré par des personnes qui développent Treatflow elles-mêmes." },
       { icon: "graduation", title: "Aide & Academy", text: "Guides courts et vidéos directement dans l'app, pour vous et votre équipe." },
       { icon: "lightbulb", title: "Vos souhaits comptent", text: "De nombreuses fonctions existent parce que des instituts les ont demandées." },
       { icon: "shield", title: "Sûr & conforme au RGPD", text: "Données chiffrées sur des serveurs de l'UE, avec rôles et droits pour votre équipe." },
     ],
+    note: "La mise en place et la formation font partie de notre service d'installation (299 € HT, paiement unique).",
     demo: { title: "Démo personnelle", text: "Nous parcourons Treatflow ensemble, selon votre façon de travailler.", cta: "Choisir un créneau" },
     contact: { title: "Contact", text: "Posez-nous votre question, nous vous répondons personnellement.", cta: "Nous contacter" },
   },
