@@ -5,6 +5,7 @@ import StickyMobileCTA from "./StickyMobileCTA";
 import AiSearchTrafficCapture from "./AiSearchTrafficCapture";
 import AdsAttributionCapture from "./AdsAttributionCapture";
 import LeadRevisitPing from "./LeadRevisitPing";
+import ConversionClickTracker from "./ConversionClickTracker";
 import { GTM_CONTAINER_ID } from "@/lib/cookiebot";
 import "../globals.css";
 
@@ -121,6 +122,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         <StickyMobileCTA />
         {/* Vercel Web Analytics: cookielos, zählt Seitenaufrufe je Pfad und Quelle. */}
         <Analytics />
+        <ConversionClickTracker />
       </body>
     </html>
   );

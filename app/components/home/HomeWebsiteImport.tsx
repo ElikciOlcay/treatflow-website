@@ -6,6 +6,7 @@ import { APP_REGISTER_BY_MARKET } from "@/app/i18n/market-access";
 import type { HomeWebsiteImportContent } from "@/app/site/content/home/types";
 import type { SiteMarket } from "@/app/site/content/shared";
 import { hasCookiebotMarketingConsent, onCookiebotVisibilityChange } from "@/lib/cookiebot";
+import { trackConversion } from "@/lib/analytics/conversions";
 
 const STEP_ICONS = [Globe, Sparkles, ListChecks];
 
@@ -46,6 +47,9 @@ function fill(text: string, count: number) {
 function track(name: string, market: SiteMarket, extra: Record<string, unknown> = {}) {
   if (typeof window !== "undefined" && typeof window.gtag !== "undefined") {
     window.gtag("event", name, { event_category: "home", event_label: market, ...extra });
+  }
+  if (name === "website_scan_start" || name === "website_scan_done") {
+    trackConversion(name, { market });
   }
 }
 

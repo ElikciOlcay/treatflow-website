@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { ArrowRight, CheckCircle } from 'lucide-react';
+import { trackConversion } from '@/lib/analytics/conversions';
 
 export default function DemoAnfrageForm() {
     const [status, setStatus] = useState<'idle' | 'loading' | 'success' | 'error'>('idle');
@@ -38,6 +39,7 @@ export default function DemoAnfrageForm() {
             }
 
             setStatus('success');
+            trackConversion('demo_request', { source: 'Landing: Heilmasseur Software Österreich' });
             form.reset();
             const { trackGenerateLead } = await import('@/lib/analytics/googleAds');
             trackGenerateLead({

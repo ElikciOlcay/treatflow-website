@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from 'react';
 import { ArrowRight, CheckCircle, Download, Loader2, Lock } from 'lucide-react';
 import Link from 'next/link';
+import { trackConversion } from '@/lib/analytics/conversions';
 import { normalizePhone, PHONE_COUNTRIES, type PhoneCountryCode } from '@/lib/phone';
 
 interface LeadDownloadFormProps {
@@ -73,6 +74,7 @@ export default function LeadDownloadForm({
             }
 
             setStatus('success');
+            trackConversion('lead_magnet_download', { source: leadSource });
 
             const link = document.createElement('a');
             link.href = downloadUrl;

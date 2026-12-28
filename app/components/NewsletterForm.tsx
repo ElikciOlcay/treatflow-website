@@ -3,6 +3,7 @@
 import { useState, type FormEvent } from 'react';
 import { ArrowRight, CheckCircle, Loader2 } from 'lucide-react';
 import Link from 'next/link';
+import { trackConversion } from '@/lib/analytics/conversions';
 
 export default function NewsletterForm() {
     const [email, setEmail] = useState('');
@@ -37,6 +38,7 @@ export default function NewsletterForm() {
             }
 
             setStatus('success');
+            trackConversion('newsletter_signup');
             setEmail('');
             setConsent(false);
         } catch {
