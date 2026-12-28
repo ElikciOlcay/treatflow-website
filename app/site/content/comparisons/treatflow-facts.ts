@@ -39,7 +39,7 @@ export const TREATFLOW_STRENGTHS: string[] = [
   "NiSV-Vorlagen, Laserparameter je Sitzung und Änderungsprotokoll für Laser-/IPL-Studios",
   "Kasse für Deutschland (TSE) und Österreich (RKSV über fiskaly) im selben System",
   "Feste Monatspreise, keine Provision pro Buchung, kein Marktplatz",
-  "Persönlicher Support auf Deutsch inkl. Datenübernahme aus der bisherigen Software",
+  "Persönlicher Support auf Deutsch, Datenübernahme aus der bisherigen Software möglich",
 ];
 
 /** Ehrliche Grenzen – auf allen Seiten gleich formuliert. */
@@ -97,7 +97,7 @@ export const TREATFLOW_AREAS = {
     "Treatflow: DSGVO-konform, Daten auf EU-Servern in Frankfurt, Auftragsverarbeitungsvertrag (AVV) nach Art. 28 DSGVO. Entwickelt in Österreich (Salzburg).",
   ] as RichText[],
   support: [
-    "Treatflow: Persönlicher Support auf Deutsch, Gründer Olcay Elikci ist direkter Ansprechpartner. Zur Einrichtung gehören Datenübernahme aus der bisherigen Software und eine Schulung.",
+    "Treatflow: Persönlicher Support auf Deutsch, Gründer Olcay Elikci ist direkter Ansprechpartner. Eine Datenübernahme aus der bisherigen Software ist möglich, dazu gibt es eine Schulung.",
   ] as RichText[],
   preise: [
     [

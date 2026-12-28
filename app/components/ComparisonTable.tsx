@@ -40,9 +40,9 @@ const rowsDe = [
     otherOk: false,
   },
   {
-    feature: 'Kostenloser Datenumzug',
-    treatflow: 'Ja, mit persönlicher Hilfe',
-    other: 'Selten oder kostenpflichtig',
+    feature: 'Datenumzug',
+    treatflow: 'Möglich, mit persönlicher Hilfe',
+    other: 'Je nach Anbieter',
     treatflowOk: true,
     otherOk: false,
   },
@@ -89,9 +89,9 @@ const rowsEn = [
     other: 'Extra fees are common',
   },
   {
-    feature: 'Free data migration',
-    treatflow: 'Yes, we migrate your data',
-    other: 'Rare or paid',
+    feature: 'Data migration',
+    treatflow: 'Available, with personal help',
+    other: 'Depends on the provider',
   },
   {
     feature: 'Treatment documentation',

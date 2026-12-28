@@ -790,7 +790,7 @@ const copies: Record<PricingLocale, PricingIntlCopy> = {
     },
     trialBox: {
       title: "14 päivän ilmainen kokeilu",
-      text: "Ei luottokorttia • Peru milloin tahansa • Ilmainen datasiirto",
+      text: "Ei luottokorttia • Peru milloin tahansa • Datasiirto mahdollinen",
       points: ["Ei käyttöönottomaksuja", "Kuukausittainen irtisanominen", "GDPR-mukainen"],
     },
     comparison: {
