@@ -179,7 +179,7 @@ export const homeNeuNl: HomeNeuContent = {
       { icon: "lightbulb", title: "Jouw wensen tellen", text: "Veel functies bestaan omdat salons erom vroegen." },
       { icon: "shield", title: "Veilig & AVG-conform", text: "Versleutelde gegevens op EU-servers, met rollen en rechten voor je team." },
     ],
-    note: "Inrichting en training zijn onderdeel van onze setup-service (eenmalig € 299 excl. btw).",
+    note: "Inrichting en training zijn onderdeel van onze setup-service.",
     demo: { title: "Persoonlijke demo", text: "We lopen Treatflow samen door, afgestemd op jouw werkwijze.", cta: "Tijdstip kiezen" },
     contact: { title: "Contact", text: "Stuur ons je vraag, we reageren persoonlijk.", cta: "Naar contact" },
   },

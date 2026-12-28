@@ -179,7 +179,7 @@ export const homeNeuIt: HomeNeuContent = {
       { icon: "lightbulb", title: "Le tue richieste contano", text: "Molte funzioni sono nate perché i centri le hanno chieste." },
       { icon: "shield", title: "Sicuro e conforme al GDPR", text: "Dati crittografati su server UE, con ruoli e permessi per il tuo team." },
     ],
-    note: "Configurazione e formazione fanno parte del nostro servizio di setup (299 € una tantum, IVA esclusa).",
+    note: "Configurazione e formazione fanno parte del nostro servizio di setup.",
     demo: { title: "Demo personale", text: "Guardiamo Treatflow insieme, partendo dai tuoi processi.", cta: "Scegli un appuntamento" },
     contact: { title: "Contatti", text: "Scrivici la tua domanda, ti risponderemo di persona.", cta: "Vai ai contatti" },
   },

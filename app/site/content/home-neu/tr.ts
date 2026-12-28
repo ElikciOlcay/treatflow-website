@@ -179,7 +179,7 @@ export const homeNeuTr: HomeNeuContent = {
       { icon: "lightbulb", title: "Önerileriniz önemli", text: "Pek çok özellik, işletmeler istediği için doğdu." },
       { icon: "shield", title: "Güvenli ve GDPR uyumlu", text: "AB sunucularında şifreli veriler, ekibiniz için roller ve yetkiler." },
     ],
-    note: "Kurulum ve eğitim, kurulum hizmetimizin bir parçasıdır (tek seferlik 299 €, KDV hariç).",
+    note: "Kurulum ve eğitim, kurulum hizmetimizin bir parçasıdır.",
     demo: { title: "Kişisel demo", text: "Treatflow'u sizin iş akışlarınız üzerinden birlikte inceleriz.", cta: "Randevu seçin" },
     contact: { title: "İletişim", text: "Sorunuzu yazın, size kişisel olarak dönelim.", cta: "İletişime geç" },
   },

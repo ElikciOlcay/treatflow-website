@@ -179,7 +179,7 @@ export const homeNeuEn: HomeNeuContent = {
       { icon: "lightbulb", title: "Your wishes count", text: "Many features exist because salons asked for them." },
       { icon: "shield", title: "Secure & GDPR-compliant", text: "Encrypted data on EU servers, with roles and permissions for your team." },
     ],
-    note: "Setup and training are part of our setup service (one-off €299 excl. VAT).",
+    note: "Setup and training are part of our setup service.",
     demo: { title: "Personal demo", text: "We walk through Treatflow together, based on how you work.", cta: "Pick a time" },
     contact: { title: "Contact", text: "Send us your question and we'll get back to you personally.", cta: "Get in touch" },
   },

@@ -193,7 +193,7 @@ export const homeNeuDe: HomeNeuContent = {
       { icon: "lightbulb", title: "Deine Wünsche zählen", text: "Viele Funktionen sind entstanden, weil Studios sie sich gewünscht haben." },
       { icon: "shield", title: "Sicher & DSGVO-konform", text: "Verschlüsselte Daten auf EU-Servern, mit Rollen und Rechten für dein Team." },
     ],
-    note: "Einrichtung und Schulung sind Teil unseres Setup-Service (einmalig 299 € netto).",
+    note: "Einrichtung und Schulung sind Teil unseres Setup-Service.",
     demo: { title: "Persönliche Demo", text: "Wir gehen Treatflow gemeinsam mit deinen Abläufen durch.", cta: "Termin wählen" },
     contact: { title: "Kontakt", text: "Schreib uns deine Frage, wir melden uns persönlich bei dir.", cta: "Zum Kontakt" },
   },

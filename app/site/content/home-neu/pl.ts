@@ -179,7 +179,7 @@ export const homeNeuPl: HomeNeuContent = {
       { icon: "lightbulb", title: "Twoje potrzeby się liczą", text: "Wiele funkcji powstało, bo salony o nie prosiły." },
       { icon: "shield", title: "Bezpieczeństwo i RODO", text: "Zaszyfrowane dane na serwerach w UE, z rolami i uprawnieniami dla Twojego zespołu." },
     ],
-    note: "Konfiguracja i szkolenie są częścią naszej usługi wdrożenia (jednorazowo 299 € netto).",
+    note: "Konfiguracja i szkolenie są częścią naszej usługi wdrożenia.",
     demo: { title: "Osobista prezentacja", text: "Przejdziemy razem przez Treatflow, na przykładzie Twoich procesów.", cta: "Wybierz termin" },
     contact: { title: "Kontakt", text: "Napisz do nas, a odezwiemy się osobiście.", cta: "Przejdź do kontaktu" },
   },

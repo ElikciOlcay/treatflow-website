@@ -179,7 +179,7 @@ export const homeNeuFr: HomeNeuContent = {
       { icon: "lightbulb", title: "Vos souhaits comptent", text: "De nombreuses fonctions existent parce que des instituts les ont demandées." },
       { icon: "shield", title: "Sûr & conforme au RGPD", text: "Données chiffrées sur des serveurs de l'UE, avec rôles et droits pour votre équipe." },
     ],
-    note: "La mise en place et la formation font partie de notre service d'installation (299 € HT, paiement unique).",
+    note: "La mise en place et la formation font partie de notre service d'installation.",
     demo: { title: "Démo personnelle", text: "Nous parcourons Treatflow ensemble, selon votre façon de travailler.", cta: "Choisir un créneau" },
     contact: { title: "Contact", text: "Posez-nous votre question, nous vous répondons personnellement.", cta: "Nous contacter" },
   },

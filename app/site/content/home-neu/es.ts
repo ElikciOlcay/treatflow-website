@@ -179,7 +179,7 @@ export const homeNeuEs: HomeNeuContent = {
       { icon: "lightbulb", title: "Tus deseos cuentan", text: "Muchas funciones existen porque los centros las pidieron." },
       { icon: "shield", title: "Seguro y conforme al RGPD", text: "Datos cifrados en servidores de la UE, con roles y permisos para tu equipo." },
     ],
-    note: "La configuración y la formación forman parte de nuestro servicio de puesta en marcha (pago único de 299 € sin IVA).",
+    note: "La configuración y la formación forman parte de nuestro servicio de puesta en marcha.",
     demo: { title: "Demo personal", text: "Repasamos Treatflow juntos, según tu forma de trabajar.", cta: "Elegir hora" },
     contact: { title: "Contacto", text: "Escríbenos tu pregunta y te respondemos personalmente.", cta: "Ir a contacto" },
   },
