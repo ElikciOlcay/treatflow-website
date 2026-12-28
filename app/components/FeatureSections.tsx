@@ -1,4 +1,4 @@
-import { type LucideIcon, ArrowRight, CheckCircle } from 'lucide-react';
+import { type LucideIcon, ArrowRight, Check } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
@@ -31,9 +31,9 @@ export function FeatureSectionHeader({
     return (
         <div className={`mb-12 lg:mb-16 ${align === 'center' ? 'text-center max-w-2xl mx-auto' : 'max-w-2xl'}`}>
             {eyebrow && (
-                <p className="text-sm font-semibold uppercase tracking-wide text-indigo-600 mb-3">{eyebrow}</p>
+                <p className="text-sm font-semibold text-gray-500 mb-3">{eyebrow}</p>
             )}
-            <h2 className="text-3xl lg:text-4xl font-bold tracking-tight text-gray-900 hyphens-none" lang={htmlLangTags[market]}>
+            <h2 className="text-4xl lg:text-5xl font-bold tracking-[-0.03em] text-gray-950 hyphens-none" lang={htmlLangTags[market]}>
                 {title}
             </h2>
             {description && (
@@ -68,13 +68,9 @@ export function FeatureUnderstand({
                     {items.map((item) => (
                         <div
                             key={item.title}
-                            className="tf-reveal group relative overflow-hidden rounded-3xl border border-gray-200/80 bg-white p-7 text-center transition-all duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-[0_24px_60px_-36px_rgba(79,70,229,0.55)] md:text-left"
+                            className="tf-reveal group relative overflow-hidden rounded-3xl bg-gray-50 p-8 text-center transition-colors duration-300 hover:bg-indigo-50/60 md:text-left"
                         >
-                            <div
-                                className="pointer-events-none absolute -right-12 -top-12 h-36 w-36 rounded-full bg-gradient-to-br from-indigo-200/60 via-sky-100/50 to-transparent opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
-                                aria-hidden="true"
-                            />
-                            <div className={`relative mx-auto md:mx-0 mb-5 flex h-12 w-12 items-center justify-center rounded-2xl ${t.pillBg} ${t.accent} transition-transform duration-300 group-hover:-rotate-6 group-hover:scale-110`}>
+                            <div className={`relative mx-auto md:mx-0 mb-6 flex h-12 w-12 items-center justify-center rounded-2xl bg-white ${t.accent} shadow-sm ring-1 ring-gray-900/5`}>
                                 <item.icon className="h-6 w-6" />
                             </div>
                             <h3 className="relative text-xl font-semibold text-gray-900 mb-2">{item.title}</h3>
@@ -105,22 +101,22 @@ export function FeatureHowItWorks({
     title ??= getFeatureCommon(market).sections.howItWorks;
 
     return (
-        <section className={`${SECTION} bg-gray-50`}>
+        <section className={`${SECTION} bg-indigo-50/70`}>
             <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <FeatureSectionHeader title={title} description={description} market={market} />
                 <ol className={`relative grid gap-x-10 gap-y-10 ${steps.length === 4 ? 'md:grid-cols-4' : 'md:grid-cols-3'}`}>
                     {/* Linie von der Mitte des ersten bis zur Mitte des letzten Schritts */}
                     <span
-                        className={`pointer-events-none absolute top-6 hidden h-0.5 rounded-full bg-gray-200 md:block ${
+                        className={`pointer-events-none absolute top-6 hidden h-0.5 rounded-full bg-indigo-200 md:block ${
                             steps.length === 4 ? 'left-[12.5%] right-[12.5%]' : 'left-[16.67%] right-[16.67%]'
                         }`}
                         aria-hidden="true"
                     >
-                        <span className="tf-ui-progress block h-full w-full rounded-full bg-gradient-to-r from-indigo-600 via-indigo-500 to-sky-500" />
+                        <span className="tf-ui-progress block h-full w-full rounded-full bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-500" />
                     </span>
                     {steps.map((step, i) => (
                         <li key={step.title} className="tf-reveal group relative text-center">
-                            <div className={`relative z-10 mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-2xl ${t.ctaBg} text-lg text-white font-bold shadow-[0_12px_28px_-12px_rgba(79,70,229,0.7)] ring-8 ring-gray-50 transition-transform duration-300 group-hover:scale-110`}>
+                            <div className={`relative z-10 mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-full bg-gray-950 text-lg text-white font-bold ring-8 ring-indigo-50 transition-transform duration-300 group-hover:scale-110`}>
                                 {i + 1}
                             </div>
                             <h3 className="text-lg font-semibold text-gray-900 mb-2">{step.title}</h3>
@@ -158,10 +154,10 @@ export function FeatureCards({
                     {items.map((item) => (
                         <article
                             key={item.title}
-                            className="tf-reveal group rounded-2xl border border-gray-200/80 bg-white p-6 transition-all duration-300 hover:-translate-y-0.5 hover:border-indigo-200 hover:shadow-[0_20px_50px_-34px_rgba(79,70,229,0.55)]"
+                            className="tf-reveal group rounded-3xl bg-gray-50 p-7 transition-colors duration-300 hover:bg-indigo-50/60"
                         >
                             <div className="flex items-center gap-3 mb-3">
-                                <span className={`flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-xl ${t.pillBg} ${t.accent} transition-transform duration-300 group-hover:scale-110`}>
+                                <span className={`flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-xl bg-white ${t.accent} shadow-sm ring-1 ring-gray-900/5`}>
                                     <item.icon className="h-5 w-5" />
                                 </span>
                                 <h3 className="text-lg font-semibold text-gray-900">{item.title}</h3>
@@ -171,7 +167,7 @@ export function FeatureCards({
                                 <ul className="mt-3 flex flex-wrap gap-x-3 gap-y-1 text-sm text-gray-500">
                                     {item.points.map((p) => (
                                         <li key={p} className="flex items-center gap-1.5">
-                                            <CheckCircle className="h-3.5 w-3.5 text-emerald-500 flex-shrink-0" />
+                                            <Check className="h-3.5 w-3.5 text-indigo-600 flex-shrink-0" strokeWidth={2.5} />
                                             <span>{p}</span>
                                         </li>
                                     ))}
@@ -203,13 +199,13 @@ export function FeatureScreenshot({
                 aria-hidden="true"
             />
             <div className="relative mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
-                <p className="mb-6 text-center text-sm font-semibold uppercase tracking-wide text-indigo-600">{eyebrow}</p>
-                <figure className="tf-reveal group overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-[0_40px_90px_-45px_rgba(15,23,42,0.55)]">
+                <p className="mb-6 text-center text-sm font-semibold text-gray-500">{eyebrow}</p>
+                <figure className="tf-reveal group overflow-hidden rounded-2xl bg-white shadow-[0_40px_90px_-40px_rgba(30,27,75,0.45)] ring-1 ring-gray-900/5">
                     {framed && (
                         <div className="flex items-center gap-1.5 border-b border-gray-100 bg-gray-50/80 px-4 py-2.5" aria-hidden="true">
-                            <span className="h-2.5 w-2.5 rounded-full bg-rose-300" />
-                            <span className="h-2.5 w-2.5 rounded-full bg-amber-300" />
-                            <span className="h-2.5 w-2.5 rounded-full bg-emerald-300" />
+                            <span className="h-2.5 w-2.5 rounded-full bg-[#ff5f57]" />
+                            <span className="h-2.5 w-2.5 rounded-full bg-[#febc2e]" />
+                            <span className="h-2.5 w-2.5 rounded-full bg-[#28c840]" />
                             <span className="ml-3 h-5 flex-1 rounded-md bg-white ring-1 ring-gray-200/80 sm:max-w-xs" />
                         </div>
                     )}
@@ -251,7 +247,7 @@ export function FeatureChecklist({
                 <ul className="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-4">
                     {items.map((item) => (
                         <li key={item} className="flex items-start gap-3 text-gray-700">
-                            <CheckCircle className="h-5 w-5 text-emerald-500 flex-shrink-0 mt-0.5" />
+                            <Check className="h-5 w-5 text-indigo-600 flex-shrink-0 mt-0.5" strokeWidth={2.5} />
                             <span>{item}</span>
                         </li>
                     ))}
@@ -280,7 +276,7 @@ export function FeatureFaq({
                 <div className="divide-y divide-gray-200 border-y border-gray-200">
                     {items.map((faq) => (
                         <details key={faq.question} className="group">
-                            <summary className="cursor-pointer list-none py-5 font-semibold text-gray-900 flex items-center justify-between gap-6 hover:text-indigo-600 transition-colors">
+                            <summary className="cursor-pointer list-none py-5 font-semibold text-gray-900 flex items-center justify-between gap-6 hover:text-gray-950 transition-colors">
                                 <h3 className="text-base font-semibold">{faq.question}</h3>
                                 <span className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full border border-gray-200 text-gray-400 text-lg leading-none group-open:rotate-45 transition-transform">+</span>
                             </summary>
@@ -313,7 +309,7 @@ export function FeatureRelated({
         <section className="py-16 sm:py-20 bg-gray-50">
             <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="mb-8 text-center">
-                    <h2 className="text-xl font-semibold text-gray-900">{title}</h2>
+                    <h2 className="text-2xl font-bold tracking-[-0.02em] text-gray-950">{title}</h2>
                     {description && <p className="mt-2 text-gray-600 max-w-2xl mx-auto">{description}</p>}
                 </div>
                 <div className={`grid gap-4 ${items.length >= 3 ? 'sm:grid-cols-3' : 'sm:grid-cols-2 max-w-3xl mx-auto'}`}>
@@ -321,13 +317,13 @@ export function FeatureRelated({
                         <Link
                             key={item.href}
                             href={item.href}
-                            className="group flex items-center justify-between gap-4 rounded-xl border border-gray-200 bg-white px-5 py-4 transition-all hover:border-indigo-300 hover:shadow-md"
+                            className="group flex items-center justify-between gap-4 rounded-2xl bg-white px-5 py-4 ring-1 ring-gray-200 transition-all hover:ring-gray-950"
                         >
                             <span>
-                                <h3 className="text-base font-semibold text-gray-900 group-hover:text-indigo-600">{item.title}</h3>
+                                <h3 className="text-base font-semibold text-gray-900">{item.title}</h3>
                                 <span className="block text-sm text-gray-500">{item.description}</span>
                             </span>
-                            <ArrowRight className="h-4 w-4 flex-shrink-0 text-gray-300 transition-colors group-hover:text-indigo-500" />
+                            <ArrowRight className="h-4 w-4 flex-shrink-0 text-gray-300 transition-colors group-hover:translate-x-0.5 group-hover:text-gray-950" />
                         </Link>
                     ))}
                 </div>
@@ -364,25 +360,25 @@ export function FeaturePageCta({
     secondaryLabel ??= common.secondary;
     secondaryHref ??= resolveHrefOrHome(market, common.secondaryHref);
     const secondaryClass =
-        'inline-flex items-center justify-center rounded-xl border border-white/40 px-7 py-3.5 text-base font-semibold text-white transition-colors hover:bg-white/10';
+        'inline-flex items-center justify-center rounded-full px-7 py-3.5 text-[15px] font-semibold text-white ring-1 ring-white/30 transition-colors hover:ring-white';
     return (
         <section className={`${SECTION} bg-white`}>
-            <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-indigo-600 via-indigo-500 to-sky-500 px-6 py-14 text-center sm:px-12 sm:py-16">
+            <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div className="relative overflow-hidden rounded-[2rem] bg-gray-950 px-6 py-16 text-center sm:px-12 sm:py-20">
                     <div
-                        className="pointer-events-none absolute inset-0 bg-[radial-gradient(30rem_18rem_at_85%_0%,rgba(255,255,255,0.18),transparent_60%)]"
+                        className="pointer-events-none absolute inset-0 bg-[radial-gradient(50%_70%_at_20%_110%,rgba(99,102,241,0.55),transparent_60%),radial-gradient(45%_60%_at_85%_-10%,rgba(217,70,239,0.45),transparent_60%)]"
                         aria-hidden="true"
                     />
-                    <h2 className="relative text-3xl lg:text-4xl font-bold tracking-tight text-white mb-4 hyphens-none" lang={htmlLangTags[market]}>
+                    <h2 className="relative text-4xl lg:text-5xl font-bold tracking-[-0.03em] text-white mb-5 hyphens-none" lang={htmlLangTags[market]}>
                         {title}
                     </h2>
-                    <p className="relative text-lg text-white/90 mb-8 leading-relaxed max-w-2xl mx-auto">{description}</p>
+                    <p className="relative text-lg text-white/70 mb-9 leading-relaxed max-w-2xl mx-auto">{description}</p>
                     <div className="relative flex flex-col sm:flex-row gap-3 justify-center">
                         <a
                             href={primaryHref}
                             target="_blank"
                             rel="noopener noreferrer"
-                            className="inline-flex items-center justify-center whitespace-nowrap rounded-xl bg-white px-7 py-3.5 text-base font-semibold text-indigo-700 shadow-lg transition-colors hover:bg-indigo-50"
+                            className="inline-flex items-center justify-center whitespace-nowrap rounded-full bg-white px-7 py-3.5 text-[15px] font-semibold text-gray-950 transition-colors hover:bg-gray-100"
                         >
                             {primaryLabel}
                             <ArrowRight className="ml-2 h-4 w-4" />

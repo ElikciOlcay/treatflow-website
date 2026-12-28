@@ -7,7 +7,7 @@ import type { SiteMarket } from "@/app/site/content/shared";
 export default function HomeFinalCta({ content, market }: { content: HomeCtaContent; market: SiteMarket }) {
   const demoUrl = demoBookingUrl(market);
   return (
-    <section className="py-20 bg-indigo-600" aria-label={content.ariaLabel}>
+    <section className="py-20 bg-gray-950" aria-label={content.ariaLabel}>
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-3xl lg:text-5xl font-bold text-white mb-4">
           {content.title}
@@ -31,7 +31,7 @@ export default function HomeFinalCta({ content, market }: { content: HomeCtaCont
             href={APP_REGISTER_BY_MARKET[market]}
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-white text-indigo-600 px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-gray-50 transition-all duration-300 flex items-center justify-center shadow-lg hover:shadow-xl transform hover:-translate-y-1 w-full sm:w-auto"
+            className="bg-white text-gray-950 px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-100 transition-all duration-300 flex items-center justify-center hover:shadow-xl transform hover:-translate-y-1 w-full sm:w-auto"
           >
             {content.primaryCta}
             <ArrowRight className="ml-3 h-5 w-5" />

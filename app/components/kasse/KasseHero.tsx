@@ -25,7 +25,7 @@ export default function KasseHero({ breadcrumbs }: { breadcrumbs: { label: strin
             <div className="relative mx-auto max-w-7xl px-4 pt-2 sm:px-6 sm:pt-6 lg:px-8">
                 <div className="grid grid-cols-1 items-center gap-10 lg:grid-cols-[1.02fr_0.98fr] lg:gap-14">
                     <div className="text-center lg:text-left">
-                        <div className="mb-6 inline-flex items-center gap-2 rounded-full bg-indigo-100 px-4 py-1.5 text-sm font-semibold text-indigo-700">
+                        <div className="mb-6 inline-flex items-center gap-2 rounded-full px-4 py-1.5 text-sm bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                             <Receipt className="h-4 w-4" />
                             Treatflow Kasse · TSE &amp; RKSV
                         </div>
@@ -60,7 +60,7 @@ export default function KasseHero({ breadcrumbs }: { breadcrumbs: { label: strin
                                 href={registerUrl}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="group inline-flex items-center justify-center whitespace-nowrap rounded-xl bg-gradient-to-r from-indigo-600 to-sky-500 px-7 py-3.5 text-base font-semibold text-white shadow-[0_14px_34px_-14px_rgba(79,70,229,0.8)] transition-all duration-200 hover:brightness-110"
+                                className="group inline-flex items-center justify-center whitespace-nowrap rounded-full px-7 py-3.5 text-base font-semibold text-white transition-all duration-200 bg-gray-950 hover:bg-gray-800"
                             >
                                 14 Tage gratis testen
                                 <ArrowRight className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-0.5" />

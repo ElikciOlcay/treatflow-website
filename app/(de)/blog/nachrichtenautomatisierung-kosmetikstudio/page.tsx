@@ -436,7 +436,7 @@ export default function BlogPost() {
                             <div className="flex flex-col sm:flex-row gap-4">
                                 <Link
                                     href="https://app.treatflow.io/auth/register?lang=de"
-                                    className="bg-indigo-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-indigo-700 transition-colors inline-flex items-center justify-center"
+                                    className="bg-gray-950 text-white px-6 py-3 rounded-full font-semibold hover:bg-gray-800 transition-colors inline-flex items-center justify-center"
                                 >
                                     Jetzt kostenlos testen
                                     <ArrowRight className="ml-2 h-5 w-5" />

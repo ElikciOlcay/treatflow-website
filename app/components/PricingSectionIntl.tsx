@@ -5,6 +5,14 @@ import Link from "next/link";
 import { useState } from "react";
 import type { PricingIntlCopy } from "@/app/i18n/markets/pricing-intl";
 
+/**
+ * Einheit hinter dem Preis ("/Monat"). Der Schrägstrich steht bewusst nicht in den Textdaten:
+ * als Wert wie "/Monat" landet er im ausgelieferten Seiten-Payload und Google liest ihn als Link (404).
+ */
+function perUnit(unit: string): string {
+  return `/${unit.replace(/^\//, "")}`;
+}
+
 function PricingCta({
   href,
   className,
@@ -48,7 +56,7 @@ export default function PricingSectionIntl({
     <section id="pricing" className={embedded ? "py-20 bg-white" : "pt-28 pb-20 bg-white"}>
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <div className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+          <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-4 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
             <Star className="h-4 w-4 fill-current" />
             {copy.eyebrow}
           </div>
@@ -94,11 +102,11 @@ export default function PricingSectionIntl({
               <div className="text-4xl font-bold text-gray-900 mb-1">
                 {isYearly ? (
                   <>
-                    {cur}{fmtPrice(by)}<span className="text-lg text-gray-600">{copy.perYear}</span>
+                    {cur}{fmtPrice(by)}<span className="text-lg text-gray-600">{perUnit(copy.perYear)}</span>
                   </>
                 ) : (
                   <>
-                    {cur}{fmtPrice(bm)}<span className="text-lg text-gray-600">{copy.perMonth}</span>
+                    {cur}{fmtPrice(bm)}<span className="text-lg text-gray-600">{perUnit(copy.perMonth)}</span>
                   </>
                 )}
               </div>
@@ -145,11 +153,11 @@ export default function PricingSectionIntl({
               <div className="text-4xl font-bold mb-1">
                 {isYearly ? (
                   <>
-                    {cur}{fmtPrice(ky)}<span className="text-lg text-indigo-200">{copy.perYear}</span>
+                    {cur}{fmtPrice(ky)}<span className="text-lg text-indigo-200">{perUnit(copy.perYear)}</span>
                   </>
                 ) : (
                   <>
-                    {cur}{fmtPrice(km)}<span className="text-lg text-indigo-200">{copy.perMonth}</span>
+                    {cur}{fmtPrice(km)}<span className="text-lg text-indigo-200">{perUnit(copy.perMonth)}</span>
                   </>
                 )}
               </div>

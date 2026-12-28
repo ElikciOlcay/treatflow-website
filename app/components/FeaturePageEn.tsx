@@ -93,10 +93,10 @@ export default function FeaturePageEn({
         homeLabel={homeLabel}
         items={[{ label: eyebrow }]}
       />
-      <section className="pt-8 pb-16 px-4 sm:px-6 lg:px-8 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+      <section className="pt-8 pb-16 px-4 sm:px-6 lg:px-8 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
           <div className="order-1 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
               {eyebrow}
             </div>
             <h1 className="text-4xl lg:text-5xl font-bold text-gray-900 leading-tight mb-4">
@@ -158,7 +158,7 @@ export default function FeaturePageEn({
               </div>
               <Link
                 href={promo.href}
-                className="inline-flex items-center bg-indigo-600 text-white px-6 py-3 rounded-xl text-sm font-semibold hover:bg-indigo-700 transition-colors whitespace-nowrap flex-shrink-0"
+                className="inline-flex items-center bg-gray-950 text-white px-6 py-3 rounded-full text-sm font-semibold hover:bg-gray-800 transition-colors whitespace-nowrap flex-shrink-0"
               >
                 {promo.cta}
                 <ArrowRight className="ml-2 h-4 w-4" />
@@ -260,13 +260,13 @@ export default function FeaturePageEn({
         />
       )}
 
-      <section className="py-20 bg-indigo-600">
+      <section className="py-20 bg-gray-950">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl lg:text-4xl font-bold text-white mb-4">{closingCtaTitle}</h2>
           <p className="text-indigo-100 text-lg mb-8">{closingCtaText}</p>
           <CtaTag
             {...ctaProps}
-            className="inline-flex items-center bg-white text-indigo-600 px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-gray-50 transition-all duration-300 shadow-lg"
+            className="inline-flex items-center bg-white text-gray-950 px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-100 transition-all duration-300"
           >
             {ctaLabel}
             <ArrowRight className="ml-3 h-5 w-5" />

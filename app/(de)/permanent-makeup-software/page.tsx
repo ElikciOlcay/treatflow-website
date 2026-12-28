@@ -20,6 +20,13 @@ import {
 import { generateFaqSchema } from '@/lib/schema';
 
 import { buildHreflangAlternates } from "@/app/i18n/seo";
+import { ComparisonBlock, SourcesList } from '@/app/components/comparison/ComparisonPage';
+import { JsonLd } from '@/app/site/schema';
+import { generateArticleSchema } from '@/lib/schema';
+
+const DATES = { published: '2025-06-01', modified: '2026-12-14' };
+const PAGE_URL = 'https://www.treatflow.io/permanent-makeup-software';
+const PMU_COMPETITORS = ['shore', 'fresha', 'skinfly', 'pigmatia'] as const;
 const breadcrumbItems = [{ label: 'Branchen' }, { label: 'Permanent Makeup Software' }];
 const CONSULTING_URL = 'https://meetings-eu1.hubspot.com/olcay-elikci/treatflow-beratung?uuid=1193ce3c-32b4-42ff-96c6-bb0b6752719f';
 
@@ -40,11 +47,27 @@ const faqs = [
         question: 'Kann ich Fotos zur Behandlung speichern?',
         answer: 'Ja, du kannst bei jeder Behandlung Fotos aufnehmen und der Kundendatei zuordnen. Perfekt für die Vorher-Nachher Dokumentation und dein Portfolio.',
     },
+    {
+        question: 'Kann ich Pigmente und Chargennummern dokumentieren?',
+        answer: 'Ja. In der Behandlungsdokumentation hältst du je Sitzung Pigmente, Farbmischung, Chargennummern, Nadeln und Technik fest – auch per Sprachnotiz. Beim Nachstich siehst du sofort, was beim letzten Mal verwendet wurde.',
+    },
+    {
+        question: 'Wie hole ich die Einwilligung für Vorher-Nachher-Fotos ein?',
+        answer: 'Über ein eigenes Formular oder einen eigenen Abschnitt in der Einwilligung: Die Behandlung und die Nutzung der Fotos (z. B. für Instagram oder dein Portfolio) werden getrennt abgefragt und digital unterschrieben. Ausgefüllte Formulare sind manipulationssicher gespeichert.',
+    },
+    {
+        question: 'Werden Formulare vor dem PMU-Termin automatisch verschickt?',
+        answer: 'Ja. Du ordnest Anamnese, Aufklärung und Einwilligung den Leistungen zu, z. B. Microblading oder Lip Blush. Nach der Buchung gehen sie automatisch per WhatsApp oder E-Mail an die Kundin; alternativ füllt sie sie am Tablet im Studio aus.',
+    },
+    {
+        question: 'Welche Software für Permanent Make-up gibt es neben Treatflow?',
+        answer: 'Häufig genannt werden Shore und Fresha (allgemeine Termin-Software für viele Branchen), SkinFly (Doku-Software mit PMU-Farbarchiv und NiSV-Schwerpunkt) und Pigmatia (iPhone-/iPad-App für PMU). Treatflow verbindet Online-Buchung, Formulare, Pigment-Doku und auf Wunsch eine Kasse für Deutschland und Österreich.',
+    },
 ];
 
 export const metadata = {
-    title: 'Permanent Makeup Software: Termine & Doku',
-    description: 'Software für Permanent Makeup Studios. Digitale Einwilligungen, Vorher-Nachher Doku, Online-Buchungen und Kundenverwaltung. 14 Tage gratis testen.',
+    title: 'Permanent Makeup Software: Pigment-Doku & Einwilligung',
+    description: 'Software für PMU-Studios: Pigment- und Chargen-Doku, Vorher-Nachher-Fotos, Einwilligung mit getrennter Foto-Freigabe, Nachstich-Termine, Online-Buchung. Vergleich mit Shore, Fresha, SkinFly, Pigmatia.',
     keywords: [
         'Permanent Makeup Software',
         'PMU Software',
@@ -169,6 +192,16 @@ export default function PermanentMakeupSoftwarePage() {
                 type="application/ld+json"
                 dangerouslySetInnerHTML={{ __html: JSON.stringify(generateBreadcrumbSchema(breadcrumbItems)) }}
             />
+            <JsonLd
+                data={generateArticleSchema({
+                    headline: 'Permanent Makeup Software: Pigment-Doku, Einwilligung und Nachstich',
+                    description: 'Software für PMU-Studios im Vergleich mit Shore, Fresha, SkinFly und Pigmatia.',
+                    url: PAGE_URL,
+                    datePublished: DATES.published,
+                    dateModified: DATES.modified,
+                    inLanguage: 'de-DE',
+                })}
+            />
             <Script
                 id="faq-schema-pmu"
                 type="application/ld+json"
@@ -200,6 +233,29 @@ export default function PermanentMakeupSoftwarePage() {
                 posterAlt="Video: Treatflow für PMU-Studios in einer Minute"
             />
 
+            <ComparisonBlock
+                modified={DATES.modified}
+                answer={{
+                    question: 'Welche Software eignet sich für ein Permanent-Make-up-Studio?',
+                    text: 'Eine PMU-Software sollte Einwilligung und Aufklärung digital mit Unterschrift abbilden, Pigmente und Chargen je Sitzung dokumentieren, Vorher-Nachher-Fotos mit eigener Foto-Freigabe speichern und Nachstich-Termine planen. Treatflow verbindet das mit Online-Buchung, WhatsApp-Erinnerungen und auf Wunsch einer Kasse für Deutschland und Österreich. Als Alternativen werden oft Shore, Fresha, SkinFly und Pigmatia genannt.',
+                }}
+                keyPoints={[
+                    'Pigment-, Farb- und Chargen-Doku je Sitzung, auch per Sprachnotiz',
+                    'Vorher-Nachher-Fotos direkt am Termin, Einwilligung mit getrennter Foto-Freigabe',
+                    'Anamnese, Aufklärung und Einwilligung je Leistung automatisch vorab per WhatsApp oder E-Mail',
+                    'Nachstich- und Auffrischungstermine planen, Erinnerungen per WhatsApp und E-Mail (keine SMS)',
+                    'Online-Buchung ohne Provision, Kasse für DE (TSE) und AT (RKSV) als Add-on',
+                ]}
+                tableTitle="PMU-Software im Vergleich"
+                tableIntro="Treatflow neben Anbietern, die bei der Suche nach PMU-Software häufig genannt werden."
+                competitors={[...PMU_COMPETITORS]}
+                rows={['zielgruppe', 'termine', 'doku', 'kasse', 'erinnerungen', 'preis', 'test', 'support']}
+                notes={[
+                    'Einordnung: Shore und Fresha sind Termin-Software für viele Branchen mit Kundenprofilen und Fotos; Fresha hat Formulare mit Unterschrift. SkinFly ist auf Dokumentation spezialisiert und hat ein PMU-Farb- und Nadelarchiv mit Chargen. Pigmatia ist eine günstige App für iPhone und iPad, die Daten auf dem Gerät speichert – eine Online-Buchung wird dort nicht genannt.',
+                    ['Mehr Vergleiche: ', { text: 'Treatflow vs. SkinFly', href: '/treatflow-vs-skinfly' }, ', ', { text: 'Shore-Alternativen', href: '/shore-alternative' }, ', ', { text: 'alle Vergleiche', href: '/kosmetikstudio-software-vergleich' }, '.'],
+                ]}
+            />
+
             <FeatureUnderstand
                 theme="rose"
                 title="Herausforderungen im PMU-Alltag"
@@ -229,6 +285,13 @@ export default function PermanentMakeupSoftwarePage() {
                 description="Treatflow vereint Terminkalender, Kundenverwaltung, Formulare und Dokumentation in einer Plattform."
                 items={related}
             />
+
+            <section className="py-12 bg-gray-50">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 className="text-xl font-bold text-gray-950 mb-4">Quellen und Methodik</h2>
+                    <SourcesList competitors={[...PMU_COMPETITORS]} />
+                </div>
+            </section>
 
             <FeaturePageCta
                 theme="rose"

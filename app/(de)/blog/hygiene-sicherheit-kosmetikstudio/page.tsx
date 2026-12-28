@@ -351,7 +351,7 @@ export default function BlogPost() {
                             </p>
                             <Link
                                 href="/hygieneplan-kosmetikstudio-pdf"
-                                className="inline-flex items-center gap-2 bg-white text-indigo-600 px-6 py-3 rounded-xl font-semibold hover:bg-gray-50 transition-colors"
+                                className="inline-flex items-center gap-2 bg-white text-gray-950 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors"
                             >
                                 Hygieneplan PDF herunterladen
                                 <ArrowRight className="h-5 w-5" />
@@ -464,7 +464,7 @@ export default function BlogPost() {
                                 <Link
                                     href="https://app.treatflow.io/auth/register?lang=de"
                                     target="_blank"
-                                    className="inline-flex items-center bg-white text-indigo-600 px-6 py-3 rounded-lg font-semibold hover:bg-gray-50 transition-colors"
+                                    className="inline-flex items-center bg-white text-gray-950 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors"
                                 >
                                     14 Tage kostenlos testen
                                     <ArrowRight className="ml-2 h-4 w-4" />

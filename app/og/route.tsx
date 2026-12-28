@@ -95,6 +95,11 @@ const SLUG_MAP: Record<string, OgContent> = {
         title: 'Ästhetische Medizin Software',
         subtitle: 'Praxis-, Patienten- und Doku-Management',
     },
+    'heilpraktiker-software': {
+        eyebrow: 'Branche',
+        title: 'Heilpraktiker Software',
+        subtitle: 'Patientenakte, Anamnese, Termine',
+    },
     'tattoo-software': {
         eyebrow: 'Branche',
         title: 'Tattoo Studio Software',

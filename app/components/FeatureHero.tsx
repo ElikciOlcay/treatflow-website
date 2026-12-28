@@ -1,4 +1,4 @@
-import { type LucideIcon, ArrowRight, CheckCircle, Star } from 'lucide-react';
+import { type LucideIcon, ArrowRight, Check, Star } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import type { ReactNode } from 'react';
@@ -155,21 +155,17 @@ export default function FeatureHero({
     };
     const capsules = aiCapsules && aiCapsules.length > 0 ? aiCapsules : aiCapsule ? [aiCapsule] : [];
     const primaryClass =
-        'group inline-flex w-full sm:w-fit items-center justify-center whitespace-nowrap rounded-xl bg-gradient-to-r from-indigo-600 to-sky-500 px-7 py-3.5 text-base font-semibold text-white shadow-[0_14px_34px_-14px_rgba(79,70,229,0.8)] transition-all duration-200 hover:brightness-110';
+        'group inline-flex w-full sm:w-fit items-center justify-center whitespace-nowrap rounded-full bg-gray-950 px-7 py-3.5 text-[15px] font-semibold text-white transition-colors hover:bg-gray-800';
     const secondaryClass =
-        'inline-flex w-full sm:w-fit items-center justify-center rounded-xl border border-gray-200 bg-white px-6 py-3.5 text-base font-semibold text-gray-700 transition-colors hover:border-indigo-300 hover:text-indigo-600';
+        'inline-flex w-full sm:w-fit items-center justify-center rounded-full bg-white px-6 py-3.5 text-[15px] font-semibold text-gray-950 ring-1 ring-gray-300 transition-colors hover:ring-gray-950';
 
     return (
         <>
-            <section className="relative overflow-hidden bg-white pb-20 sm:pb-24">
+            <section className="relative overflow-hidden bg-white pb-20 sm:pb-28">
                 {/* Feines Raster hinter der Szene rechts, zum Rand hin ausgeblendet */}
-                <div
-                    className="pointer-events-none absolute inset-0 bg-[linear-gradient(to_right,rgba(15,23,42,0.035)_1px,transparent_1px),linear-gradient(to_bottom,rgba(15,23,42,0.035)_1px,transparent_1px)] bg-[size:44px_44px] [mask-image:radial-gradient(ellipse_at_70%_30%,black,transparent_70%)]"
-                    aria-hidden="true"
-                />
                 {/* Ruhiger Hintergrund wie auf der Startseite statt kräftiger Verläufe */}
                 <div
-                    className="pointer-events-none absolute inset-0 bg-[radial-gradient(56rem_32rem_at_8%_-10%,rgba(99,102,241,0.09),transparent_60%),radial-gradient(44rem_28rem_at_100%_0%,rgba(56,189,248,0.07),transparent_60%)]"
+                    className="pointer-events-none absolute inset-0 bg-[radial-gradient(50rem_30rem_at_85%_35%,rgba(139,92,246,0.14),transparent_65%),radial-gradient(40rem_26rem_at_100%_90%,rgba(236,72,153,0.10),transparent_65%)]"
                     aria-hidden="true"
                 />
                 <div className="relative">
@@ -182,13 +178,13 @@ export default function FeatureHero({
                 <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-4 sm:pt-8">
                     <div className="grid grid-cols-1 lg:grid-cols-[1.05fr_0.95fr] gap-12 lg:gap-16 items-center">
                         <div className="order-1 text-center lg:text-left">
-                            <div className={`inline-flex items-center gap-2 ${t.pillBg} ${t.pillText} px-4 py-1.5 rounded-full text-sm font-semibold mb-6`}>
-                                <EyebrowIcon className="h-4 w-4" />
+                            <div className="inline-flex items-center gap-2 rounded-full bg-white px-4 py-1.5 text-sm font-medium text-gray-700 ring-1 ring-gray-200 mb-7">
+                                <EyebrowIcon className={`h-4 w-4 ${t.accent}`} />
                                 {eyebrow}
                             </div>
 
                             <h1
-                                className="text-4xl sm:text-5xl font-bold tracking-tight text-gray-900 leading-[1.1] mb-5 hyphens-none"
+                                className="text-[2.5rem] sm:text-5xl lg:text-6xl font-bold tracking-[-0.035em] text-gray-950 leading-[1.05] mb-6 hyphens-none"
                                 lang={lang}
                             >
                                 {title}
@@ -203,9 +199,9 @@ export default function FeatureHero({
                                     {chips.map((label) => (
                                         <li
                                             key={label}
-                                            className="inline-flex items-center gap-1.5 rounded-full border border-gray-200 bg-white px-3 py-1 text-sm text-gray-700"
+                                            className="inline-flex items-center gap-1.5 rounded-full bg-gray-100 px-3 py-1 text-sm text-gray-700"
                                         >
-                                            <CheckCircle className="h-4 w-4 text-emerald-500 flex-shrink-0" />
+                                            <Check className="h-3.5 w-3.5 text-indigo-600 flex-shrink-0" strokeWidth={2.5} />
                                             <span>{label}</span>
                                         </li>
                                     ))}
@@ -240,7 +236,7 @@ export default function FeatureHero({
                             <div className="mt-6 flex flex-wrap items-center justify-center lg:justify-start gap-x-5 gap-y-2 text-sm text-gray-500">
                                 {common.hero.trust.map((item) => (
                                     <span key={item} className="flex items-center gap-1.5">
-                                        <CheckCircle className="h-4 w-4 text-emerald-500" />
+                                        <Check className="h-4 w-4 text-indigo-600" strokeWidth={2.5} />
                                         {item}
                                     </span>
                                 ))}
@@ -261,7 +257,7 @@ export default function FeatureHero({
                             {visual ? (
                                 <div className="relative w-full">{visual}</div>
                             ) : image ? (
-                                <div className="relative w-full overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-[0_30px_70px_-35px_rgba(15,23,42,0.45)] aspect-[4/3]">
+                                <div className="relative w-full overflow-hidden rounded-3xl bg-white shadow-[0_40px_90px_-40px_rgba(30,27,75,0.45)] ring-1 ring-gray-900/5 aspect-[4/3]">
                                     <Image
                                         src={image.src}
                                         alt={image.alt}
@@ -278,11 +274,11 @@ export default function FeatureHero({
             </section>
 
             {(capsules.length > 0 || (dateModified && datePublished)) && (
-                <section className="border-y border-gray-100 bg-gray-50/70 py-14 sm:py-16">
+                <section className="bg-gray-50 py-14 sm:py-16">
                     <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
                         {capsules.length > 0 && (
                             <>
-                                <p className={`mb-6 text-sm font-semibold uppercase tracking-wide ${t.accent} text-center lg:text-left`}>{common.hero.shortExplained}</p>
+                                <p className="mb-6 text-sm font-semibold text-gray-500 text-center lg:text-left">{common.hero.shortExplained}</p>
                                 <div className={`grid gap-x-12 gap-y-8 ${capsules.length > 1 ? 'md:grid-cols-2' : 'max-w-3xl'}`}>
                                     {capsules.map((capsule) => (
                                         <div key={capsule.question}>
@@ -317,6 +313,8 @@ export function FeatureTitleHighlight({
     theme?: FeatureHeroThemeKey;
     children: ReactNode;
 }) {
-    const t = featureHeroThemes[theme];
-    return <span className={t.accent}>{children}</span>;
+    void theme;
+    return (
+        <span className="bg-gradient-to-r from-indigo-600 via-violet-600 to-fuchsia-500 bg-clip-text text-transparent">{children}</span>
+    );
 }

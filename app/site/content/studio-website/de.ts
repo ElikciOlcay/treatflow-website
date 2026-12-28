@@ -2,9 +2,9 @@ import type { StudioWebsiteContent } from "./types";
 
 export const studioWebsiteDe: StudioWebsiteContent = {
   meta: {
-    title: "Website für Kosmetikstudio erstellen lassen",
+    title: "Webdesign Kosmetikstudio: Website erstellen lassen",
     description:
-      "Individuelle Website für dein Kosmetikstudio, Laserstudio oder Beauty Business. Professionell, mobil optimiert und auf Buchungen ausgelegt. Ab 1.000 Euro.",
+      "Webdesign für Kosmetikstudios: Wir erstellen deine Studio-Website – mobil optimiert, mit Online-Buchung und auf neue Kundinnen ausgelegt. Ab 1.000 Euro.",
     keywords: [
       "Website für Kosmetikstudio",
       "Webdesign Kosmetikstudio",

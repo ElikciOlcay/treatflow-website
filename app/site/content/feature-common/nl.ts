@@ -40,7 +40,7 @@ export const featureCommonNl: FeatureCommonContent = {
     title: "Treatflow in één oogopslag",
     subtitle: "De belangrijkste feiten over Treatflow.",
     facts: [
-      { icon: "map-pin", value: "Made in Austria", label: "Bischofshofen, opgericht in 2023", color: "bg-rose-100 text-rose-600" },
+      { icon: "map-pin", value: "Made in Austria", label: "Bischofshofen, software sinds 2024", color: "bg-rose-100 text-rose-600" },
       { icon: "shield", value: "AVG-proof", label: "EU-servers (Frankfurt), SSL, dagelijkse back-ups", color: "bg-emerald-100 text-emerald-600" },
       { icon: "euro", value: "Vanaf €39/maand", label: "Basic-pakket, €35/maand bij jaarbetaling", color: "bg-indigo-100 text-indigo-600" },
       { icon: "users", value: "500+ salons", label: "Hebben Treatflow al uitgeprobeerd", color: "bg-amber-100 text-amber-600" },

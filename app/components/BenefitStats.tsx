@@ -124,7 +124,7 @@ export default function BenefitStats({ locale = 'de' }: { locale?: HomeLocale })
             href={t.register}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center bg-indigo-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-indigo-700 transition-all duration-300 shadow-md hover:shadow-lg"
+            className="inline-flex items-center bg-gray-950 text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-800 transition-all duration-300"
           >
             {t.cta}
             <ArrowRight className="ml-2 h-5 w-5" />

@@ -105,6 +105,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         },
         internationalEntry('/ueber-uns', 'about', 0.6, 'de'),
         {
+            url: `${baseUrl}/meet-the-studio`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly' as const,
+            priority: 0.7,
+        },
+        {
             url: `${baseUrl}/nisv-dokumentation`,
             lastModified: new Date(),
             changeFrequency: 'monthly' as const,
@@ -129,6 +135,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
             lastModified: new Date(),
             changeFrequency: 'monthly' as const,
             priority: 0.8,
+        },
+        {
+            url: `${baseUrl}/heilpraktiker-software`,
+            lastModified: new Date(),
+            changeFrequency: 'monthly' as const,
+            priority: 0.9,
         },
         internationalEntry('/nagelstudio-software', 'nail-salon-software', 0.9, 'de'),
         internationalEntry('/lash-studio-software', 'lash-studio-software', 0.9, 'de'),
@@ -273,6 +285,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
             changeFrequency: 'monthly' as const,
             priority: 0.9,
         },
+        // Vergleiche & Alternativen (nur Deutsch), Inhalte: app/site/content/comparisons
+        ...[
+            '/shore-alternative',
+            '/treatwell-alternative',
+            '/fresha-alternative',
+            '/studiolution-alternative',
+            '/treatflow-alternative',
+            '/treatflow-erfahrungen',
+            '/treatflow-vs-studiolution',
+            '/treatflow-vs-phorest',
+            '/treatflow-vs-pabau',
+            '/treatflow-vs-beautinda',
+            '/treatflow-vs-skinfly',
+            '/treatflow-vs-glamorph',
+            '/treatflow-vs-salonkee',
+        ].map((path) => ({
+            url: `${baseUrl}${path}`,
+            lastModified: new Date(
+                ['/treatflow-vs-pabau', '/treatflow-vs-glamorph'].includes(path) ? '2026-12-22' : '2026-12-14',
+            ),
+            changeFrequency: 'monthly' as const,
+            priority: 0.8,
+        })),
         {
             url: `${baseUrl}/kosmetikstudio-software-kostenlos`,
             lastModified: new Date(),

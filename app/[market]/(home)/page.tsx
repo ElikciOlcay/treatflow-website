@@ -2,9 +2,10 @@
 import { notFound } from "next/navigation";
 import { buildPageMetadata } from "@/app/i18n/seo";
 import { isPrefixedMarket, type PrefixedMarket } from "@/app/i18n/config";
-import HomePage from "@/app/components/home/HomePage";
+import NewHomePage from "@/app/components/home-neu/NewHomePage";
 import HomeSchemas from "@/app/components/home/HomeSchemas";
 import { getHomeContent } from "@/app/site/content/home";
+import { getHomeNeuContent } from "@/app/site/content/home-neu";
 
 export async function generateMetadata({
   params,
@@ -24,7 +25,7 @@ export async function generateMetadata({
   });
 }
 
-/** Startseite aller Nicht-DE-Sprachen: gleiche Sektionen wie DE, Inhalte aus app/site/content/home/<lang>.ts */
+/** Startseite aller Nicht-DE-Sprachen: NewHomePage, Texte aus home-neu/<lang>.ts (+ Preise/FAQ/SEO aus home/<lang>.ts) */
 export default async function MarketHome({
   params,
 }: {
@@ -37,7 +38,7 @@ export default async function MarketHome({
   return (
     <>
       <HomeSchemas content={content} market={market} />
-      <HomePage content={content} market={market} />
+      <NewHomePage content={getHomeNeuContent(market)} base={content} market={market} />
     </>
   );
 }

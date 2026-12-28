@@ -55,10 +55,10 @@ export default function BlogPage() {
             <Navigation />
 
             {/* Hero Section */}
-            <section className="pt-32 pb-20 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+            <section className="pt-32 pb-20 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center mb-16">
-                        <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                        <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                             <Sparkles className="h-4 w-4 mr-2" />
                             Beauty Business Blog
                         </div>
@@ -121,7 +121,7 @@ export default function BlogPage() {
                                 </div>
                                 <div className="p-8">
                                     <div className="flex items-center gap-4 mb-4">
-                                        <span className="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium">
+                                        <span className="px-3 py-1 rounded-full text-sm font-medium bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                                             {post.category}
                                         </span>
                                         <div className="flex items-center text-gray-500 text-sm">

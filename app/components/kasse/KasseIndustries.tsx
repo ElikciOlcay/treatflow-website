@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowRight, Brush, Eye, Flower2, Footprints, Gem, Hand, PenTool, Sparkles, Stethoscope, Zap } from 'lucide-react';
+import { ArrowRight, Brush, Eye, Flower2, Footprints, Gem, Hand, Leaf, PenTool, Sparkles, Stethoscope, Zap } from 'lucide-react';
 
 const INDUSTRIES = [
     { href: '/kosmetikstudio-software', label: 'Kosmetikstudio', icon: Sparkles },
@@ -11,6 +11,7 @@ const INDUSTRIES = [
     { href: '/permanent-makeup-software', label: 'Permanent Make-up', icon: Brush },
     { href: '/spa-wellness-software', label: 'Spa & Wellness', icon: Flower2 },
     { href: '/aesthetische-medizin-software', label: 'Ästhetische Medizin', icon: Stethoscope },
+    { href: '/heilpraktiker-software', label: 'Heilpraktiker', icon: Leaf },
     { href: '/tattoo-studio-software', label: 'Tattoo-Studio', icon: PenTool },
 ];
 
@@ -29,7 +30,7 @@ export default function KasseIndustries() {
                     </p>
                 </div>
 
-                <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-5">
+                <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4">
                     {INDUSTRIES.map(({ href, label, icon: Icon }) => (
                         <li key={href}>
                             <Link

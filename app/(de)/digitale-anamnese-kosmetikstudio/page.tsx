@@ -12,7 +12,8 @@ import { generateFaqSchema } from '@/lib/schema';
 
 const clusterLinks = [
     { href: '/kosmetikstudio-software', title: 'Kosmetikstudio Software', description: 'Die All-in-One Lösung für dein Studio' },
-    { href: '/anamnesebogen-kosmetikstudio', title: 'Anamnesebogen-Vorlagen', description: 'Professionelle Vorlagen für alle Behandlungen' },
+    { href: '/anamnesebogen-kosmetikstudio', title: 'Anamnesebogen digital', description: 'Anamnese und Einwilligung papierlos ausfüllen' },
+    { href: '/anamnesebogen-kosmetik-vorlage-pdf', title: 'Anamnesebogen-Vorlage (PDF)', description: 'Kostenlose Muster-Vorlage zum Download' },
     { href: '/kundenverwaltung', title: 'Digitale Kundenkartei', description: 'Alle Kundendaten immer griffbereit' },
     { href: '/nisv-dokumentation-kosmetikstudio', title: 'NiSV-Dokumentation', description: 'Rechtssichere Dokumentation nach NiSV' },
 ];
@@ -127,7 +128,7 @@ export default function DigitaleAnamneseKosmetikstudioPage() {
             <Navigation />
 
             {/* Hero Section */}
-            <section className="pt-32 pb-20 bg-gradient-to-br from-emerald-50 via-white to-teal-50">
+            <section className="pt-32 pb-20 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center max-w-4xl mx-auto">
                         <div className="inline-flex items-center bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-medium mb-6">

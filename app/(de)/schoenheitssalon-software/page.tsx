@@ -74,10 +74,10 @@ export default function SchoenheitssalonSoftwarePage() {
       <Navigation />
       <Breadcrumbs items={breadcrumbItems} />
 
-      <section className="pt-32 pb-20 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+      <section className="pt-32 pb-20 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
               Schönheitssalon Software
             </div>
             <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
@@ -92,7 +92,7 @@ export default function SchoenheitssalonSoftwarePage() {
                 href="https://app.treatflow.io/auth/register?lang=de"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-indigo-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-indigo-700 transition-colors duration-200 flex items-center justify-center"
+                className="bg-gray-950 text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 transition-colors duration-200 flex items-center justify-center"
               >
                 14 Tage kostenlos testen
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -230,7 +230,7 @@ export default function SchoenheitssalonSoftwarePage() {
 
       <SocialProofBar />
 
-      <section className="py-20 bg-indigo-600">
+      <section className="py-20 bg-gray-950">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-4xl font-bold text-white mb-6">Bereit für deine neue Studio-Software?</h2>
           <p className="text-indigo-100 mb-8 text-lg">
@@ -241,7 +241,7 @@ export default function SchoenheitssalonSoftwarePage() {
               href="https://app.treatflow.io/auth/register?lang=de"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-white text-indigo-600 px-8 py-4 rounded-xl font-semibold hover:bg-gray-50 transition-colors duration-200 inline-flex items-center justify-center"
+              className="bg-white text-gray-950 px-8 py-4 rounded-full font-semibold hover:bg-gray-100 transition-colors duration-200 inline-flex items-center justify-center"
             >
               Jetzt kostenlos testen
               <ArrowRight className="ml-2 h-5 w-5" />

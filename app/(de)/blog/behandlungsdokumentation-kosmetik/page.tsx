@@ -64,7 +64,7 @@ export default function BlogPost() {
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
 
           <div className="flex items-center gap-4 mb-6">
-            <span className="bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full text-sm font-medium">Recht & Compliance</span>
+            <span className="px-3 py-1 rounded-full text-sm font-medium bg-white text-gray-700 ring-1 ring-gray-200 font-medium">Recht & Compliance</span>
             <div className="flex items-center text-gray-500 text-sm">
               <Calendar className="h-4 w-4 mr-1" />
               24. März 2026
@@ -196,7 +196,7 @@ export default function BlogPost() {
               href="https://app.treatflow.io/auth/register?lang=de"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-indigo-700 transition-colors"
+              className="inline-flex items-center bg-gray-950 text-white px-6 py-3 rounded-full font-semibold hover:bg-gray-800 transition-colors"
             >
               Jetzt kostenlos testen
               <ArrowRight className="ml-2 h-5 w-5" />

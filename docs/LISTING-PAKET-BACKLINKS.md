@@ -8,7 +8,7 @@ Zum Copy-Paste bei Capterra, OMR, Softwaresuggest, G2 usw.
 | Feld | Wert |
 |------|------|
 | Produktname | Treatflow |
-| Firmenname | Treatflow (Gökce Elikci) |
+| Firmenname | Treatflow (Inhaber Olcay Elikci) |
 | Rechtsform | Einzelunternehmen |
 | Adresse | Bahnhofstrasse 17, 5500 Bischofshofen, Österreich |
 | Land | Österreich / Austria |
@@ -18,7 +18,7 @@ Zum Copy-Paste bei Capterra, OMR, Softwaresuggest, G2 usw.
 | Website | https://www.treatflow.io |
 | App / Register | https://app.treatflow.io/auth/register |
 | Logo | https://www.treatflow.io/images/logos/treatflow-logo.svg |
-| Gründer | Olcay & Gökce Elikci |
+| Gründer | Olcay Elikci |
 
 ## Kurzbeschreibung (DE, ~160 Zeichen)
 
@@ -59,7 +59,7 @@ Built in Austria, GDPR-compliant EU hosting, focused on studios in Germany, Aust
 
 ## Kontaktperson für Vendor-Accounts
 
-- Name: Olcay Elikci (oder Gökce Elikci)
+- Name: Olcay Elikci
 - Role: Founder / CEO
 - Work email: hello@treatflow.io (Firmen-Domain erforderlich bei Capterra)
 

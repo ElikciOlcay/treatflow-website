@@ -20,10 +20,29 @@ import {
 import { generateFaqSchema } from '@/lib/schema';
 
 import { buildHreflangAlternates } from "@/app/i18n/seo";
+import { ComparisonBlock, SourcesList } from '@/app/components/comparison/ComparisonPage';
+import { JsonLd } from '@/app/site/schema';
+import { generateArticleSchema } from '@/lib/schema';
+
+const DATES = { published: '2025-06-01', modified: '2026-12-14' };
+const PAGE_URL = 'https://www.treatflow.io/aesthetische-medizin-software';
+const AESTHETIC_COMPETITORS = ['patientify', 'clinicminds', 'pabau', 'clinicore'] as const;
 const breadcrumbItems = [{ label: 'Branchen' }, { label: 'Ästhetische Medizin Software' }];
 const CONSULTING_URL = 'https://meetings-eu1.hubspot.com/olcay-elikci/treatflow-beratung?uuid=1193ce3c-32b4-42ff-96c6-bb0b6752719f';
 
 const faqs = [
+    {
+        question: 'Ist Treatflow ein Praxisverwaltungssystem mit Kassenabrechnung?',
+        answer: 'Nein. Treatflow ist für Selbstzahler-Behandlungen in der Ästhetik gebaut: Termine, Patientenakte, Formulare, Behandlungsdoku und Kasse. Abrechnung mit gesetzlichen Krankenkassen, KV-Anbindung oder E-Rezept gibt es nicht. Praxen, die das brauchen, nutzen dafür ihr PVS und Treatflow für den Ästhetik-Bereich – oder eine Software wie Patientify mit GOÄ-Abrechnung.',
+    },
+    {
+        question: 'Kann eine Ärztin Formulare nachträglich unterschreiben?',
+        answer: 'Ja. Aufklärung und Einwilligung unterschreibt die Patientin vorab per Link oder am Tablet; die ärztliche Unterschrift kann nachträglich ergänzt werden. Je Formularbereich gibt es Kommentarfelder, etwa für Rückfragen aus der Anamnese. Ausgefüllte Formulare sind manipulationssicher gespeichert.',
+    },
+    {
+        question: 'Welche Software für ästhetische Medizin gibt es neben Treatflow?',
+        answer: 'Häufig genannt werden Patientify (Praxissoftware für Privatpraxen mit GOÄ-Abrechnung), Clinicminds (Klinik-Software für ästhetische Kliniken und Klinikgruppen), Pabau (sehr breite Klinik-Software, Preise nach Demo) und Clinicore (aus Österreich, ausschließlich für ästhetische Medizin). Treatflow ist dort stark, wo Ästhetik und Kosmetik zusammenkommen: Online-Buchung, Formulare, Doku inkl. NiSV und eine Kasse für DE und AT.',
+    },
     {
         question: 'Welche Software eignet sich für ästhetische Medizin?',
         answer: 'Treatflow ist Praxissoftware für ästhetische Kliniken und Praxen in Deutschland, Österreich und der Schweiz. Sie verbindet Patientenakte, Behandlungsdokumentation, digitale Aufklärungs- und Einwilligungsbögen, Terminverwaltung und Online-Buchung. Daten liegen verschlüsselt auf EU-Servern.',
@@ -54,7 +73,7 @@ const faqs = [
     },
     {
         question: 'Eignet sich Treatflow als Praxismanagement-Software für ästhetische Medizin?',
-        answer: 'Ja. Treatflow deckt Patientenverwaltung, Termine, Dokumentation, Formulare, Erinnerungen und optional die Kasse ab. Es ist auf Behandlungen in Kosmetik und Ästhetik spezialisiert, nicht auf ein vollständiges Krankenhaus-KIS.',
+        answer: 'Für Selbstzahler-Behandlungen ja: Treatflow deckt Patientenverwaltung, Termine, Dokumentation, Formulare, Erinnerungen und optional die Kasse ab. Treatflow ist aber kein Praxisverwaltungssystem für die Kassenabrechnung (keine Abrechnung mit gesetzlichen Krankenkassen, keine KV-Anbindung) und kein Krankenhaus-KIS.',
     },
     {
         question: 'Welche Terminsoftware eignet sich für ästhetische Medizin?',
@@ -82,7 +101,7 @@ const faqs = [
     },
     {
         question: 'Welche Software für Ästhetikkliniken hat integrierte Marketing-Funktionen?',
-        answer: 'Treatflow bringt Marketing für Bestandspatienten mit: automatische Nachsorge- und Reaktivierungs-Workflows, Erinnerungen per WhatsApp und E-Mail, Rabattcodes und eine mehrsprachige Online-Buchungsseite mit Deep Links pro Leistung für Website und Instagram. Ein eigenes Newsletter-Tool ist in Planung; bis dahin lässt sich z. B. Mailchimp über Zapier anbinden.',
+        answer: 'Treatflow bringt Marketing für Bestandspatienten mit: automatische Nachsorge- und Reaktivierungs-Workflows, Erinnerungen per WhatsApp und E-Mail, Rabattcodes und eine mehrsprachige Online-Buchungsseite mit Deep Links pro Leistung für Website und Instagram. Dazu kommt die Newsletter-App mit Vorlagen und Auswertung; andere Tools wie Mailchimp lassen sich über Zapier anbinden.',
     },
     {
         question: 'Welche Software für Ästhetikkliniken hat integrierte Zahlungsfunktionen?',
@@ -91,8 +110,8 @@ const faqs = [
 ];
 
 export const metadata = {
-    title: 'Software für Ästhetikkliniken: Akte, Doku & Einwilligung',
-    description: 'Praxissoftware für ästhetische Medizin: digitale Patientenakte, Aufklärungsbögen, Behandlungsverlauf und Termine. DSGVO auf EU-Servern, NiSV-tauglich. 14 Tage gratis testen.',
+    title: 'Software für ästhetische Medizin: Doku, Chargen & Einwilligung',
+    description: 'Software für ästhetische Praxen: Chargen- und Produktdoku, Gesichtsskizzen, Aufklärung mit nachträglicher Arzt-Unterschrift, Termine. Vergleich mit Patientify, Clinicminds, Pabau, Clinicore. 14 Tage testen.',
     keywords: [
         'Ästhetische Medizin Software',
         'Software ästhetische Praxis',
@@ -239,6 +258,16 @@ export default function AesthetischeMedizinSoftwarePage() {
                     }),
                 }}
             />
+            <JsonLd
+                data={generateArticleSchema({
+                    headline: 'Software für ästhetische Medizin: Doku, Chargen und Einwilligung im Vergleich',
+                    description: 'Treatflow für ästhetische Praxen im Vergleich mit Patientify, Clinicminds, Pabau und Clinicore.',
+                    url: PAGE_URL,
+                    datePublished: DATES.published,
+                    dateModified: DATES.modified,
+                    inLanguage: 'de-DE',
+                })}
+            />
             <Script
                 id="faq-schema-aesthetik"
                 type="application/ld+json"
@@ -280,6 +309,30 @@ export default function AesthetischeMedizinSoftwarePage() {
                 posterAlt="Video: Treatflow für ästhetische Medizin in einer Minute"
             />
 
+            <ComparisonBlock
+                modified={DATES.modified}
+                answer={{
+                    question: 'Welche Software eignet sich für ästhetische Medizin?',
+                    text: 'Für ästhetische Praxen mit Selbstzahler-Behandlungen verbindet Treatflow Online-Buchung, Patientenakte, Aufklärung und Einwilligung mit digitaler Unterschrift (auch nachträglich durch die Ärztin), Chargen- und Produktdoku, Gesichtsskizzen, NiSV-Doku und eine Kasse für DE und AT. Treatflow ist kein Praxisverwaltungssystem für die Kassenabrechnung. Klinik-Software wie Clinicminds oder Pabau geht klinisch tiefer, Patientify rechnet nach GOÄ ab, Clinicore ist ausschließlich für ästhetische Medizin gebaut.',
+                }}
+                keyPoints={[
+                    'Chargen-, Produkt- und Dosierungsdoku je Behandlung, Vorher-Nachher-Fotos',
+                    'Skizzenfelder mit Gesichts- und Körpervorlage in Formularen',
+                    'Aufklärung und Einwilligung digital, nachträgliche Arzt-Unterschrift, Kommentarfelder je Formularbereich',
+                    'NiSV-Doku für Laser und IPL, Termine mit Raum- und Mitarbeiterspalten',
+                    'Kein Praxisverwaltungssystem: keine Abrechnung mit gesetzlichen Krankenkassen',
+                ]}
+                tableTitle="Software für ästhetische Medizin im Vergleich"
+                tableIntro="Treatflow neben Anbietern, die bei der Suche nach Software für ästhetische Medizin häufig genannt werden."
+                competitors={[...AESTHETIC_COMPETITORS]}
+                rows={['zielgruppe', 'termine', 'doku', 'kasse', 'erinnerungen', 'integrationen', 'preis', 'test', 'support']}
+                notes={[
+                    'Einordnung: Clinicminds und Pabau sind umfangreiche Klinik-Systeme für Kliniken und Klinikgruppen, mit Behandlungsskizzen bzw. Injektionsdiagrammen und Chargen. Patientify richtet sich an Privatpraxen und Heilberufe und rechnet nach GOÄ ab. Clinicore aus Österreich ist ausschließlich für ästhetische Medizin gebaut und hat interaktive Gesichts- und Körperdiagramme; Preise nennt Clinicore auf der Website nicht.',
+                    'Treatflow passt besonders, wenn eine Praxis neben ärztlichen Behandlungen auch Kosmetik, Laser oder Hautbehandlungen anbietet und Termine, Formulare, Doku und Kasse in einem einfachen System haben will. Für große Klinikgruppen mit vielen Standorten sind Clinicminds oder Pabau die passendere Wahl.',
+                    ['Mehr Vergleiche: ', { text: 'Treatflow vs. Pabau', href: '/treatflow-vs-pabau' }, ', ', { text: 'Alternativen zu Treatflow', href: '/treatflow-alternative' }, ', ', { text: 'alle Vergleiche', href: '/kosmetikstudio-software-vergleich' }, '.'],
+                ]}
+            />
+
             <FeatureUnderstand
                 theme="rose"
                 title="Herausforderungen in ästhetischen Praxen"
@@ -309,6 +362,13 @@ export default function AesthetischeMedizinSoftwarePage() {
                 description="Treatflow vereint Terminkalender, Kundenverwaltung, Formulare und Dokumentation in einer Plattform."
                 items={related}
             />
+
+            <section className="py-12 bg-gray-50">
+                <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                    <h2 className="text-xl font-bold text-gray-950 mb-4">Quellen und Methodik</h2>
+                    <SourcesList competitors={[...AESTHETIC_COMPETITORS]} />
+                </div>
+            </section>
 
             <FeaturePageCta
                 theme="teal"

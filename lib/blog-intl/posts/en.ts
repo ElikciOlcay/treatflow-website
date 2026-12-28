@@ -488,9 +488,9 @@ export const posts: BlogArticle[] = [
     lang: "en",
     slug: "digital-consultation-forms-beauty-salon",
     title: "Digital Consultation Forms for Beauty Salons: What to Include and How to Go Paperless",
-    metaTitle: "Digital Consultation Forms for Beauty Salons",
+    metaTitle: "Digital Consultation & Consent Forms for Beauty Salons",
     description:
-      "What a beauty consultation form should include, how digital intake and consent forms work with e-signatures, and how to move from paper to digital safely.",
+      "Digital consultation and consent forms for beauty salons: what to include, how e-signatures work on a tablet and how to switch from paper step by step.",
     excerpt:
       "Consultation and consent forms protect your clients and your studio. Learn what to ask, how digital forms with e-signature work, and how to switch from paper.",
     category: "Organisation",

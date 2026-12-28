@@ -29,7 +29,7 @@ export default function FAQSection({
         <section className="py-20 bg-gray-50">
             <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div className="text-center mb-16">
-                    <div className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-4 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                         <HelpCircle className="h-4 w-4" />
                         {content.badge}
                     </div>
@@ -88,7 +88,7 @@ export default function FAQSection({
                         <div className="flex flex-col sm:flex-row gap-4 justify-center">
                             <a
                                 href="mailto:hello@treatflow.io"
-                                className="bg-white border-2 border-indigo-200 text-indigo-600 px-6 py-3 rounded-xl font-semibold hover:border-indigo-300 hover:bg-indigo-50 transition-all duration-300"
+                                className="bg-white border-2 border-indigo-200 text-gray-950 px-6 py-3 rounded-full font-semibold hover:border-indigo-300 hover:bg-indigo-50 transition-all duration-300"
                             >
                                 hello@treatflow.io
                             </a>
@@ -97,7 +97,7 @@ export default function FAQSection({
                                     href={demoUrl}
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    className="bg-indigo-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-indigo-700 transition-all duration-300"
+                                    className="bg-gray-950 text-white px-6 py-3 rounded-full font-semibold hover:bg-gray-800 transition-all duration-300"
                                 >
                                     {content.demoCta}
                                 </a>

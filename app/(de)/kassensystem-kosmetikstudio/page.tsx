@@ -100,7 +100,7 @@ const faqs = [
     {
         question: 'Was kostet das Kassensystem von Treatflow?',
         answer:
-            'Die Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. MwSt.), bei jährlicher Zahlung 35 €/Monat. Einmalig kommen 149 € für die Einrichtung von TSE bzw. RKSV dazu. Treatflow verlangt keine Transaktionsgebühr und keine Provision pro Verkauf; für Kartenzahlungen gelten die Gebühren deines SumUp-Kontos.',
+            'Die Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. MwSt.), auch bei jährlicher Zahlung. Einmalig kommen 149 € für die Einrichtung von TSE bzw. RKSV dazu. Treatflow verlangt keine Transaktionsgebühr und keine Provision pro Verkauf; für Kartenzahlungen gelten die Gebühren deines SumUp-Kontos.',
     },
     {
         question: 'Kann ich die Kasse vorher testen?',

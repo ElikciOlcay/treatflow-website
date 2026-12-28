@@ -7,7 +7,7 @@ export default function CTASection({ market = 'de' }: { market?: SiteMarket } = 
     const content = getFeatureCommon(market).ctaSection;
     const demoUrl = demoBookingUrl(market);
     return (
-        <section className="py-20 bg-indigo-600">
+        <section className="py-20 bg-gray-950">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                 <h2 className="text-4xl font-bold text-white mb-4">
                     {content.title}
@@ -20,7 +20,7 @@ export default function CTASection({ market = 'de' }: { market?: SiteMarket } = 
                         href={APP_REGISTER_BY_MARKET[market]}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="bg-white text-indigo-600 px-8 py-4 rounded-lg text-lg font-semibold hover:bg-gray-50 transition-colors inline-block"
+                        className="bg-white text-gray-950 px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-100 transition-colors inline-block"
                     >
                         {content.primary}
                     </a>

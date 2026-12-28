@@ -262,6 +262,23 @@ export function ogAlternateLocales(pageKey: SeoPageKey, locale: Market): string[
 }
 
 /**
+ * Twitter-Angaben einer Seite aus ihrem Titel und ihrer Beschreibung. Ohne eigenes `twitter`
+ * erbt eine Seite die Angaben des Layouts, also nicht ihre eigenen Texte.
+ */
+export function twitterCard(
+  title: string,
+  description: string,
+  image = `${BASE_URL}/images/og-image.png`
+): NonNullable<Metadata["twitter"]> {
+  return {
+    card: "summary_large_image",
+    title: stripTitleBrand(title),
+    description,
+    images: [image],
+  };
+}
+
+/**
  * Vervollständigt die Metadaten deutscher Seiten (eigene `openGraph`-Objekte ersetzen das
  * Layout-OpenGraph komplett): og:type, og:site_name, og:locale (+ alternates), og:url = Canonical,
  * Standardbild, falls die Seite keins setzt.

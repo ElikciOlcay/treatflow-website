@@ -55,13 +55,8 @@ function redirectToLanguage(request: NextRequest, market: Market, path = "") {
   const target = path
     ? `${prefix}${path.startsWith("/") ? path : `/${path}`}` || "/"
     : prefix || "/";
-  const response = NextResponse.redirect(new URL(target, request.url));
-  response.cookies.set(MARKET_COOKIE, market, {
-    maxAge: COOKIE_MAX_AGE,
-    sameSite: "lax",
-    path: "/",
-  });
-  return response;
+  // Kein Cookie: die automatische Erkennung läuft beim nächsten Besuch einfach erneut
+  return NextResponse.redirect(new URL(target, request.url));
 }
 
 /** Legacy-Laender → /en. */
@@ -95,8 +90,8 @@ export function middleware(request: NextRequest) {
     const market = prefixMatch[1];
     const firstSegment = prefixMatch[2];
     const rest = prefixMatch[3] ?? "";
-    let response: NextResponse;
-
+    // Besuch einer Sprachseite speichert die Sprache NICHT (z. B. Google → /en/blog).
+    // Gespeichert wird nur die bewusste Auswahl im Sprachumschalter (CountrySwitcher).
     if (firstSegment && market in LOCALIZED_SLUGS) {
       const localized = localizeEnSlug(market, firstSegment);
       const internal = delocalizeSlug(market, firstSegment);
@@ -109,20 +104,10 @@ export function middleware(request: NextRequest) {
       if (internal) {
         const url = request.nextUrl.clone();
         url.pathname = `/${market}/${internal}${rest}`;
-        response = NextResponse.rewrite(url);
-      } else {
-        response = NextResponse.next();
+        return NextResponse.rewrite(url);
       }
-    } else {
-      response = NextResponse.next();
     }
-
-    response.cookies.set(MARKET_COOKIE, market, {
-      maxAge: COOKIE_MAX_AGE,
-      sameSite: "lax",
-      path: "/",
-    });
-    return response;
+    return NextResponse.next();
   }
 
   if (pathname !== "/") {
@@ -154,13 +139,7 @@ export function middleware(request: NextRequest) {
   const browserLang = preferredLanguage(request);
   // DACH bleibt Kernmarkt: Besucher aus DE/AT/CH/LI sehen weiter die deutsche Seite
   if (browserLang === "de" || isGermanSpeakingCountry(country)) {
-    const response = NextResponse.next();
-    response.cookies.set(MARKET_COOKIE, "de", {
-      maxAge: COOKIE_MAX_AGE,
-      sameSite: "lax",
-      path: "/",
-    });
-    return response;
+    return NextResponse.next();
   }
 
   // Ausserhalb DACH: Browsersprache vor Land (z. B. Englisch sprechende Person in Spanien)

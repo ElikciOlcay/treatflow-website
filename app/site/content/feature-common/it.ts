@@ -40,7 +40,7 @@ export const featureCommonIt: FeatureCommonContent = {
     title: "Treatflow in sintesi",
     subtitle: "I fatti principali su Treatflow.",
     facts: [
-      { icon: "map-pin", value: "Made in Austria", label: "Bischofshofen (Salisburgo), fondata nel 2023", color: "bg-rose-100 text-rose-600" },
+      { icon: "map-pin", value: "Made in Austria", label: "Bischofshofen (Salisburgo), software dal 2024", color: "bg-rose-100 text-rose-600" },
       { icon: "shield", value: "Conforme al GDPR", label: "Server nell'UE (Francoforte), SSL, backup giornalieri", color: "bg-emerald-100 text-emerald-600" },
       { icon: "euro", value: "Da 39 €/mese", label: "Piano Basic, 35 €/mese con abbonamento annuale", color: "bg-indigo-100 text-indigo-600" },
       { icon: "users", value: "Oltre 500 centri", label: "Hanno già testato Treatflow", color: "bg-amber-100 text-amber-600" },

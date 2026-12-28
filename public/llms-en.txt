@@ -6,7 +6,7 @@ Last updated: 2026-11-05. Language: English. This file describes the English web
 
 ## About Treatflow
 
-- Company: Treatflow GmbH, founded 2023 by Olcay and Gökce Elikci in Bischofshofen, Austria
+- Company: Treatflow, sole proprietorship owned by Olcay Elikci, Bischofshofen, Austria; software available since 2024
 - Already tried by 500+ salons and clinics; rated 4.6/5 on Google (19 reviews)
 - For: beauty salons, aesthetic clinics, laser and IPL studios, nail salons, lash studios, permanent makeup studios, tattoo studios, spa & wellness, massage therapists
 - Not a marketplace: salons use their own booking link and keep their client data

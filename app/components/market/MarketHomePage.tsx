@@ -203,7 +203,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
       <section className="pt-28 pb-20 px-4 sm:px-6 lg:px-8 bg-white">
         <div className="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-14 items-center">
           <div className="order-1 text-center lg:text-left">
-            <div className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-6">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
               {content.hero.eyebrow}
             </div>
             <h1 className="text-4xl lg:text-5xl xl:text-6xl font-bold text-gray-900 leading-tight mb-4">
@@ -219,7 +219,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
                 href={content.appRegister}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-indigo-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-indigo-700 transition-all duration-300 flex items-center justify-center shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
+                className="bg-gray-950 text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-800 transition-all duration-300 flex items-center justify-center"
               >
                 {content.hero.primaryCta}
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -310,7 +310,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
                   key={item.step}
                   className="bg-white rounded-xl border border-gray-100 p-5 text-center"
                 >
-                  <div className="w-10 h-10 mx-auto mb-3 rounded-full bg-indigo-100 text-indigo-700 font-bold flex items-center justify-center">
+                  <div className="w-10 h-10 mx-auto mb-3 rounded-full flex items-center justify-center bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                     {item.step}
                   </div>
                   <h3 className="font-semibold text-gray-900 mb-2">{item.title}</h3>
@@ -323,7 +323,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
                 href={content.appRegister}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center bg-indigo-600 text-white px-7 py-3 rounded-xl font-semibold hover:bg-indigo-700 transition-colors"
+                className="inline-flex items-center bg-gray-950 text-white px-7 py-3 rounded-full font-semibold hover:bg-gray-800 transition-colors"
               >
                 {content.steps.ctaText}
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -382,7 +382,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
               href={content.appRegister}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center bg-indigo-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-indigo-700 transition-colors"
+              className="inline-flex items-center bg-gray-950 text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-800 transition-colors"
             >
               {content.features.ctaText}
               <ArrowRight className="ml-2 h-5 w-5" />
@@ -545,7 +545,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
               href={content.appRegister}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center bg-indigo-600 text-white px-8 py-4 rounded-xl text-lg font-semibold hover:bg-indigo-700 transition-all duration-300 shadow-md hover:shadow-lg"
+              className="inline-flex items-center bg-gray-950 text-white px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-800 transition-all duration-300"
             >
               {content.stats.ctaText}
               <ArrowRight className="ml-2 h-5 w-5" />
@@ -667,7 +667,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
       <section id="pricing" className="py-20 bg-white">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <div className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-4 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
               <Star className="h-4 w-4 fill-current" />
               {content.pricing.badge}
             </div>
@@ -753,7 +753,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
       <section className="py-20 bg-gray-50">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <div className="inline-flex items-center gap-2 bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm mb-4 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
               <HelpCircle className="h-4 w-4" />
               {content.faq.badge}
             </div>
@@ -790,7 +790,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
       </section>
 
       {/* Final CTA */}
-      <section className="py-20 bg-indigo-600" aria-label="Call to action">
+      <section className="py-20 bg-gray-950" aria-label="Call to action">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl lg:text-5xl font-bold text-white mb-4">
             {content.finalCta.title}
@@ -812,7 +812,7 @@ export default function MarketHomePage({ content }: { content: MarketHomeContent
               href={content.appRegister}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-white text-indigo-600 px-8 py-4 rounded-2xl text-lg font-semibold hover:bg-gray-50 transition-all duration-300 flex items-center justify-center shadow-lg hover:shadow-xl transform hover:-translate-y-1 w-full sm:w-auto"
+              className="bg-white text-gray-950 px-8 py-4 rounded-full text-base font-semibold hover:bg-gray-100 transition-all duration-300 flex items-center justify-center hover:shadow-xl transform hover:-translate-y-1 w-full sm:w-auto"
             >
               {content.finalCta.primaryCta}
               <ArrowRight className="ml-3 h-5 w-5" />

@@ -71,6 +71,7 @@ const SITE_PAGES = {
   "spa-wellness-software": { seo: "spa-wellness-software" },
   "massage-software": { seo: "massage-software" },
   "foot-care-software": { de: "fusspflege-software" },
+  "naturopath-software": { de: "heilpraktiker-software" },
 } satisfies Record<string, SitePageDef>;
 
 export type SitePageKey = keyof typeof SITE_PAGES;

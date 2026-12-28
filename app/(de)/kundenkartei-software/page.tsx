@@ -208,11 +208,11 @@ export default function KundenkarteiSoftwarePage() {
       />
       <Navigation />
 
-      <section className="pb-20 bg-gradient-to-br from-indigo-50 via-white to-blue-50">
+      <section className="pb-20 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
         <Breadcrumbs items={breadcrumbItems} />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+            <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
               Digitale Kundenkartei
             </div>
             <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 mb-6 leading-tight">
@@ -227,7 +227,7 @@ export default function KundenkarteiSoftwarePage() {
                 href="https://app.treatflow.io/auth/register?lang=de"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="bg-indigo-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-indigo-700 transition-colors duration-200 flex items-center justify-center"
+                className="bg-gray-950 text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 transition-colors duration-200 flex items-center justify-center"
               >
                 14 Tage kostenlos testen
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -465,7 +465,7 @@ export default function KundenkarteiSoftwarePage() {
               href="https://app.treatflow.io/auth/register?lang=de"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-indigo-600 text-white px-8 py-4 rounded-xl font-semibold hover:bg-indigo-700 transition-colors duration-200 inline-flex items-center"
+              className="bg-gray-950 text-white px-8 py-4 rounded-full font-semibold hover:bg-gray-800 transition-colors duration-200 inline-flex items-center"
             >
               Jetzt kostenlos starten
               <ArrowRight className="ml-2 h-5 w-5" />

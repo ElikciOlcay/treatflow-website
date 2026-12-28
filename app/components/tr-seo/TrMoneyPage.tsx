@@ -112,11 +112,11 @@ export default function TrMoneyPage({ content }: { content: TrMoneyPageContent }
         <Breadcrumbs items={crumbs} homeHref={TR_PATHS.home} homeLabel="Ana sayfa" />
       </div>
 
-      <section className="pt-8 pb-16 bg-gradient-to-br from-indigo-50 via-white to-purple-50">
+      <section className="pt-8 pb-16 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
             <div>
-              <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-3 py-1.5 rounded-full text-sm font-medium mb-5">
+              <div className="inline-flex items-center px-3 py-1.5 rounded-full text-sm font-medium mb-5 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                 {content.eyebrow}
               </div>
               <h1 className="text-4xl sm:text-5xl font-bold text-gray-900 mb-5 leading-[1.12]">
@@ -341,7 +341,7 @@ export default function TrMoneyPage({ content }: { content: TrMoneyPageContent }
         </div>
       </section>
 
-      <section className="py-16 bg-indigo-600">
+      <section className="py-16 bg-gray-950">
         <div className="max-w-3xl mx-auto px-4 text-center">
           <h2 className="text-3xl font-bold text-white mb-4">14 gün ücretsiz deneyin</h2>
           <p className="text-indigo-100 mb-8">

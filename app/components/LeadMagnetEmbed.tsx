@@ -26,7 +26,7 @@ export default function LeadMagnetEmbed({
                 </div>
                 <Link
                     href={href}
-                    className="inline-flex items-center justify-center bg-indigo-600 text-white px-5 py-3 rounded-xl font-semibold hover:bg-indigo-700 whitespace-nowrap"
+                    className="inline-flex items-center justify-center bg-gray-950 text-white px-5 py-3 rounded-full font-semibold hover:bg-gray-800 whitespace-nowrap"
                 >
                     {cta}
                     <ArrowRight className="ml-2 h-4 w-4" />

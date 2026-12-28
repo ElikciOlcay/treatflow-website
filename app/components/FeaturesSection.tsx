@@ -194,7 +194,7 @@ export default function FeaturesSection() {
                                         </div>
                                     ))}
                                 </div>
-                                <span className="inline-flex items-center bg-white text-indigo-600 px-6 py-3 rounded-xl font-semibold group-hover:bg-gray-50 transition-colors">
+                                <span className="inline-flex items-center bg-white text-gray-950 px-6 py-3 rounded-full font-semibold group-hover:bg-gray-50 transition-colors">
                                     Mehr zur Kasse
                                     <ArrowRight className="ml-2 h-5 w-5 group-hover:translate-x-1 transition-transform" />
                                 </span>

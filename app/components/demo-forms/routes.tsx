@@ -5,6 +5,7 @@ import Footer from '@/app/components/Footer';
 import DemoFormsGallery from '@/app/components/demo-forms/DemoFormsGallery';
 import DemoFormPlayer from '@/app/components/demo-forms/DemoFormPlayer';
 import { ogLocaleTags } from '@/app/i18n/config';
+import { twitterCard } from '@/app/i18n/seo';
 import {
   demoFormAlternates,
   getDemoCopy,
@@ -32,6 +33,7 @@ export function demoGalleryMetadata(locale: DemoLocale): Metadata {
       url: alternates.canonical,
       locale: ogLocaleTags[locale],
     },
+    twitter: twitterCard(copy.meta.galleryTitle, copy.meta.galleryDescription),
   };
 }
 
@@ -66,6 +68,7 @@ export function demoPlayerMetadata(locale: DemoLocale, slug: string): Metadata {
       url: alternates.canonical,
       locale: ogLocaleTags[locale],
     },
+    twitter: twitterCard(copy.meta.playerTitle(form.name), copy.meta.playerDescription(form.description)),
     robots: {
       index: true,
       follow: true,

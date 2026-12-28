@@ -49,7 +49,7 @@ export default function LeadMagnetLanding({ magnet }: { magnet: LeadMagnet }) {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="grid lg:grid-cols-2 gap-12 items-start">
                         <div>
-                            <div className="inline-flex items-center bg-indigo-100 text-indigo-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
+                            <div className="inline-flex items-center px-4 py-2 rounded-full text-sm font-medium mb-6 bg-white text-gray-700 ring-1 ring-gray-200 font-medium">
                                 <FileText className="h-4 w-4 mr-2" />
                                 {magnet.badge}
                             </div>
@@ -146,7 +146,7 @@ export default function LeadMagnetLanding({ magnet }: { magnet: LeadMagnet }) {
                                 href="https://app.treatflow.io/auth/register?lang=de"
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="inline-flex items-center justify-center bg-white text-indigo-600 px-6 py-3 rounded-xl font-semibold hover:bg-gray-50"
+                                className="inline-flex items-center justify-center bg-white text-gray-950 px-6 py-3 rounded-full font-semibold hover:bg-gray-100"
                             >
                                 14 Tage kostenlos testen
                                 <ArrowRight className="ml-2 h-4 w-4" />

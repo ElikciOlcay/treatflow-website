@@ -200,7 +200,7 @@ export default function KosmetikstudioSoftwareOesterreichPage() {
             <Navigation />
 
             {/* Kopfbereich */}
-            <section className="pt-28 pb-16 bg-gradient-to-br from-emerald-50 via-white to-teal-50">
+            <section className="pt-28 pb-16 bg-white bg-[radial-gradient(50rem_30rem_at_85%_20%,rgba(139,92,246,0.10),transparent_65%)]">
                 <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
                     <div className="inline-flex items-center bg-emerald-100 text-emerald-700 px-4 py-2 rounded-full text-sm font-medium mb-6">
                         <MapPin className="h-4 w-4 mr-2" />

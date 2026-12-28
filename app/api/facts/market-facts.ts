@@ -174,9 +174,9 @@ export function buildMarketFacts(market: PrefixedMarket) {
     },
     company: {
       name: "Treatflow",
-      legalName: "Treatflow GmbH",
-      founders: ["Olcay Elikci", "Gökce Elikci"],
-      foundedYear: 2023,
+      legalName: "Treatflow, owner Olcay Elikci",
+      founders: ["Olcay Elikci"],
+      softwareAvailableSince: 2024,
       headquarters: { city: "Bischofshofen", country: "Austria", countryCode: "AT" },
       socialProfiles: { instagram: "https://www.instagram.com/treatflow.io/" },
     },
