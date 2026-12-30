@@ -61,13 +61,13 @@ export default function KasseScannerTile({ className = '' }: { className?: strin
                 </span>
                 <h3 className="mt-4 text-lg font-semibold text-gray-900">Produkte per Barcode scannen</h3>
                 <p className="mt-1.5 leading-relaxed text-gray-600">
-                    Pflegeprodukt scannen, und es liegt mit Preis und Steuersatz im Warenkorb. Noch einmal scannen erhöht die Menge.
+                    Produkt scannen, und schon liegt es im Warenkorb. So geht der Verkauf an der Theke schneller, ganz ohne Suchen und Tippen.
                 </p>
                 <ul className="mt-4 space-y-2 text-sm text-gray-600">
                     {[
-                        'Mit Barcode-Scannern, die wie eine Tastatur arbeiten (USB oder Bluetooth)',
-                        'Suche nach Name, Marke, Artikelnummer oder EAN',
-                        'Mit Bestandsführung kommt nicht mehr in den Warenkorb, als auf Lager ist',
+                        'Einfach mit dem Barcode-Scanner kassieren',
+                        'Oder Produkte schnell über die Suche finden',
+                        'Behandlungen und Produkte zusammen abrechnen',
                     ].map((text) => (
                         <li key={text} className="flex gap-2">
                             <Check className="mt-0.5 h-4 w-4 flex-shrink-0 text-emerald-600" />

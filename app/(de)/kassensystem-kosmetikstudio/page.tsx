@@ -151,7 +151,7 @@ const faqs = [
     {
         question: 'Kann ich Produkte mit einem Barcode-Scanner kassieren?',
         answer:
-            'Ja. Du hinterlegst beim Produkt einmal die EAN von der Packung. Beim Kassieren scannst du das Produkt, und es liegt mit Preis und Steuersatz im Warenkorb; noch einmal scannen erhöht die Menge. Geeignet sind Barcode-Scanner, die wie eine Tastatur arbeiten und nach dem Code Enter senden, per USB oder Bluetooth. Ohne Scanner findest du Produkte über Name, Marke, Artikelnummer oder EAN.',
+            'Ja. Ist der Barcode beim Produkt hinterlegt, scannst du es beim Kassieren einfach ein, und es liegt im Warenkorb. Ohne Scanner findest du deine Produkte über die Suche.',
     },
     {
         question: 'Wie bekommen Kunden ihren Beleg?',
@@ -203,7 +203,7 @@ const productSchema = {
         'ELSTER-Kassenmeldung und FinanzOnline-Registrierung bei der Einrichtung',
         'Kassieren direkt aus dem Terminkalender',
         'Zahlarten: Bar, Karte über SumUp Solo und Air, Gutschein, Überweisung, Split-Zahlung',
-        'Produkte per Barcode-Scanner (EAN) in den Warenkorb, Suche nach Artikelnummer und EAN',
+        'Produkte per Barcode-Scanner kassieren',
         'Trinkgeld getrennt vom Umsatz',
         'Gutscheine verkaufen und einlösen',
         'Belege mit Signatur und QR-Code als PDF oder per E-Mail',
