@@ -24,6 +24,7 @@ import {
     Undo2,
     UserRound,
 } from 'lucide-react';
+import KasseScannerTile from './KasseScannerTile';
 import ReceiptQr from './ReceiptQr';
 import { formatEuro, useCountUp, useInView, usePrefersReducedMotion } from '@/app/components/motion';
 
@@ -187,6 +188,9 @@ export default function KasseFeatureBento() {
                             ))}
                         </ul>
                     </Tile>
+
+                    {/* Barcode-Scanner, volle Breite */}
+                    <KasseScannerTile className="md:col-span-2 lg:col-span-3" />
 
                     {/* 3. SumUp */}
                     <Tile
