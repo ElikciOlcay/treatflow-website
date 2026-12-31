@@ -17,7 +17,7 @@ import KassePricing from '@/app/components/kasse/KassePricing';
 
 const PAGE_URL = 'https://www.treatflow.io/kassensystem-kosmetikstudio';
 const DATE_PUBLISHED = '2026-06-23';
-const DATE_MODIFIED = '2026-11-09';
+const DATE_MODIFIED = '2026-12-30';
 
 export const metadata = {
     title: 'Kassensystem Kosmetikstudio: TSE- & RKSV-Kasse ab 39 €',
@@ -30,6 +30,7 @@ export const metadata = {
         'Kasse Beauty Salon', 'Kassensystem Nagelstudio', 'Kassensystem Massage', 'Kasse mit Terminbuchung',
         'Kasse mit Kundenkartei', 'ELSTER Kassenmeldung', 'Registrierkasse FinanzOnline', 'DSFinV-K Export', 'DEP7 Export',
         'SumUp Kasse Kosmetikstudio', 'Kartenzahlung Kosmetikstudio', 'Gutscheine Kasse', 'Z-Bericht Tagesabschluss',
+        'Kasse mit Barcode-Scanner', 'Kassensystem mit Scanner Kosmetikstudio',
     ],
     alternates: {
         canonical: PAGE_URL,
@@ -145,7 +146,12 @@ const faqs = [
     {
         question: 'Brauche ich zusätzliche Hardware?',
         answer:
-            'Nein. Die Kasse läuft im Browser auf Tablet, Laptop oder Smartphone. Belege druckst du als PDF auf jedem Drucker oder schickst sie per E-Mail. Für Kartenzahlungen brauchst du nur ein SumUp-Terminal (Solo oder Air).',
+            'Nein. Die Kasse läuft im Browser auf Tablet, Laptop oder Smartphone. Belege druckst du als PDF auf jedem Drucker oder schickst sie per E-Mail. Für Kartenzahlungen brauchst du nur ein SumUp-Terminal (Solo oder Air). Ein Barcode-Scanner ist praktisch, wenn du viele Produkte verkaufst, aber kein Muss.',
+    },
+    {
+        question: 'Kann ich Produkte mit einem Barcode-Scanner kassieren?',
+        answer:
+            'Ja. Ist der Barcode beim Produkt hinterlegt, scannst du es beim Kassieren einfach ein, und es liegt im Warenkorb. Ohne Scanner findest du deine Produkte über die Suche.',
     },
     {
         question: 'Wie bekommen Kunden ihren Beleg?',
@@ -197,6 +203,7 @@ const productSchema = {
         'ELSTER-Kassenmeldung und FinanzOnline-Registrierung bei der Einrichtung',
         'Kassieren direkt aus dem Terminkalender',
         'Zahlarten: Bar, Karte über SumUp Solo und Air, Gutschein, Überweisung, Split-Zahlung',
+        'Produkte per Barcode-Scanner kassieren',
         'Trinkgeld getrennt vom Umsatz',
         'Gutscheine verkaufen und einlösen',
         'Belege mit Signatur und QR-Code als PDF oder per E-Mail',
