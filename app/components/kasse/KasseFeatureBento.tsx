@@ -192,11 +192,11 @@ export default function KasseFeatureBento() {
                     {/* Barcode-Scanner, volle Breite */}
                     <KasseScannerTile className="md:col-span-2 lg:col-span-3" />
 
-                    {/* 3. SumUp */}
+                    {/* 3. Kartenzahlung: SumUp und Stripe Terminal */}
                     <Tile
                         icon={CreditCard}
-                        title="SumUp Solo & Air"
-                        text="Der Betrag geht per Cloud direkt ans Terminal – kein Vertippen. Kontaktlos mit Karte, Smartphone oder Uhr."
+                        title="SumUp & Stripe Terminal"
+                        text="SumUp Solo, SumUp Air oder Stripe Reader S700: Der Betrag geht per Cloud direkt ans Terminal, kein Vertippen. Kontaktlos mit Karte, Smartphone oder Uhr."
                     >
                         <div className="relative mx-auto max-w-[15rem] overflow-hidden rounded-2xl bg-gray-50">
                             <Image

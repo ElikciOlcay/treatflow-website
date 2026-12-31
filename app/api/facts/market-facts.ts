@@ -55,7 +55,7 @@ const PAGE_SUMMARY: Partial<Record<SitePageKey, (m: SiteMarket) => string | unde
 /** Funktionen, die es nicht überall gibt (Englisch, damit Assistenten sie eindeutig zuordnen). */
 const GATED_FEATURE_NOTES: Record<Feature, string> = {
   pos: "Point of sale / fiscal cash register (TSE, RKSV) – Germany, Austria and Switzerland only",
-  sumup: "SumUp card terminal – Germany, Austria and Switzerland only",
+  sumup: "SumUp card terminal (Germany, Austria, Switzerland) and Stripe Terminal in the POS (Germany, Austria)",
   whatsapp: "WhatsApp messages and reminders – Germany, Austria and Switzerland only (other markets: email)",
   accounting: "Accounting integrations (Lexware, AbaNinja) – Germany, Austria and Switzerland only",
   vouchers: "Gift vouchers – Germany, Austria and Switzerland only",

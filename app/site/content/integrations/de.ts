@@ -4,7 +4,7 @@ export const integrationsDe: IntegrationsContent = {
   meta: {
     title: "Integrationen & Apps für dein Kosmetikstudio",
     description:
-      "Verbinde Treatflow mit Lexware Office, Google Kalender, SumUp, Zapier und KI-Assistenten wie Claude oder ChatGPT – Buchhaltung, Kartenzahlung und Automatisierung in einer Plattform.",
+      "Verbinde Treatflow mit Lexware Office, Google Kalender, SumUp, Stripe Terminal, Zapier und KI-Assistenten wie Claude oder ChatGPT – Buchhaltung, Kartenzahlung und Automatisierung in einer Plattform.",
     keywords: [
       "Treatflow Integrationen",
       "Kosmetikstudio Software Schnittstellen",
@@ -12,6 +12,7 @@ export const integrationsDe: IntegrationsContent = {
       "Google Kalender Synchronisation",
       "Zapier Kosmetikstudio",
       "SumUp Kartenterminal Kosmetikstudio",
+      "Stripe Terminal Kosmetikstudio",
       "Online Zahlung Kosmetikstudio",
       "Gutscheine online verkaufen",
       "Buchhaltung Kosmetikstudio",
@@ -23,7 +24,7 @@ export const integrationsDe: IntegrationsContent = {
     openGraph: {
       title: "Integrationen & Apps",
       description:
-        "Verbinde Treatflow mit Lexware, SumUp, Google Kalender, Zapier u. v. m. – Buchhaltung, Kartenzahlung und Automatisierung in einer Plattform.",
+        "Verbinde Treatflow mit Lexware, SumUp, Stripe Terminal, Google Kalender, Zapier u. v. m. – Buchhaltung, Kartenzahlung und Automatisierung in einer Plattform.",
     },
   },
   schema: { id: "integrationen" },
@@ -32,10 +33,11 @@ export const integrationsDe: IntegrationsContent = {
     eyebrow: "Integrationen",
     eyebrowIcon: "plug",
     title: { before: "Apps verbinden, ", highlight: "Daten", after: " synchron" },
-    description: "Lexware, SumUp, Google Kalender, Zapier, KI-Assistenten und mehr – einmal verbinden, überall aktuell.",
+    description: "Lexware, SumUp, Stripe Terminal, Google Kalender, Zapier, KI-Assistenten und mehr – einmal verbinden, überall aktuell.",
     chips: [
       { text: "Lexware", feature: "accounting" },
       { text: "SumUp Solo", feature: "sumup" },
+      { text: "Stripe Terminal", feature: "sumup" },
       "Google Kalender",
       "Zapier",
       "KI-Assistenten (MCP)",
@@ -43,7 +45,7 @@ export const integrationsDe: IntegrationsContent = {
     secondaryCta: { label: "Zur Kasse", href: { page: "point-of-sale" } },
     tiles: [
       { name: "Lexware", category: "Buchhaltung", gradient: "from-blue-500 to-indigo-600", icon: "receipt", feature: "accounting" },
-      { name: "SumUp", category: "Kartenzahlung", gradient: "from-sky-500 to-cyan-600", icon: "credit-card", feature: "sumup" },
+      { name: "SumUp & Stripe Terminal", category: "Kartenzahlung", gradient: "from-sky-500 to-cyan-600", icon: "credit-card", feature: "sumup" },
       { name: "Google", category: "Kalender", gradient: "from-emerald-500 to-teal-600", icon: "calendar" },
       { name: "Zapier", category: "Automatisierung", gradient: "from-orange-500 to-amber-600", icon: "zap" },
       { name: "Treatflow Pay", category: "Online-Zahlung", gradient: "from-violet-500 to-purple-600", icon: "wallet", feature: "pay" },
@@ -75,7 +77,7 @@ export const integrationsDe: IntegrationsContent = {
     description: "In drei Schritten verbunden – ohne technisches Vorwissen.",
     steps: [
       { title: "App auswählen", text: "Unter Studio-Einstellungen > Apps die gewünschte Integration wählen." },
-      { title: "Konto verbinden", text: "Einmalig beim Anbieter anmelden – z. B. Lexware, Google, SumUp, Zapier, Claude oder ChatGPT." },
+      { title: "Konto verbinden", text: "Einmalig beim Anbieter anmelden – z. B. Lexware, Google, SumUp, Stripe, Zapier, Claude oder ChatGPT." },
       { title: "Automatisch synchron", text: "Termine, Kunden und Workflows laufen ab sofort zusammen." },
     ],
   },
@@ -98,8 +100,8 @@ export const integrationsDe: IntegrationsContent = {
       },
       {
         icon: "credit-card",
-        title: "SumUp Kartenterminal",
-        text: "Kartenzahlung direkt aus der Kasse – SumUp Solo per Cloud API, ohne Eintippen.",
+        title: "SumUp & Stripe Terminal",
+        text: "Kartenzahlung direkt aus der Kasse – mit SumUp Solo oder Stripe Reader S700, ohne Eintippen.",
         points: ["Direkt aus der Kasse", "Cloud API", "Kontaktlos"],
         feature: "sumup",
       },
@@ -144,7 +146,7 @@ export const integrationsDe: IntegrationsContent = {
       {
         question: "Welche Apps kann ich mit Treatflow verbinden?",
         answer:
-          "Treatflow lässt sich direkt mit Lexware Office (Buchhaltung DE), Swiss21 AbaNinja (Buchhaltung CH), Google Kalender (Terminsynchronisation), SumUp (Kartenzahlung), Treatflow Pay (Online-Bezahlung) und KI-Assistenten wie Claude oder ChatGPT über das Model Context Protocol (MCP) verbinden. Über Zapier erreichst du zusätzlich mehr als 7.000 weitere Apps wie Google Sheets, Mailchimp oder dein CRM.",
+          "Treatflow lässt sich direkt mit Lexware Office (Buchhaltung DE), Swiss21 AbaNinja (Buchhaltung CH), Google Kalender (Terminsynchronisation), SumUp und Stripe Terminal (Kartenzahlung), Treatflow Pay (Online-Bezahlung) und KI-Assistenten wie Claude oder ChatGPT über das Model Context Protocol (MCP) verbinden. Über Zapier erreichst du zusätzlich mehr als 7.000 weitere Apps wie Google Sheets, Mailchimp oder dein CRM.",
       },
       {
         question: "Wie synchronisiere ich meine Termine mit dem Google Kalender?",
@@ -176,7 +178,7 @@ export const integrationsDe: IntegrationsContent = {
       {
         question: "Kann ich Kartenzahlungen über Treatflow annehmen?",
         answer:
-          "Ja. Mit der SumUp-Integration verbindest du dein SumUp Solo Terminal und nimmst Kartenzahlungen direkt aus der Treatflow Kasse an – per Cloud API, ohne manuelles Eintippen. Für Online-Buchungen bietet Treatflow Pay sichere Anzahlungen und Vollzahlungen über Stripe.",
+          "Ja. Du verbindest dein SumUp-Terminal oder einen Stripe-Kartenleser (Stripe Reader S700) und nimmst Kartenzahlungen direkt aus der Treatflow Kasse an, ohne manuelles Eintippen. Du nutzt dafür dein eigenes SumUp- oder Stripe-Konto. Für Online-Buchungen bietet Treatflow Pay sichere Anzahlungen und Vollzahlungen über Stripe.",
         feature: "sumup",
       },
       {
@@ -196,7 +198,7 @@ export const integrationsDe: IntegrationsContent = {
   },
   cta: {
     title: "Vernetzte Tools für dein Studio",
-    description: "14 Tage kostenlos testen – Lexware, SumUp, Google Kalender, Zapier und deinen KI-Assistenten in Minuten verbinden.",
+    description: "14 Tage kostenlos testen – Lexware, SumUp, Stripe Terminal, Google Kalender, Zapier und deinen KI-Assistenten in Minuten verbinden.",
     secondary: { label: "Alle Funktionen", href: { page: "features" } },
   },
 };

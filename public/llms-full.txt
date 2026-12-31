@@ -51,7 +51,7 @@ Beauty salons and beauty institutes, aesthetic clinics and aesthetic medicine pr
 - Point of sale (Kasse; TSE/KassenSichV in Germany, RKSV in Austria; DSFinV-K/DEP7 export): German site only
 - Gift vouchers (sold and redeemed at the point of sale): German site only
 - WhatsApp reminders and messages: German site only (all other markets: email)
-- SumUp card terminal, Lexware Office and AbaNinja accounting: German site only
+- SumUp and Stripe card terminals, Lexware Office and AbaNinja accounting: German site only
 - NiSV documentation (German/Austrian regulation for laser, IPL and other non-ionising radiation treatments): German site only
 
 ## Pricing
@@ -180,7 +180,7 @@ In EUR markets Basic €39/month and Booking €59/month plus VAT; in Turkey ₺
 14 days in every market, no credit card required.
 
 **Is WhatsApp, a point-of-sale system or gift vouchers available everywhere?**
-No. WhatsApp messages, the TSE/RKSV point of sale, gift vouchers, SumUp, Lexware/AbaNinja and NiSV documentation are offered only on the German site for Germany, Austria and Switzerland. Other markets use email reminders.
+No. WhatsApp messages, the TSE/RKSV point of sale, gift vouchers, SumUp, Stripe Terminal, Lexware/AbaNinja and NiSV documentation are offered only on the German site for Germany, Austria and Switzerland. Other markets use email reminders.
 
 **Can clients pay a deposit when booking online?**
 Yes, with Treatflow Pay (2.69% per transaction) in every market except Turkey.

@@ -45,7 +45,7 @@ export const treatflowVsPabau = buildVsContent({
     { question: "Ist Treatflow nur eine Einstiegslösung?", answer: "Pabau beschreibt Treatflow im eigenen Vergleich so. Für Klinikgruppen mit vielen Standorten ist Pabau tatsächlich breiter aufgestellt. Für Studios und Praxen in DACH deckt Treatflow aber den ganzen Alltag ab: Kalender mit Räumen, Anamnese und Einwilligung mit Unterschrift, NiSV-Doku, nachträgliche Arzt-Unterschrift, Workflows und eine Kasse mit TSE und RKSV." },
     { question: "Hat Pabau eine Kasse mit TSE oder RKSV?", answer: "Auf der Pabau-Website werden TSE (DE) und RKSV (AT) nicht erwähnt (Stand Dezember 2026). Treatflow hat beides als Add-on zum Booking-Plan." },
     { question: "Seit wann gibt es Treatflow?", answer: "Die Software gibt es seit 2024. Sie wird in Salzburg (Österreich) entwickelt." },
-    { question: "Hat Treatflow eine Stripe-Anbindung?", answer: "Ja. Treatflow Pay läuft über Stripe und kassiert Anzahlungen oder den vollen Preis bei der Online-Buchung. Kartenzahlung vor Ort läuft über SumUp." },
+    { question: "Hat Treatflow eine Stripe-Anbindung?", answer: "Ja. Treatflow Pay läuft über Stripe und kassiert Anzahlungen oder den vollen Preis bei der Online-Buchung. Kartenzahlung vor Ort läuft in der Kasse über SumUp oder Stripe Terminal." },
     { question: "Werden Formulare in Treatflow automatisch Behandlungen zugeordnet?", answer: "Ja. Formulare werden Leistungen zugeordnet und nach der Buchung automatisch per WhatsApp oder E-Mail verschickt." },
     { question: "Hat Treatflow Multi-Standort?", answer: "Kein eigenes Modul: Ein zweiter Standort bekommt einen eigenen Account. Für Klinikgruppen mit vielen Standorten ist Pabau oder Clinicminds die bessere Wahl." },
   ],

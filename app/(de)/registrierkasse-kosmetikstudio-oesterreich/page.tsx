@@ -80,7 +80,7 @@ const faqData = [
     },
     {
         question: 'Brauche ich zusätzliche Hardware?',
-        answer: 'Nein. Treatflow läuft im Browser auf Tablet, Laptop oder Smartphone. Belege gibt es als PDF, per E-Mail oder per QR-Code. Kartenzahlung ist über SumUp angebunden, ein Bondrucker lässt sich ergänzen.',
+        answer: 'Nein. Treatflow läuft im Browser auf Tablet, Laptop oder Smartphone. Belege gibt es als PDF, per E-Mail oder per QR-Code. Kartenzahlung ist über SumUp und Stripe Terminal angebunden, ein Bondrucker lässt sich ergänzen.',
     },
     {
         question: 'Ist Treatflow eine österreichische Software?',

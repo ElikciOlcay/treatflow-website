@@ -109,7 +109,7 @@ export const treatflowPayDe: TreatflowPayContent = {
       {
         question: "Ersetzt Treatflow Pay die Kasse oder SumUp?",
         answer:
-          "Nein. Treatflow Pay gilt für die Online-Buchung. Kartenzahlung im Studio läuft weiter über die Kasse, zum Beispiel mit SumUp.",
+          "Nein. Treatflow Pay gilt für die Online-Buchung. Kartenzahlung im Studio läuft weiter über die Kasse, zum Beispiel mit SumUp oder Stripe Terminal.",
         feature: "pos",
       },
     ],

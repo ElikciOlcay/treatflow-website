@@ -22,14 +22,14 @@ const DATE_MODIFIED = '2026-12-30';
 export const metadata = {
     title: 'Kassensystem Kosmetikstudio: TSE- & RKSV-Kasse ab 39 €',
     description:
-        'Kassensystem fürs Kosmetikstudio: aus dem Termin kassieren, TSE (DE) & RKSV (AT) inklusive, SumUp, Gutscheine, Z-Bericht. Ab 39 €/Monat, ohne Provision.',
+        'Kassensystem fürs Kosmetikstudio: aus dem Termin kassieren, TSE (DE) & RKSV (AT) inklusive, SumUp & Stripe Terminal, Gutscheine. Ab 39 €/Monat, ohne Provision.',
     keywords: [
         'Kassensystem Kosmetikstudio', 'Kassensystem Kosmetik', 'Kosmetikstudio Kassensystem', 'Kassensysteme für Kosmetikstudios',
         'Kasse Kosmetikstudio', 'Kassa Kosmetikstudio', 'Kassasystem Kosmetikstudio', 'Registrierkasse Kosmetikstudio',
         'Kassensoftware Kosmetik', 'TSE Kasse Kosmetikstudio', 'RKSV Registrierkasse', 'KassenSichV Kasse',
         'Kasse Beauty Salon', 'Kassensystem Nagelstudio', 'Kassensystem Massage', 'Kasse mit Terminbuchung',
         'Kasse mit Kundenkartei', 'ELSTER Kassenmeldung', 'Registrierkasse FinanzOnline', 'DSFinV-K Export', 'DEP7 Export',
-        'SumUp Kasse Kosmetikstudio', 'Kartenzahlung Kosmetikstudio', 'Gutscheine Kasse', 'Z-Bericht Tagesabschluss',
+        'SumUp Kasse Kosmetikstudio', 'Stripe Terminal Kosmetikstudio', 'Kartenzahlung Kosmetikstudio', 'Gutscheine Kasse', 'Z-Bericht Tagesabschluss',
         'Kasse mit Barcode-Scanner', 'Kassensystem mit Scanner Kosmetikstudio',
     ],
     alternates: {
@@ -41,7 +41,7 @@ export const metadata = {
         siteName: 'Treatflow',
         title: 'Kassensystem Kosmetikstudio: TSE- & RKSV-Kasse',
         description:
-            'Direkt aus dem Termin kassieren – TSE (DE) und RKSV (AT) inklusive, SumUp-Kartenzahlung, Gutscheine, Z-Bericht und Steuerberater-Export.',
+            'Direkt aus dem Termin kassieren – TSE (DE) und RKSV (AT) inklusive, Kartenzahlung über SumUp oder Stripe Terminal, Gutscheine, Z-Bericht und Steuerberater-Export.',
         url: PAGE_URL,
         images: [
             {
@@ -55,7 +55,7 @@ export const metadata = {
     twitter: {
         card: 'summary_large_image',
         title: 'Kassensystem fürs Kosmetikstudio – TSE & RKSV',
-        description: 'Direkt aus dem Termin kassieren, TSE- und RKSV-konform, mit SumUp und Gutscheinen. Ab 39 €/Monat.',
+        description: 'Direkt aus dem Termin kassieren, TSE- und RKSV-konform, mit SumUp, Stripe Terminal und Gutscheinen. Ab 39 €/Monat.',
     },
 };
 
@@ -63,7 +63,7 @@ const quickAnswers = [
     {
         question: 'Welches Kassensystem eignet sich für Kosmetikstudios?',
         answer:
-            'Ein Kassensystem fürs Kosmetikstudio sollte mit Terminen und Kundenkartei verbunden und fiskalkonform sein. Treatflow bietet eine cloudbasierte Kasse, die direkt in die Studio-Software integriert ist: TSE-konform nach KassenSichV in Deutschland und RKSV-konform in Österreich, beides über fiskaly. Du kassierst aus dem Terminkalender, nimmst Bar, Karte über SumUp, Gutschein und Überweisung an und exportierst DSFinV-K bzw. DEP7 für den Steuerberater. Die Kasse kostet 39 €/Monat als Add-on zum Booking-Plan, zzgl. einmalig 149 € Einrichtung, ohne Transaktionsgebühr.',
+            'Ein Kassensystem fürs Kosmetikstudio sollte mit Terminen und Kundenkartei verbunden und fiskalkonform sein. Treatflow bietet eine cloudbasierte Kasse, die direkt in die Studio-Software integriert ist: TSE-konform nach KassenSichV in Deutschland und RKSV-konform in Österreich, beides über fiskaly. Du kassierst aus dem Terminkalender, nimmst Bar, Karte über SumUp oder Stripe Terminal, Gutschein und Überweisung an und exportierst DSFinV-K bzw. DEP7 für den Steuerberater. Die Kasse kostet 39 €/Monat als Add-on zum Booking-Plan, zzgl. einmalig 149 € Einrichtung, ohne Transaktionsgebühr.',
     },
     {
         question: 'Brauche ich als Kosmetikstudio eine Registrierkasse?',
@@ -101,7 +101,7 @@ const faqs = [
     {
         question: 'Was kostet das Kassensystem von Treatflow?',
         answer:
-            'Die Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. MwSt.), auch bei jährlicher Zahlung. Einmalig kommen 149 € für die Einrichtung von TSE bzw. RKSV dazu. Treatflow verlangt keine Transaktionsgebühr und keine Provision pro Verkauf; für Kartenzahlungen gelten die Gebühren deines SumUp-Kontos.',
+            'Die Kasse ist ein Add-on zum Booking-Plan und kostet 39 €/Monat (zzgl. MwSt.), auch bei jährlicher Zahlung. Einmalig kommen 149 € für die Einrichtung von TSE bzw. RKSV dazu. Treatflow verlangt keine Transaktionsgebühr und keine Provision pro Verkauf; für Kartenzahlungen gelten die Gebühren deines SumUp- oder Stripe-Kontos.',
     },
     {
         question: 'Kann ich die Kasse vorher testen?',
@@ -116,12 +116,17 @@ const faqs = [
     {
         question: 'Welche Zahlarten unterstützt die Kasse?',
         answer:
-            'Barzahlung mit Wechselgeld-Rechnung, Kartenzahlung über SumUp, Gutschein, Überweisung und Split-Zahlung (ein Teil bar, der Rest mit Karte). Alle Zahlungen stehen getrennt auf dem Beleg und im Kassenbericht.',
+            'Barzahlung mit Wechselgeld-Rechnung, Kartenzahlung über SumUp oder Stripe Terminal, Gutschein, Überweisung und Split-Zahlung (ein Teil bar, der Rest mit Karte). Alle Zahlungen stehen getrennt auf dem Beleg und im Kassenbericht.',
     },
     {
         question: 'Funktioniert die Treatflow Kasse mit SumUp?',
         answer:
             'Ja. Du verbindest dein SumUp-Konto und koppelst ein SumUp Solo oder Air Terminal. Beim Kassieren wählst du „Karte“, und der Betrag geht automatisch ans Terminal – ohne Eintippen. Erst wenn die Kundin am Terminal bezahlt hat, wird der Verkauf abgeschlossen; bricht sie ab, wählst du einfach eine andere Zahlart.',
+    },
+    {
+        question: 'Funktioniert die Treatflow Kasse mit Stripe Terminal?',
+        answer:
+            'Ja. Du verbindest dein eigenes Stripe-Konto und registrierst einen Stripe-Kartenleser, empfohlen ist der Stripe Reader S700. Beim Kassieren erscheint der Betrag automatisch auf dem Leser. Stripe rechnet die Gebühren direkt mit dir ab, Treatflow berechnet nichts zusätzlich. Das Stripe-Konto muss im selben Land registriert sein wie dein Studio.',
     },
     {
         question: 'Wie funktioniert der Tagesabschluss?',
@@ -146,7 +151,7 @@ const faqs = [
     {
         question: 'Brauche ich zusätzliche Hardware?',
         answer:
-            'Nein. Die Kasse läuft im Browser auf Tablet, Laptop oder Smartphone. Belege druckst du als PDF auf jedem Drucker oder schickst sie per E-Mail. Für Kartenzahlungen brauchst du nur ein SumUp-Terminal (Solo oder Air). Ein Barcode-Scanner ist praktisch, wenn du viele Produkte verkaufst, aber kein Muss.',
+            'Nein. Die Kasse läuft im Browser auf Tablet, Laptop oder Smartphone. Belege druckst du als PDF auf jedem Drucker oder schickst sie per E-Mail. Für Kartenzahlungen brauchst du nur ein SumUp-Terminal (Solo oder Air) oder einen Stripe-Kartenleser (Stripe Reader S700). Ein Barcode-Scanner ist praktisch, wenn du viele Produkte verkaufst, aber kein Muss.',
     },
     {
         question: 'Kann ich Produkte mit einem Barcode-Scanner kassieren?',
@@ -202,7 +207,7 @@ const productSchema = {
         'RKSV-Registrierkasse über fiskaly SIGN AT (Österreich)',
         'ELSTER-Kassenmeldung und FinanzOnline-Registrierung bei der Einrichtung',
         'Kassieren direkt aus dem Terminkalender',
-        'Zahlarten: Bar, Karte über SumUp Solo und Air, Gutschein, Überweisung, Split-Zahlung',
+        'Zahlarten: Bar, Karte über SumUp Solo und Air oder Stripe Terminal, Gutschein, Überweisung, Split-Zahlung',
         'Produkte per Barcode-Scanner kassieren',
         'Trinkgeld getrennt vom Umsatz',
         'Gutscheine verkaufen und einlösen',

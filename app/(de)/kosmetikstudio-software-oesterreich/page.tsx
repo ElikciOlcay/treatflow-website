@@ -103,7 +103,7 @@ const features = [
     {
         icon: Receipt,
         title: 'RKSV-Registrierkasse',
-        text: 'Kassieren direkt aus dem Termin, mit Kartenzahlung über SumUp, Gutscheinen und Belegen mit QR-Code. Start-, Monats- und Jahresbeleg werden automatisch erstellt, der DEP7-Export ist mit einem Klick fertig.',
+        text: 'Kassieren direkt aus dem Termin, mit Kartenzahlung über SumUp oder Stripe Terminal, Gutscheinen und Belegen mit QR-Code. Start-, Monats- und Jahresbeleg werden automatisch erstellt, der DEP7-Export ist mit einem Klick fertig.',
         href: '/registrierkasse-kosmetikstudio-oesterreich',
     },
     {

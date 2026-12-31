@@ -7,6 +7,7 @@ const ITEMS = [
     { icon: Lock, label: 'FinanzOnline-Registrierung' },
     { icon: FileSpreadsheet, label: 'DSFinV-K & DEP7' },
     { icon: CreditCard, label: 'SumUp Solo & Air' },
+    { icon: CreditCard, label: 'Stripe Terminal' },
     { icon: Gift, label: 'Gutscheine' },
     { icon: ReceiptText, label: 'Beleg per E-Mail' },
     { icon: Smartphone, label: 'Tablet, Laptop, Handy' },
