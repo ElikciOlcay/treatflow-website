@@ -385,7 +385,7 @@ export default function BlogPost() {
                             auf. Betrag und Leistung müssen auf beiden zusammenpassen.
                         </p>
                         <p className="text-gray-700 leading-relaxed mt-4">
-                            In Treatflow geht der Betrag an ein verbundenes SumUp-Solo-Terminal, ohne dass du ihn noch
+                            In Treatflow geht der Betrag an ein verbundenes SumUp-Solo-Terminal oder einen Stripe-Kartenleser, ohne dass du ihn noch
                             einmal eintippst. Die RKSV-Signatur bleibt am Kassenbeleg.
                         </p>
 
@@ -414,7 +414,7 @@ export default function BlogPost() {
                             </li>
                         </ul>
                         <p className="text-gray-700 leading-relaxed">
-                            In der Treatflow-Kasse bleiben Bar, Karte über SumUp, Gutschein und Überweisung getrennte
+                            In der Treatflow-Kasse bleiben Bar, Karte über SumUp oder Stripe Terminal, Gutschein und Überweisung getrennte
                             Zahlungsarten. Auch eine gemischte Zahlung siehst du auf dem Beleg noch auseinander.
                         </p>
                         <p className="mt-6">

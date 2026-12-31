@@ -3,7 +3,7 @@ import Breadcrumbs from '@/app/components/Breadcrumbs';
 import { APP_REGISTER_BY_MARKET, demoBookingUrl } from '@/app/i18n/market-access';
 import KasseCheckoutDemo from './KasseCheckoutDemo';
 
-const CHIPS = ['TSE & RKSV inklusive', 'ELSTER- & FinanzOnline-Anmeldung', 'SumUp Solo & Air', 'Keine Transaktionsgebühr'];
+const CHIPS = ['TSE & RKSV inklusive', 'ELSTER- & FinanzOnline-Anmeldung', 'SumUp & Stripe Terminal', 'Keine Transaktionsgebühr'];
 
 /** Hero der Kassenseite: Botschaft links, animierter Kassiervorgang rechts. */
 export default function KasseHero({ breadcrumbs }: { breadcrumbs: { label: string; href?: string }[] }) {
@@ -40,7 +40,7 @@ export default function KasseHero({ breadcrumbs }: { breadcrumbs: { label: strin
                         <p className="mx-auto max-w-xl text-lg leading-relaxed text-gray-600 lg:mx-0">
                             Die Treatflow Kasse (in Österreich: Kassa) ist mit Terminkalender, Kundenkartei und Gutscheinen verbunden. Ein Klick,
                             und Kundin, Behandlung und Preis stehen im Warenkorb. Jeder Beleg ist in Deutschland TSE- und in Österreich
-                            RKSV-signiert, Kartenzahlungen laufen über SumUp.
+                            RKSV-signiert, Kartenzahlungen laufen über SumUp oder Stripe Terminal.
                         </p>
 
                         <ul className="mt-6 flex flex-wrap justify-center gap-2 lg:justify-start">

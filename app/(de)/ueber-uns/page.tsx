@@ -83,7 +83,7 @@ export default function UeberUnsPage() {
                             <ul className="mt-8 space-y-2 text-sm text-gray-600 list-disc pl-5">
                                 <li>Die Software gibt es seit 2024, entwickelt in Salzburg (Österreich).</li>
                                 <li>Erinnerungen per WhatsApp und E-Mail (keine SMS).</li>
-                                <li>Online-Anzahlungen über Treatflow Pay (Stripe), Kartenzahlung vor Ort über SumUp.</li>
+                                <li>Online-Anzahlungen über Treatflow Pay (Stripe), Kartenzahlung vor Ort über SumUp oder Stripe Terminal.</li>
                                 <li>Formulare werden Leistungen zugeordnet und automatisch vor dem Termin verschickt.</li>
                                 <li>Steuerbar und abfragbar über ChatGPT, Claude & Co. (eigener MCP-Server).</li>
                             </ul>

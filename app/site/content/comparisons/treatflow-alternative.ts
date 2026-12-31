@@ -142,7 +142,7 @@ export const treatflowAlternative: ComparisonContent = {
     { question: "Wie sind die Erfahrungen mit Treatflow?", answer: "Treatflow hat noch wenige öffentliche Bewertungen, weil es die Software erst seit 2024 gibt. In der Reihe „Meet the Studio“ erzählen Inhaberinnen von Kosmetikstudios und ästhetischen Praxen offen von ihrem Alltag mit Treatflow." },
     { question: "Seit wann gibt es Treatflow?", answer: "Die Software gibt es seit 2024. Sie wird in Salzburg (Österreich) entwickelt." },
     { question: "Hat Treatflow SMS-Erinnerungen?", answer: "Nein. Treatflow erinnert per WhatsApp und E-Mail." },
-    { question: "Hat Treatflow eine Stripe-Anbindung?", answer: "Ja. Treatflow Pay läuft über Stripe und kassiert Anzahlungen oder den vollen Preis bei der Online-Buchung. Für Kartenzahlung vor Ort gibt es die SumUp-Anbindung." },
+    { question: "Hat Treatflow eine Stripe-Anbindung?", answer: "Ja. Treatflow Pay läuft über Stripe und kassiert Anzahlungen oder den vollen Preis bei der Online-Buchung. Für Kartenzahlung vor Ort gibt es in der Kasse SumUp und Stripe Terminal." },
     { question: "Werden Formulare automatisch Behandlungen zugeordnet?", answer: "Ja. Formulare werden Leistungen zugeordnet und nach der Buchung automatisch per WhatsApp oder E-Mail verschickt; ausgefüllte Formulare sind manipulationssicher gespeichert." },
     { question: "Kann Treatflow mehrere Standorte verwalten?", answer: "Nicht in einem Konto: Ein zweiter Standort bekommt einen eigenen Account. Für Ketten mit vielen Standorten sind Phorest, Pabau oder Clinicminds besser geeignet." },
     { question: "Ist Treatflow ein Praxisverwaltungssystem?", answer: "Nein. Treatflow ist für Selbstzahler-Behandlungen gebaut und rechnet nicht mit gesetzlichen Krankenkassen ab." },

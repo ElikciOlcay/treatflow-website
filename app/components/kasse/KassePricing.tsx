@@ -5,7 +5,7 @@ import { APP_REGISTER_BY_MARKET } from '@/app/i18n/market-access';
 const INCLUDED = [
     'TSE (Deutschland) bzw. RKSV (Österreich) über fiskaly',
     'ELSTER- bzw. FinanzOnline-Anmeldung bei der Einrichtung',
-    'Bar, Karte über SumUp, Gutschein, Überweisung, Split',
+    'Bar, Karte über SumUp oder Stripe Terminal, Gutschein, Überweisung, Split',
     'Gutscheine, Trinkgeld, Rabatte und Storno',
     'Kassensitzungen, X- und Z-Bericht, Kassen-Dashboard',
     'DSFinV-K, DEP7, Kassenbericht, CSV und Belegarchiv',
@@ -85,7 +85,7 @@ export default function KassePricing() {
                             <p className="flex gap-3 rounded-2xl bg-gray-50 px-4 py-3 text-gray-600">
                                 <Info className="mt-0.5 h-4 w-4 flex-shrink-0 text-gray-400" />
                                 <span>
-                                    Treatflow nimmt keine Gebühr pro Verkauf. Für Kartenzahlungen gelten die Gebühren deines SumUp-Kontos. Der
+                                    Treatflow nimmt keine Gebühr pro Verkauf. Für Kartenzahlungen gelten die Gebühren deines SumUp- oder Stripe-Kontos. Der
                                     Booking-Plan kostet ab 59 €/Monat und enthält Terminkalender, Online-Buchung und Erinnerungen.
                                 </span>
                             </p>

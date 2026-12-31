@@ -25,7 +25,7 @@ export const TREATFLOW_TABLE: Record<TableRowKey, string> = {
     "Ja, als Add-on: DE mit TSE, AT RKSV über fiskaly inkl. DEP7-Export, Monats-/Jahresbeleg",
   erinnerungen: "WhatsApp und E-Mail (keine SMS)",
   integrationen:
-    "Lexware Office, AbaNinja, Google Kalender (2-Wege), SumUp, Stripe (Treatflow Pay), Zapier, MCP für ChatGPT/Claude",
+    "Lexware Office, AbaNinja, Google Kalender (2-Wege), SumUp, Stripe Terminal, Stripe (Treatflow Pay), Zapier, MCP für ChatGPT/Claude",
   provision: "Keine Provision pro Buchung, kein Marktplatz",
   preis: treatflowPriceSummary(),
   test: `${P.trialDays} Tage kostenlos, ohne Kreditkarte`,
@@ -88,7 +88,7 @@ export const TREATFLOW_AREAS = {
   ] as RichText[],
   integrationen: [
     [
-      "Treatflow: Lexware Office, Swiss21 AbaNinja, Google Kalender (2-Wege), SumUp, Zapier und ",
+      "Treatflow: Lexware Office, Swiss21 AbaNinja, Google Kalender (2-Wege), SumUp, Stripe Terminal, Zapier und ",
       { text: "Treatflow Pay", href: { page: "treatflow-pay" } },
       ` über Stripe für Online-Anzahlungen (${formatPercent(P.treatflowPayPercent)} pro Zahlung). Über einen eigenen MCP-Server lässt sich Treatflow aus ChatGPT, Claude & Co. abfragen und steuern. Eine offene Buchungs-API gibt es nicht, dafür Deep Links pro Leistung.`,
     ],

@@ -14,7 +14,7 @@ export const KASSE_FLOW_STEPS = [
     {
         icon: CreditCard,
         title: 'Bezahlen lassen',
-        text: 'Bar mit Wechselgeld-Rechnung, Karte über SumUp, Gutschein, Überweisung oder Split aus Bar und Karte.',
+        text: 'Bar mit Wechselgeld-Rechnung, Karte über SumUp oder Stripe Terminal, Gutschein, Überweisung oder Split aus Bar und Karte.',
     },
     {
         icon: ReceiptText,
